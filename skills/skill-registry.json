@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "primaryRenderer": "remotion",
+  "blockedAsRenderers": [
+    "hyperframes",
+    "claude-motion-design",
+    "lemo-opuscar",
+    "ghost-editor",
+    "editor-main"
+  ],
+  "skills": [
+    {
+      "id": "remotion-best-practices",
+      "repo": "remotion-main",
+      "authoritativePath": "skills/_extracted/remotion-main/remotion-main/packages/skills/skills/remotion-best-practices/SKILL.md",
+      "stages": [10, 12],
+      "priority": "critical",
+      "loadMode": "auto",
+      "purpose": "Core Remotion composition, calculateMetadata, and deterministic rendering"
+    },
+    {
+      "id": "remotion-captions",
+      "repo": "remotion-main",
+      "authoritativePath": ".agents/skills/remotion-captions/SKILL.md",
+      "stages": [3, 10],
+      "priority": "high",
+      "loadMode": "on-demand",
+      "purpose": "Telugu Unicode @remotion/captions formatting and word-highlighted display"
+    },
+    {
+      "id": "remotion-render",
+      "repo": "remotion-main",
+      "authoritativePath": ".agents/skills/remotion-render/SKILL.md",
+      "stages": [12],
+      "priority": "critical",
+      "loadMode": "auto",
+      "purpose": "Final MP4 rendering with hardware-safe concurrency and GL backend"
+    },
+    {
+      "id": "threejs-r3f",
+      "repo": "threejs-skills-main",
+      "authoritativePath": ".agents/skills/threejs-react-three-fiber/SKILL.md",
+      "stages": [6, 7, 8],
+      "priority": "high",
+      "loadMode": "conditional-3d",
+      "purpose": "React Three Fiber v9 + Three.js inside Remotion <ThreeCanvas>"
+    },
+    {
+      "id": "threejs-world-generation",
+      "repo": "OpenMontage-main",
+      "authoritativePath": ".agents/skills/threejs-world-generation/SKILL.md",
+      "stages": [6, 7],
+      "priority": "high",
+      "loadMode": "conditional-3d",
+      "purpose": "Environment-first 3D world layout, lighting, and depth separation"
+    },
+    {
+      "id": "3d-asset-generation",
+      "repo": "OpenMontage-main",
+      "authoritativePath": ".agents/skills/3d-asset-generation/SKILL.md",
+      "stages": [7],
+      "priority": "high",
+      "loadMode": "conditional-3d",
+      "purpose": "Low-poly/stylized 3D asset sourcing and provenance tracking"
+    },
+    {
+      "id": "video-reference-analyst",
+      "repo": "OpenMontage-main",
+      "authoritativePath": "skills/_extracted/OpenMontage-main/OpenMontage-main/skills/meta/video-reference-analyst.md",
+      "stages": [4],
+      "priority": "high",
+      "loadMode": "optional-reference",
+      "purpose": "Analyze reference video pacing, camera angles, lighting, and captions"
+    },
+    {
+      "id": "video-shotcraft",
+      "repo": "video-shotcraft-main",
+      "authoritativePath": ".agents/skills/video-shotcraft/SKILL.md",
+      "stages": [5, 8],
+      "priority": "high",
+      "loadMode": "on-demand",
+      "purpose": "Remotion camera choreography, shot recipes, and motion helpers"
+    },
+    {
+      "id": "sound-effects",
+      "repo": "motion-graphics-main",
+      "authoritativePath": "skills/_extracted/motion-graphics-main/motion-graphics-main/skills/sound-effects/SKILL.md",
+      "stages": [9],
+      "priority": "high",
+      "loadMode": "on-demand",
+      "purpose": "CC0 SFX library and event-aligned audio mixing"
+    },
+    {
+      "id": "youtube-shorts",
+      "repo": "skills-main",
+      "authoritativePath": ".agents/skills/youtube-shorts/SKILL.md",
+      "stages": [2, 5],
+      "priority": "high",
+      "loadMode": "on-demand",
+      "purpose": "Retention hooks and 9:16 vertical safe-zone discipline"
+    },
+    {
+      "id": "seam-craft",
+      "repo": "hyperframes-main",
+      "authoritativePath": ".agents/skills/seam-craft/SKILL.md",
+      "stages": [8, 11],
+      "priority": "medium",
+      "loadMode": "on-demand",
+      "purpose": "Motivated transitions and visual continuity (design rules only)"
+    },
+    {
+      "id": "motion-doctrine",
+      "repo": "hyperframes-main",
+      "authoritativePath": ".agents/skills/motion-doctrine/SKILL.md",
+      "stages": [8, 11],
+      "priority": "medium",
+      "loadMode": "on-demand",
+      "purpose": "Motion quality and multi-layer depth checks (design rules only)"
+    }
+  ]
+}

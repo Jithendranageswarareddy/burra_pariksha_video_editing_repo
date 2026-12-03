@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScenesPlan",
+  "type": "object",
+  "required": ["schemaVersion", "fps", "totalFrames", "scenes"],
+  "properties": {
+    "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "fps": { "type": "integer", "minimum": 24, "maximum": 60 },
+    "totalFrames": { "type": "integer", "minimum": 1 },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "startFrame", "endFrame", "medium", "intent", "cameraPlan"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "startFrame": { "type": "integer", "minimum": 0 },
+          "endFrame": { "type": "integer", "minimum": 1 },
+          "medium": { "type": "string", "enum": ["3d-threejs", "2.5d-parallax", "2d-motion", "diagram", "static-hold", "hybrid"] },
+          "intent": { "type": "string", "minLength": 1 },
+          "cameraPlan": { "type": "string", "minLength": 1 },
+          "transitionIn": { "type": ["string", "null"] },
+          "objects": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

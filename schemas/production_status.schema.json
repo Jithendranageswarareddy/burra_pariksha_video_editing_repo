@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProductionStatus",
+  "type": "object",
+  "required": ["schemaVersion", "videoId", "currentStage", "completedStages", "failedStages", "canProceed", "stages", "approvals"],
+  "properties": {
+    "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "videoId": { "type": "string", "minLength": 1 },
+    "currentStage": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "completedStages": { "type": "array", "items": { "type": "integer" } },
+    "failedStages": { "type": "array", "items": { "type": "integer" } },
+    "canProceed": { "type": "boolean" },
+    "stages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["stageVersion", "status", "inputHashes", "outputFiles", "outputHashes", "validationPassed", "retryCount"],
+        "properties": {
+          "stageVersion": { "type": "string" },
+          "status": { "type": "string", "enum": ["pending", "in_progress", "completed", "failed", "stale"] },
+          "startedAt": { "type": ["string", "null"] },
+          "completedAt": { "type": ["string", "null"] },
+          "inputHashes": { "type": "object", "additionalProperties": { "type": "string" } },
+          "outputFiles": { "type": "array", "items": { "type": "string" } },
+          "outputHashes": { "type": "object", "additionalProperties": { "type": "string" } },
+          "validationPassed": { "type": "boolean" },
+          "retryCount": { "type": "integer", "minimum": 0 },
+          "lastError": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "approvals": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["approved", "basedOnHashes", "stale"],
+        "properties": {
+          "approved": { "type": "boolean" },
+          "approvedAt": { "type": ["string", "null"] },
+          "basedOnHashes": { "type": "object", "additionalProperties": { "type": "string" } },
+          "stale": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VideoOutputRules",
+  "type": "object",
+  "required": ["schemaVersion", "hardwareProfile", "video", "captions", "creative", "audio"],
+  "properties": {
+    "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "hardwareProfile": {
+      "type": "object",
+      "required": ["ramGb", "gpuVramMb", "computeMode", "remotionConcurrency", "glBackend", "threeJsTier"],
+      "properties": {
+        "ramGb": { "type": "number", "minimum": 1 },
+        "gpuVramMb": { "type": "number", "minimum": 0 },
+        "computeMode": { "type": "string", "enum": ["cpu-only", "gpu"] },
+        "remotionConcurrency": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "glBackend": { "type": "string", "enum": ["angle", "swiftshader", "egl"] },
+        "glFallback": { "type": "string", "enum": ["swiftshader", "angle"] },
+        "threeJsTier": { "type": "string" },
+        "disableHeavyPostProcessing": { "type": "boolean" },
+        "fasterWhisperModel": { "type": "string" },
+        "fasterWhisperComputeType": { "type": "string" }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": ["width", "height", "fps", "videoImageFormat"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 360 },
+        "height": { "type": "integer", "minimum": 360 },
+        "fps": { "type": "integer", "minimum": 24, "maximum": 60 },
+        "videoImageFormat": { "type": "string", "enum": ["png", "jpeg"] }
+      }
+    },
+    "captions": {
+      "type": "object",
+      "required": ["enabled", "language", "safeZones"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "language": { "type": "string", "enum": ["telugu-unicode", "tanglish", "english"] },
+        "allowTanglishFallback": { "type": "boolean" },
+        "role": { "type": "string" },
+        "safeZones": {
+          "type": "object",
+          "required": ["topPx", "bottomPx", "leftPx", "rightPx"],
+          "properties": {
+            "topPx": { "type": "integer", "minimum": 0 },
+            "bottomPx": { "type": "integer", "minimum": 0 },
+            "leftPx": { "type": "integer", "minimum": 0 },
+            "rightPx": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "creative": {
+      "type": "object",
+      "required": ["storytellingMode", "banDefaultHudChrome", "banRawUnicodeEmojis"],
+      "properties": {
+        "storytellingMode": { "type": "string" },
+        "referenceBenchmark": { "type": "string" },
+        "defaultTone": { "type": "string" },
+        "banDefaultHudChrome": { "type": "boolean" },
+        "banDefaultDarkGrid": { "type": "boolean" },
+        "banRawUnicodeEmojis": { "type": "boolean" },
+        "requirePhysicalEnvironment": { "type": "boolean" },
+        "requireDepthLayers": { "type": "array", "items": { "type": "string" } },
+        "requireStoryPurposePerVisual": { "type": "boolean" }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "required": ["primaryCriteria", "maxTruePeakDbtp"],
+      "properties": {
+        "primaryCriteria": { "type": "array", "items": { "type": "string" } },
+        "maxTruePeakDbtp": { "type": "number", "maximum": 0 },
+        "targetLufs": { "type": ["number", "null"] },
+        "bgmDuckingDb": { "type": "number", "maximum": 0 }
+      }
+    }
+  }
+}

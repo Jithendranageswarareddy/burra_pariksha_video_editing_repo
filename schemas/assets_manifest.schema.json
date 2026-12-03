@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AssetsManifest",
+  "type": "object",
+  "required": ["schemaVersion", "assets"],
+  "properties": {
+    "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "localPath", "sha256", "sourceType", "license", "attributionRequired", "reusePermissions", "verifiedAt"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "type": { "type": "string", "enum": ["glb", "svg", "png", "mp4", "font", "audio"] },
+          "localPath": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+          "sourceType": { "type": "string", "enum": ["generated", "cc0-catalog", "user-supplied"] },
+          "sourceUrl": { "type": ["string", "null"] },
+          "license": { "type": "string", "minLength": 1 },
+          "attributionRequired": { "type": "boolean" },
+          "attributionText": { "type": ["string", "null"] },
+          "reusePermissions": { "type": "string" },
+          "verifiedAt": { "type": "string" }
+        }
+      }
+    }
+  }
+}

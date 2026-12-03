@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/rules.schema.json",
+  "schemaVersion": "1.0.0",
+  "hardwareProfile": {
+    "ramGb": 8,
+    "gpuVramMb": 128,
+    "computeMode": "cpu-only",
+    "remotionConcurrency": 2,
+    "glBackend": "angle",
+    "glFallback": "swiftshader",
+    "threeJsTier": "stylized-low-poly",
+    "disableHeavyPostProcessing": true,
+    "fasterWhisperModel": "small",
+    "fasterWhisperComputeType": "int8"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoImageFormat": "png"
+  },
+  "captions": {
+    "enabled": true,
+    "language": "telugu-unicode",
+    "allowTanglishFallback": false,
+    "role": "secondary-support",
+    "safeZones": {
+      "topPx": 180,
+      "bottomPx": 320,
+      "leftPx": 80,
+      "rightPx": 140
+    }
+  },
+  "creative": {
+    "storytellingMode": "cinematic-memory-first",
+    "referenceBenchmark": "input/reference videos/rank1 animation reference video.mp4",
+    "defaultTone": "bright-readable",
+    "banDefaultHudChrome": true,
+    "banDefaultDarkGrid": true,
+    "banRawUnicodeEmojis": true,
+    "requirePhysicalEnvironment": true,
+    "requireDepthLayers": ["foreground", "subject", "background"],
+    "requireStoryPurposePerVisual": true
+  },
+  "audio": {
+    "primaryCriteria": ["voice-clarity", "zero-clipping", "bgm-sfx-balance"],
+    "maxTruePeakDbtp": -1.0,
+    "targetLufs": null,
+    "bgmDuckingDb": -20
+  }
+}
