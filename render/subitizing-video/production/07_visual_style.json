@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
+  "theme": "bright-sunlit-miniature",
+  "palette": {
+    "backgroundPrimary": "#F7F4EC",
+    "skyTop": "#7CC4FA",
+    "skyHorizon": "#EAF5FF",
+    "groundWarm": "#D9C7A3",
+    "parallelBlue": "#2563EB",
+    "parallelCyan": "#0EA5E9",
+    "serialTerracotta": "#EA580C",
+    "instantGreen": "#16A34A",
+    "textPrimary": "#1E293B",
+    "textMuted": "#475569",
+    "captionText": "#FFFFFF",
+    "captionHighlight": "#FBBF24",
+    "captionShadow": "rgba(15, 23, 42, 0.85)"
+  },
+  "typography": {
+    "teluguFontFamily": "Noto Sans Telugu",
+    "displayFontFamily": "Space Grotesk, system-ui, sans-serif",
+    "captionFontSizePx": 46,
+    "captionLineHeight": 1.35,
+    "captionMaxWordsPerPage": 4
+  },
+  "safeZones": {
+    "width": 1080,
+    "height": 1920,
+    "topPx": 180,
+    "bottomPx": 320,
+    "leftPx": 80,
+    "rightPx": 140
+  },
+  "bans": {
+    "darkGrid": true,
+    "developerHud": true,
+    "rawUnicodeEmojis": true
+  }
+}

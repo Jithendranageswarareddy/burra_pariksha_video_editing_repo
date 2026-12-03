@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schemas/assets_manifest.schema.json",
+  "schemaVersion": "1.0.0",
+  "assets": [
+    {
+      "id": "bird",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/bird.glb",
+      "sha256": "eaff8dc2cd5d924038f1635ee97dbe05b0013f4a68f28b3442f5af88348f66a4",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T17:37:24.880Z"
+    },
+    {
+      "id": "egg",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/egg.glb",
+      "sha256": "9f5e1f5ba465590743f5e33b4117f22bdd15cbb75bb128e9207a2a9160a1729d",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T17:37:24.880Z"
+    },
+    {
+      "id": "plate",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/plate.glb",
+      "sha256": "4618c667a82c7e6134bc6ff43e8edbd473fcd662bdaa4f9e6bc4514f240f1de1",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T17:37:24.880Z"
+    },
+    {
+      "id": "key",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/key.glb",
+      "sha256": "440305b8ded4adfc87a68da0699b228eb659f26d5bcf198bb477c25642dd56ae",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T17:37:24.880Z"
+    },
+    {
+      "id": "tray",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/tray.glb",
+      "sha256": "31365fd4a57111f8452c42dc346938e688d29d411900a358e5a436fc52a95cd6",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T17:37:24.880Z"
+    }
+  ]
+}

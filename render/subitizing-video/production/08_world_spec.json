@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "hardwareTier": "stylized-low-poly",
+  "disableHeavyPostProcessing": true,
+  "globalLighting": {
+    "hemisphere": { "skyColor": "#E0F2FE", "groundColor": "#D6C5A5", "intensity": 0.85 },
+    "sunDirectional": { "color": "#FFF7ED", "intensity": 1.8, "position": [8, 14, 10], "castShadow": true, "shadowMapSize": 1024 },
+    "fillDirectional": { "color": "#BFDBFE", "intensity": 0.45, "position": [-6, 6, -8] }
+  },
+  "fog": {
+    "enabled": true,
+    "color": "#EAF5FF",
+    "near": 18,
+    "far": 55
+  },
+  "dof": {
+    "mode": "foreground-card-blur-lightweight",
+    "heavyPostProcessingPass": false,
+    "notes": "Simulate shallow depth via foreground silhouette parallax and fog rather than multi-pass GPU bokeh on 128MB iGPU."
+  },
+  "environments": [
+    {
+      "sceneId": "scene_01_highway_birds",
+      "setting": "Sunlit rural highway with utility poles, dual power lines, rolling green-gold hills, foreground grass silhouettes",
+      "cameraStart": [0, 2.2, 11],
+      "cameraEnd": [2.8, 3.1, 7.5],
+      "fov": 42
+    },
+    {
+      "sceneId": "scene_02_parallel_brain",
+      "setting": "Bright ivory-blue studio pedestal with stylized translucent low-poly brain prism and 4 cobalt-blue spheres",
+      "cameraStart": [0, 1.8, 8.5],
+      "cameraEnd": [0, 1.4, 6.2],
+      "fov": 40
+    },
+    {
+      "sceneId": "scene_03_serial_counting",
+      "setting": "Warm studio stage with 6 terracotta spheres and an animated sequential spotlight cone",
+      "cameraStart": [-1.2, 2.0, 8.0],
+      "cameraEnd": [1.2, 1.6, 6.8],
+      "fov": 40
+    },
+    {
+      "sceneId": "scene_04_eggs_plate",
+      "setting": "Sunlit wooden kitchen table with two ceramic plates (left: 3 eggs, right: 7 eggs)",
+      "cameraStart": [-2.6, 4.2, 5.5],
+      "cameraEnd": [2.6, 3.6, 5.2],
+      "fov": 38
+    },
+    {
+      "sceneId": "scene_05_keys_tray_rule",
+      "setting": "Warm entryway console with two wooden trays (2 keys vs 6 keys) transitioning to rule lockup",
+      "cameraStart": [-2.5, 3.8, 5.2],
+      "cameraEnd": [0, 5.2, 7.5],
+      "fov": 38
+    },
+    {
+      "sceneId": "scene_06_challenge_cta",
+      "setting": "Clean warm-ivory pedestal displaying 5 distinct low-poly 3D objects in an intentional static hold, then Burra Pariksha CTA",
+      "cameraStart": [0, 2.4, 7.5],
+      "cameraEnd": [0, 2.4, 7.5],
+      "fov": 40
+    }
+  ]
+}
