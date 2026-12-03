@@ -6,66 +6,118 @@
       "id": "bird",
       "type": "glb",
       "localPath": "render/subitizing-video/public/assets/bird.glb",
-      "sha256": "eaff8dc2cd5d924038f1635ee97dbe05b0013f4a68f28b3442f5af88348f66a4",
+      "sha256": "98ac71ba7592cd35dc69339d3062d83dff8efc5cdddfc869796259ae796b1155",
       "sourceType": "generated",
       "sourceUrl": null,
       "license": "CC0-1.0",
       "attributionRequired": false,
       "attributionText": null,
       "reusePermissions": "unrestricted-local-production",
-      "verifiedAt": "2026-12-03T17:37:24.880Z"
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
     },
     {
       "id": "egg",
       "type": "glb",
       "localPath": "render/subitizing-video/public/assets/egg.glb",
-      "sha256": "9f5e1f5ba465590743f5e33b4117f22bdd15cbb75bb128e9207a2a9160a1729d",
+      "sha256": "9a68af35e8d841b7a9266d5e20ab2efbdd2e7845e2ccd05d82077e769a5aeb56",
       "sourceType": "generated",
       "sourceUrl": null,
       "license": "CC0-1.0",
       "attributionRequired": false,
       "attributionText": null,
       "reusePermissions": "unrestricted-local-production",
-      "verifiedAt": "2026-12-03T17:37:24.880Z"
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
     },
     {
       "id": "plate",
       "type": "glb",
       "localPath": "render/subitizing-video/public/assets/plate.glb",
-      "sha256": "4618c667a82c7e6134bc6ff43e8edbd473fcd662bdaa4f9e6bc4514f240f1de1",
+      "sha256": "58361a7b5241610df4fe8eaadb9deefaf8e637469f18e14f6bc619e4fe60e716",
       "sourceType": "generated",
       "sourceUrl": null,
       "license": "CC0-1.0",
       "attributionRequired": false,
       "attributionText": null,
       "reusePermissions": "unrestricted-local-production",
-      "verifiedAt": "2026-12-03T17:37:24.880Z"
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
     },
     {
       "id": "key",
       "type": "glb",
       "localPath": "render/subitizing-video/public/assets/key.glb",
-      "sha256": "440305b8ded4adfc87a68da0699b228eb659f26d5bcf198bb477c25642dd56ae",
+      "sha256": "74150bc86890655b18964cbfaea38a5411f322f2702c6a4f0fa57fb794b28251",
       "sourceType": "generated",
       "sourceUrl": null,
       "license": "CC0-1.0",
       "attributionRequired": false,
       "attributionText": null,
       "reusePermissions": "unrestricted-local-production",
-      "verifiedAt": "2026-12-03T17:37:24.880Z"
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
     },
     {
       "id": "tray",
       "type": "glb",
       "localPath": "render/subitizing-video/public/assets/tray.glb",
-      "sha256": "31365fd4a57111f8452c42dc346938e688d29d411900a358e5a436fc52a95cd6",
+      "sha256": "153c9949fb2a1c87f0d11b4ab15287e2c22a8864259b19045a28dcff23f01d4f",
       "sourceType": "generated",
       "sourceUrl": null,
       "license": "CC0-1.0",
       "attributionRequired": false,
       "attributionText": null,
       "reusePermissions": "unrestricted-local-production",
-      "verifiedAt": "2026-12-03T17:37:24.880Z"
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
+    },
+    {
+      "id": "pole",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/pole.glb",
+      "sha256": "2dd44ca6b92dd8ca4b7450e6db5888f735873bcfe25e143ecdf5ca06aab1205a",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
+    },
+    {
+      "id": "grass_tuft",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/grass_tuft.glb",
+      "sha256": "797a984e9e6309adcb0062a586e792f2d0b0a2b0bd35f4db8bc57d13cbdfbb54",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
+    },
+    {
+      "id": "doorway_frame",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/doorway_frame.glb",
+      "sha256": "ef76dde8edec18a87aa304aad91c7d378a7283a25757fcb6dccd748627c0332a",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
+    },
+    {
+      "id": "pedestal",
+      "type": "glb",
+      "localPath": "render/subitizing-video/public/assets/pedestal.glb",
+      "sha256": "be2eddf3853c0286a616f354dd35ca5f33b0f3def901815dcd5738bd0fd4de0f",
+      "sourceType": "generated",
+      "sourceUrl": null,
+      "license": "CC0-1.0",
+      "attributionRequired": false,
+      "attributionText": null,
+      "reusePermissions": "unrestricted-local-production",
+      "verifiedAt": "2026-12-03T19:04:47.326Z"
     }
   ]
 }

@@ -20,7 +20,7 @@ export const Captions: React.FC = () => {
     () =>
       createTikTokStyleCaptions({
         captions: rawCaptions,
-        combineTokensWithinMilliseconds: 1500,
+        combineTokensWithinMilliseconds: 950,
       }),
     [],
   );
@@ -39,20 +39,20 @@ export const Captions: React.FC = () => {
         pointerEvents: 'none',
         justifyContent: 'flex-end',
         alignItems: 'center',
-        paddingBottom: 350,
-        paddingLeft: 90,
+        paddingBottom: 340,
+        paddingLeft: 80,
         paddingRight: 140,
       }}
     >
       <div
         style={{
           fontFamily: '"Noto Sans Telugu", system-ui, sans-serif',
-          fontSize: 44,
+          fontSize: 46,
           fontWeight: 800,
           lineHeight: 1.35,
           textAlign: 'center',
           color: '#FFFFFF',
-          textShadow: '0 4px 16px rgba(0, 0, 0, 0.96), 0 2px 4px rgba(0, 0, 0, 0.95)',
+          textShadow: '0 4px 18px rgba(0, 0, 0, 0.98), 0 2px 6px rgba(0, 0, 0, 0.96)',
         }}
       >
         {activePage.tokens.map((token, idx) => {
@@ -61,7 +61,7 @@ export const Captions: React.FC = () => {
             <span
               key={`${token.fromMs}-${idx}`}
               style={{
-                color: isCurrent ? '#FF6B2B' : '#FFFFFF',
+                color: isCurrent ? '#FF7A00' : '#FFFFFF',
               }}
             >
               {token.text}

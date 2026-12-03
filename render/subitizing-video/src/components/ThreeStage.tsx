@@ -1,69 +1,156 @@
 import React, {useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
+import * as THREE from 'three';
 import {AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig} from 'remotion';
 
-export type CameraKeyframe = {
-  frame: number;
-  pos: [number, number, number];
-  target: [number, number, number];
+export type CameraShot = {
+  startFrame: number;
+  endFrame: number;
+  fromPos: [number, number, number];
+  toPos: [number, number, number];
+  fromTarget: [number, number, number];
+  toTarget: [number, number, number];
+  rollDeg?: number;
+  shake?: number;
+  fov?: number;
 };
 
-const CameraRig: React.FC<{keyframes: CameraKeyframe[]; shakeIntensity?: number}> = ({
-  keyframes,
-  shakeIntensity = 0,
-}) => {
+const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
   const frame = useCurrentFrame();
   const {camera} = useThree();
 
-  let p: [number, number, number] = keyframes[0].pos;
-  let t: [number, number, number] = keyframes[0].target;
+  const activeShot = useMemo(() => {
+    return (
+      shots.find((s) => frame >= s.startFrame && frame < s.endFrame) ??
+      shots[shots.length - 1]
+    );
+  }, [shots, frame]);
 
-  if (keyframes.length >= 2) {
-    let i = 0;
-    while (i < keyframes.length - 2 && frame > keyframes[i + 1].frame) {
-      i++;
-    }
-    const a = keyframes[i];
-    const b = keyframes[i + 1];
-    const progress = interpolate(frame, [a.frame, b.frame], [0, 1], {
+  const progress = interpolate(
+    frame,
+    [activeShot.startFrame, Math.max(activeShot.startFrame + 1, activeShot.endFrame)],
+    [0, 1],
+    {
       extrapolateLeft: 'clamp',
       extrapolateRight: 'clamp',
-      easing: Easing.inOut(Easing.cubic),
-    });
-    p = [
-      a.pos[0] + (b.pos[0] - a.pos[0]) * progress,
-      a.pos[1] + (b.pos[1] - a.pos[1]) * progress,
-      a.pos[2] + (b.pos[2] - a.pos[2]) * progress,
-    ];
-    t = [
-      a.target[0] + (b.target[0] - a.target[0]) * progress,
-      a.target[1] + (b.target[1] - a.target[1]) * progress,
-      a.target[2] + (b.target[2] - a.target[2]) * progress,
-    ];
+      easing: Easing.inOut(Easing.quad),
+    },
+  );
+
+  const px = activeShot.fromPos[0] + (activeShot.toPos[0] - activeShot.fromPos[0]) * progress;
+  const py = activeShot.fromPos[1] + (activeShot.toPos[1] - activeShot.fromPos[1]) * progress;
+  const pz = activeShot.fromPos[2] + (activeShot.toPos[2] - activeShot.fromPos[2]) * progress;
+
+  const tx = activeShot.fromTarget[0] + (activeShot.toTarget[0] - activeShot.fromTarget[0]) * progress;
+  const ty = activeShot.fromTarget[1] + (activeShot.toTarget[1] - activeShot.fromTarget[1]) * progress;
+  const tz = activeShot.fromTarget[2] + (activeShot.toTarget[2] - activeShot.fromTarget[2]) * progress;
+
+  const shake = activeShot.shake ?? 0;
+  const sx = shake > 0 ? (Math.sin(frame * 1.9) * 0.6 + Math.cos(frame * 3.1) * 0.4) * shake : 0;
+  const sy = shake > 0 ? (Math.cos(frame * 2.3) * 0.7 + Math.sin(frame * 3.7) * 0.3) * shake : 0;
+
+  if (activeShot.fov && camera instanceof THREE.PerspectiveCamera && camera.fov !== activeShot.fov) {
+    camera.fov = activeShot.fov;
+    camera.updateProjectionMatrix();
   }
 
-  const sx = shakeIntensity > 0 ? Math.sin(frame * 2.1) * shakeIntensity : 0;
-  const sy = shakeIntensity > 0 ? Math.cos(frame * 2.7) * shakeIntensity * 0.7 : 0;
-
-  camera.position.set(p[0] + sx, p[1] + sy, p[2]);
-  camera.lookAt(t[0], t[1], t[2]);
+  camera.position.set(px + sx, py + sy, pz);
+  camera.lookAt(tx, ty, tz);
+  if (activeShot.rollDeg) {
+    camera.rotateZ((activeShot.rollDeg * Math.PI) / 180);
+  }
   return null;
 };
 
+let cachedBeamAlphaTex: THREE.DataTexture | null = null;
+function getSoftBeamAlphaTexture(): THREE.DataTexture {
+  if (cachedBeamAlphaTex) return cachedBeamAlphaTex;
+  const w = 16;
+  const h = 64;
+  const data = new Uint8Array(w * h * 4);
+  for (let y = 0; y < h; y++) {
+    // y=0 is bottom in DataTexture, y=h-1 is top
+    const v = y / (h - 1);
+    const bottomFade = Math.min(1, v / 0.28);
+    const topFade = Math.min(1, (1 - v) / 0.14);
+    const alpha = Math.pow(bottomFade * topFade, 1.35);
+    const val = Math.round(alpha * 255);
+    for (let x = 0; x < w; x++) {
+      const idx = (y * w + x) * 4;
+      data[idx] = val;
+      data[idx + 1] = val;
+      data[idx + 2] = val;
+      data[idx + 3] = 255;
+    }
+  }
+  const tex = new THREE.DataTexture(data, w, h, THREE.RGBAFormat);
+  tex.needsUpdate = true;
+  cachedBeamAlphaTex = tex;
+  return tex;
+}
+
+export const VolumetricBeam: React.FC<{
+  position: [number, number, number];
+  rotation?: [number, number, number];
+  radiusTop?: number;
+  radiusBottom?: number;
+  height?: number;
+  color?: string;
+  opacity?: number;
+}> = ({
+  position,
+  rotation = [0, 0, 0],
+  radiusTop = 0.25,
+  radiusBottom = 2.4,
+  height = 8,
+  color = '#FFAA44',
+  opacity = 0.14,
+}) => {
+  const alphaTex = useMemo(() => getSoftBeamAlphaTexture(), []);
+  return (
+    <group position={position} rotation={rotation}>
+      <mesh position={[0, -height / 2, 0]}>
+        <cylinderGeometry args={[radiusTop, radiusBottom, height, 24, 1, true]} />
+        <meshBasicMaterial
+          color={color}
+          alphaMap={alphaTex}
+          transparent
+          opacity={opacity}
+          depthWrite={false}
+          side={THREE.FrontSide}
+          blending={THREE.AdditiveBlending}
+        />
+      </mesh>
+      <mesh position={[0, -height / 2, 0]}>
+        <cylinderGeometry args={[radiusTop * 0.45, radiusBottom * 0.55, height, 20, 1, true]} />
+        <meshBasicMaterial
+          color="#FFF7E6"
+          alphaMap={alphaTex}
+          transparent
+          opacity={opacity * 0.7}
+          depthWrite={false}
+          side={THREE.FrontSide}
+          blending={THREE.AdditiveBlending}
+        />
+      </mesh>
+    </group>
+  );
+};
+
 const FloatingDust: React.FC<{count?: number; color?: string}> = ({
-  count = 32,
-  color = '#CBD5E1',
+  count = 40,
+  color = '#E2C9A0',
 }) => {
   const frame = useCurrentFrame();
   const motes = useMemo(
     () =>
       Array.from({length: count}, (_, i) => ({
-        x: (random(`dx-${i}`) - 0.5) * 10,
-        y: random(`dy-${i}`) * 5 + 0.2,
-        z: (random(`dz-${i}`) - 0.5) * 10,
-        speed: 0.008 + random(`ds-${i}`) * 0.015,
-        size: 0.02 + random(`dr-${i}`) * 0.03,
+        x: (random(`v4dx-${i}`) - 0.5) * 12,
+        y: random(`v4dy-${i}`) * 7 + 0.3,
+        z: (random(`v4dz-${i}`) - 0.5) * 10,
+        speed: 0.008 + random(`v4ds-${i}`) * 0.016,
+        size: 0.014 + random(`v4dr-${i}`) * 0.024,
       })),
     [count],
   );
@@ -74,75 +161,94 @@ const FloatingDust: React.FC<{count?: number; color?: string}> = ({
         <mesh
           key={idx}
           position={[
-            m.x + Math.sin(frame * m.speed + idx) * 0.25,
-            m.y + Math.cos(frame * m.speed * 0.8 + idx) * 0.18,
+            m.x + Math.sin(frame * m.speed + idx) * 0.28,
+            m.y + Math.cos(frame * m.speed * 0.8 + idx) * 0.22,
             m.z,
           ]}
         >
-          <sphereGeometry args={[m.size, 6, 6]} />
-          <meshBasicMaterial color={color} transparent opacity={0.45} />
+          <sphereGeometry args={[m.size, 5, 5]} />
+          <meshBasicMaterial color={color} transparent opacity={0.42} />
         </mesh>
       ))}
     </group>
   );
 };
 
+export type MoodPreset = {
+  skyTop: string;
+  skyBottom: string;
+  fogColor: string;
+  fogNear: number;
+  fogFar: number;
+  hemiSky: string;
+  hemiGround: string;
+  hemiIntensity: number;
+  keyColor: string;
+  keyIntensity: number;
+  rimColor: string;
+  rimIntensity: number;
+  dustColor: string;
+};
+
 export const ThreeStage: React.FC<{
-  keyframes: CameraKeyframe[];
-  fov?: number;
-  skyTop?: string;
-  skyBottom?: string;
-  fogColor?: string;
-  rimColor?: string;
-  shakeIntensity?: number;
-  dustColor?: string;
+  shots: CameraShot[];
+  mood: MoodPreset;
   children: React.ReactNode;
-}> = ({
-  keyframes,
-  fov = 40,
-  skyTop = '#070B14',
-  skyBottom = '#11192C',
-  fogColor = '#0A0F1C',
-  rimColor = '#FF4F1A',
-  shakeIntensity = 0,
-  dustColor = '#94A3B8',
-  children,
-}) => {
+}> = ({shots, mood, children}) => {
+  const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
+
+  // Deterministic film grain pattern seed shifts subtly each frame
+  const grainOffsetX = (frame * 37) % 100;
+  const grainOffsetY = (frame * 53) % 100;
 
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 35%, ${skyBottom} 0%, ${skyTop} 85%)`,
+        background: `linear-gradient(180deg, ${mood.skyTop} 0%, ${mood.skyBottom} 100%)`,
       }}
     >
       <ThreeCanvas
         width={width}
         height={height}
         shadows
-        camera={{fov, near: 0.1, far: 100, position: keyframes[0].pos}}
+        camera={{fov: shots[0]?.fov ?? 42, near: 0.1, far: 120, position: shots[0]?.fromPos ?? [0, 3, 10]}}
       >
-        <fog attach="fog" args={[fogColor, 12, 36]} />
-        <hemisphereLight args={['#334155', '#090D16', 0.6]} />
+        <fog attach="fog" args={[mood.fogColor, mood.fogNear, mood.fogFar]} />
+        <hemisphereLight args={[mood.hemiSky, mood.hemiGround, mood.hemiIntensity]} />
         <directionalLight
           position={[6, 12, 8]}
-          intensity={1.55}
-          color="#E2E8F0"
+          intensity={mood.keyIntensity}
+          color={mood.keyColor}
           castShadow
           shadow-mapSize-width={1024}
           shadow-mapSize-height={1024}
+          shadow-bias={-0.0005}
         />
-        <directionalLight position={[-7, 4, -6]} intensity={0.95} color={rimColor} />
-        <CameraRig keyframes={keyframes} shakeIntensity={shakeIntensity} />
-        <FloatingDust color={dustColor} />
+        <directionalLight position={[-7, 5, -7]} intensity={mood.rimIntensity} color={mood.rimColor} />
+        <CameraDirector shots={shots} />
+        <FloatingDust color={mood.dustColor} />
         {children}
       </ThreeCanvas>
-      {/* Subtle cinematic vignette */}
+
+      {/* Subtle cinematic film vignette */}
       <AbsoluteFill
         style={{
           pointerEvents: 'none',
           background:
-            'radial-gradient(circle at 50% 45%, transparent 55%, rgba(2, 6, 15, 0.58) 100%)',
+            'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 48%, rgba(4, 6, 11, 0.68) 100%)',
+        }}
+      />
+
+      {/* Lightweight deterministic film grain */}
+      <AbsoluteFill
+        style={{
+          pointerEvents: 'none',
+          opacity: 0.055,
+          mixBlendMode: 'overlay',
+          backgroundImage: `radial-gradient(rgba(255,255,255,0.6) 1px, transparent 0), radial-gradient(rgba(0,0,0,0.65) 1px, transparent 0)`,
+          backgroundSize: '4px 4px',
+          backgroundPosition: `${grainOffsetX}px ${grainOffsetY}px, ${grainOffsetX + 2}px ${grainOffsetY + 2}px`,
         }}
       />
     </AbsoluteFill>
