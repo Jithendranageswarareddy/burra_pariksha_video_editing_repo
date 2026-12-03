@@ -172,11 +172,17 @@ Each asset entry requires: `id`, `type` (`glb` | `svg` | `png` | `mp4` | `font` 
 
 ## 6. Split Phase A Implementation Plan (No Implementation Started)
 
-### Phase A1 — Existing Project Backup & Git Migration
-- **Deliverables:** Full verified filesystem backup of `render/subitizing-video/` + `output/video/`, un-nested `render/subitizing-video` tracked directly in root GitHub repo.
-- **Verification:** SHA-256 manifest match between original and backup; `git ls-files render/subitizing-video/src` lists `Composition.tsx`, `Root.tsx`, `index.ts`.
-- **Rollback:** Restore `render/subitizing-video/` (including `.git/`) from timestamped backup archive and reset root index (`git reset --hard <pre-A1-sha>`).
-- **Gate:** Explicit Product Owner approval required before proceeding to Phase A2.
+### Phase A1 — Existing Project Backup & Git Migration (Gated Sub-Stages)
+Phase A1 is strictly divided into **5 sequential gates** (no auto-commit, no auto-push):
+1. **A1.1 — Parent & Nested Repo Snapshot + Recursive Backup:** Capture root repo state (`HEAD`, branch, remotes, `git status --porcelain=v2`, staged/unstaged diffs, untracked list) and create a full recursive backup of `render/subitizing-video/` (including hidden files and `.git/`) + `output/video/`, with a complete SHA-256 manifest and separate nested `.git` bundle/fsck check.
+2. **A1.2 — Pre-Migration Backup Restoration Test:** Restore the backup into a temporary verification directory outside the repo and verify 100% file count, size, relative paths, and SHA-256 match + `git -C <restored> status`. Any mismatch halts A1 immediately.
+3. **A1.3 — Local Git Migration:** Remove gitlink `160000` (`git rm --cached render/subitizing-video`), remove `render/subitizing-video/.git/`, stage intended `render/subitizing-video/` files (verifying `node_modules/` and `.remotion/` are excluded).
+4. **A1.4 — Local Migration Verification & Product Owner Review:** Verify no `160000` gitlink remains, all required source/config/lockfiles/assets are staged, staged diff is clean, and basic project validation (`npm run lint` / `npx tsc --noEmit` in `render/subitizing-video`) passes. Stop for **Product Owner review**.
+5. **A1.5 — Separate Commit & Push Gates:**
+   - **Commit Gate:** Execute `git commit` **only** after explicit Product Owner approval of A1.4.
+   - **Push Gate:** Execute `git push origin main` **only** after separate explicit Product Owner approval.
+- **Rollback:** Full non-destructive restoration procedure documented in Section 8 (never uses destructive `git reset --hard` over pre-A1 changes).
+- **Gate to Phase A2:** Explicit Product Owner approval required after A1 completion.
 
 ### Phase A2 — Permanent Production Rules & Schema Validation
 - **Deliverables:** `input/Video output rules/rules.json`, `input/Video output rules/PRODUCTION_RULES.md`, JSON schemas under `schemas/` (`rules.schema.json`, `production_status.schema.json`, `assets_manifest.schema.json`, `scenes.schema.json`), and schema validation script.
@@ -208,11 +214,47 @@ Each asset entry requires: `id`, `type` (`glb` | `svg` | `png` | `mp4` | `font` 
 
 ## 8. Backup, Rollback & Git Migration Procedures (Phase A1 Detail)
 
-Because `render/subitizing-video/.git` has **uncommitted changes** (`M src/Composition.tsx`, `M src/Root.tsx`, `?? public/`) that `git bundle` does **not** capture:
-1. **Complete Pre-Migration Backup:** Copy the entire `render/subitizing-video/` working tree (excluding `node_modules/`), `output/video/`, and `render/subitizing-video/.git` into a timestamped backup directory outside the repo (e.g., `../_backups/pre_A1_<timestamp>/`) **plus** create `render_subitizing.bundle` from `render/subitizing-video/.git`.
-2. **Verify Backup Integrity:** Compare file count and SHA-256 hashes of `Composition.tsx`, `Root.tsx`, `index.ts`, `public/audio.mp3`, `package.json`, `package-lock.json`, `remotion.config.ts`, `tsconfig.json`, and `output/video/*.mp4` against the backup. Abort if any mismatch.
-3. **Migrate Safely:** `git rm --cached render/subitizing-video` → remove `render/subitizing-video/.git/` → verify `render/*/node_modules/` is ignored → `git add render/subitizing-video` → verify `git diff --cached --stat` shows all `src/` & config files → commit & push.
-4. **Rollback:** Restore `render/subitizing-video/` from `../_backups/pre_A1_<timestamp>/` and `git reset --hard <pre-A1-commit>`.
+### 8.1 Parent Repository Safety Snapshot (Pre-Migration)
+Before touching the `160000` gitlink or any file, capture and save to `../_backups/pre_A1_<timestamp>/parent_repo_state/`:
+- Current branch (`git branch --show-current`) and `HEAD` SHA (`git rev-parse HEAD`).
+- Remote configuration (`git remote -v`).
+- `git status --porcelain=v2 --untracked-files=all` → `status_porcelain_v2.txt`.
+- Staged diff (`git diff --cached > staged.patch`) and unstaged diff (`git diff > unstaged.patch`).
+- Full index snapshot (`git ls-files -s > index_ls_files.txt`) and untracked file list.
+- **Rule:** Never discard, overwrite, or reset pre-existing root repository changes.
+
+### 8.2 Complete Recursive Backup & Exclusions
+Copy the entire `render/subitizing-video/` tree (preserving hidden files `.gitignore`, `.prettierrc`, `.git/`) and `output/video/` into `../_backups/pre_A1_<timestamp>/`:
+- **Included (Verified):** `src/` (`Composition.tsx`, `Root.tsx`, `index.ts`), `public/` (`audio.mp3`), `package.json`, `package-lock.json`, `remotion.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `.prettierrc`, `.gitignore`, `README.md`, `render/subitizing-video/.git/`, and `output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02.mp4`.
+- **Explicitly Excluded Directories (Safe to Exclude):**
+  - `render/subitizing-video/node_modules/` — Reproducible from `package-lock.json` via `npm ci`; ~338 npm packages including Chromium/FFmpeg binaries (~300+ MB).
+  - `render/subitizing-video/.remotion/` / `dist/` / `build/` (if present) — Regenerable build/render caches.
+- **Recursive Inventory & SHA-256 Manifest:** Generate `backup_manifest.json` recording `{ relativePath, sizeBytes, sha256 }` for every included file in both the original tree and the backup tree.
+
+### 8.3 Backup Verification & Pre-Migration Restoration Test
+1. **Hash & Count Verification:** Programmatically compare `original_manifest.json` vs. `backup_manifest.json` — total file count, every relative path, every byte size, and every SHA-256 hash must match 100%.
+2. **Nested `.git` Separate Verification:** Create `nested_repo.bundle` (`git -C render/subitizing-video bundle create ... --all`), run `git bundle verify`, and run `git -C <backup>/.git fsck --full` + `git -C <backup> status --porcelain=v2` to verify nested Git history and uncommitted state (`M src/Composition.tsx`, `M src/Root.tsx`, `?? public/`) are intact.
+3. **Restoration Test:** Extract/copy the backup into a temporary test folder (`../_backups/restore_test_<timestamp>/`), re-compute SHA-256 hashes on all restored files, and verify `git -C <restore_test> log -n 1` (`880e7f1`) + `git status` match pre-migration state. Delete temp test folder after verification.
+4. **Stop Condition:** Any missing file, size/hash mismatch, `fsck` error, or failed restoration test **aborts Phase A1 immediately**.
+
+### 8.4 Local Git Migration (No Auto-Commit / No Auto-Push)
+1. Remove only the root index gitlink: `git rm --cached render/subitizing-video` (leaves working tree intact).
+2. Remove `render/subitizing-video/.git/`.
+3. Verify `.gitignore` excludes `node_modules/`, `.remotion/`, `dist/`, `build/`, `*.log`.
+4. Stage `render/subitizing-video/`: `git add render/subitizing-video`.
+5. **Local Migration Verification:**
+   - `git ls-files -s render/subitizing-video` confirms **zero `160000` entries** and all `100644` files (`src/*`, `package.json`, `package-lock.json`, `remotion.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `.prettierrc`, `.gitignore`, `public/audio.mp3`) are staged.
+   - Verify `node_modules/` is **not** staged and no required source/asset is ignored.
+   - Inspect `git diff --cached --stat` to confirm only intended migration files are staged.
+   - Run basic project validation inside `render/subitizing-video`: `npm run lint` (`eslint src && tsc`).
+6. **Stop for Product Owner Review**, followed by **separate explicit approval for `git commit`** and **separate explicit approval for `git push origin main`**.
+
+### 8.5 Safe Non-Destructive Rollback Procedure
+If any issue occurs during or after local migration (never use destructive `git reset --hard` over pre-A1 changes):
+1. **Restore Root Index:** Unstage migration changes (`git restore --staged render/subitizing-video` or `git reset HEAD -- render/subitizing-video`) and re-apply `index_ls_files.txt` / `staged.patch` if any pre-A1 staged changes existed.
+2. **Restore Nested Remotion Working Tree & `.git`:** Remove the migrated `render/subitizing-video/` (preserving `node_modules/` or moving it aside temporarily) and copy the verified `../_backups/pre_A1_<timestamp>/render/subitizing-video/` (including `.git/`) back into place.
+3. **Restore Pre-Existing Root Uncommitted/Untracked State:** Verify `unstaged.patch` and untracked files match `status_porcelain_v2.txt` (re-applying only if touched).
+4. **Verify Restored State:** Re-run SHA-256 comparison against `original_manifest.json`, verify `git branch --show-current` + `git rev-parse HEAD` match original branch/commit, and verify `git status --porcelain=v2` + `git -C render/subitizing-video status --short` match the pre-A1 snapshot.
 
 ---
 
@@ -227,7 +269,12 @@ Stage 11 computes the required inspection set dynamically from `05_scenes.json` 
 - **Static Shots:** Valid whenever `06_storyboard.md` marks `purpose: "comprehension-hold" | "counting-challenge"` and visual readability/contrast pass.
 
 ### Test Plan & Objective Completion Criteria
-- **A1:** Backup SHA-256 verification passes 100%; `git ls-files` tracks `render/subitizing-video/src/*`.
+- **A1 Objective Completion Criteria:**
+  - Parent repo snapshot captured (`HEAD`, branch, remotes, `status --porcelain=v2`, diffs, untracked files).
+  - Recursive backup + SHA-256 manifest match 100% (paths, counts, sizes, hashes); nested `.git` bundle/fsck verified; restoration test passed.
+  - `git ls-files -s render/subitizing-video` shows zero `160000` gitlinks, all required source/config/lockfiles/assets tracked, zero `node_modules` staged.
+  - `npm run lint` (`eslint src && tsc`) passes in `render/subitizing-video`.
+  - Separate Product Owner approvals obtained for (a) local migration review, (b) `git commit`, and (c) `git push origin main`.
 - **A2–A3:** Schema validator passes `rules.json`, `skill-registry.json`, and rejects invalid fixtures; all registry paths resolve `True`.
 - **Stage 3 Pilot Test:** 15-second Telugu alignment test on `AUD_PROD_TOP001_...mp3` documents actual word-timing drift before selecting local `faster-whisper` vs. cloud STT.
 - **Stage 11–12 Benchmark:** Output duration within `±1/fps` (`±0.033s`) of input MP3 (`74.544s`), zero clipping (`TP <= -1.0 dBTP`), and 100% of adaptive QA frames pass visual inspection.
