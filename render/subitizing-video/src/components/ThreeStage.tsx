@@ -1,7 +1,7 @@
-import React from 'react';
+import React, {useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
-import {AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig} from 'remotion';
 
 export type CameraKeyframe = {
   frame: number;
@@ -9,7 +9,10 @@ export type CameraKeyframe = {
   target: [number, number, number];
 };
 
-const CameraRig: React.FC<{keyframes: CameraKeyframe[]}> = ({keyframes}) => {
+const CameraRig: React.FC<{keyframes: CameraKeyframe[]; shakeIntensity?: number}> = ({
+  keyframes,
+  shakeIntensity = 0,
+}) => {
   const frame = useCurrentFrame();
   const {camera} = useThree();
 
@@ -40,9 +43,48 @@ const CameraRig: React.FC<{keyframes: CameraKeyframe[]}> = ({keyframes}) => {
     ];
   }
 
-  camera.position.set(p[0], p[1], p[2]);
+  const sx = shakeIntensity > 0 ? Math.sin(frame * 2.1) * shakeIntensity : 0;
+  const sy = shakeIntensity > 0 ? Math.cos(frame * 2.7) * shakeIntensity * 0.7 : 0;
+
+  camera.position.set(p[0] + sx, p[1] + sy, p[2]);
   camera.lookAt(t[0], t[1], t[2]);
   return null;
+};
+
+const FloatingDust: React.FC<{count?: number; color?: string}> = ({
+  count = 32,
+  color = '#CBD5E1',
+}) => {
+  const frame = useCurrentFrame();
+  const motes = useMemo(
+    () =>
+      Array.from({length: count}, (_, i) => ({
+        x: (random(`dx-${i}`) - 0.5) * 10,
+        y: random(`dy-${i}`) * 5 + 0.2,
+        z: (random(`dz-${i}`) - 0.5) * 10,
+        speed: 0.008 + random(`ds-${i}`) * 0.015,
+        size: 0.02 + random(`dr-${i}`) * 0.03,
+      })),
+    [count],
+  );
+
+  return (
+    <group>
+      {motes.map((m, idx) => (
+        <mesh
+          key={idx}
+          position={[
+            m.x + Math.sin(frame * m.speed + idx) * 0.25,
+            m.y + Math.cos(frame * m.speed * 0.8 + idx) * 0.18,
+            m.z,
+          ]}
+        >
+          <sphereGeometry args={[m.size, 6, 6]} />
+          <meshBasicMaterial color={color} transparent opacity={0.45} />
+        </mesh>
+      ))}
+    </group>
+  );
 };
 
 export const ThreeStage: React.FC<{
@@ -51,13 +93,19 @@ export const ThreeStage: React.FC<{
   skyTop?: string;
   skyBottom?: string;
   fogColor?: string;
+  rimColor?: string;
+  shakeIntensity?: number;
+  dustColor?: string;
   children: React.ReactNode;
 }> = ({
   keyframes,
   fov = 40,
-  skyTop = '#7CC4FA',
-  skyBottom = '#EAF5FF',
-  fogColor = '#EAF5FF',
+  skyTop = '#070B14',
+  skyBottom = '#11192C',
+  fogColor = '#0A0F1C',
+  rimColor = '#FF4F1A',
+  shakeIntensity = 0,
+  dustColor = '#94A3B8',
   children,
 }) => {
   const {width, height} = useVideoConfig();
@@ -65,7 +113,7 @@ export const ThreeStage: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `linear-gradient(180deg, ${skyTop} 0%, ${skyBottom} 68%, #F7F4EC 100%)`,
+        background: `radial-gradient(circle at 50% 35%, ${skyBottom} 0%, ${skyTop} 85%)`,
       }}
     >
       <ThreeCanvas
@@ -74,20 +122,29 @@ export const ThreeStage: React.FC<{
         shadows
         camera={{fov, near: 0.1, far: 100, position: keyframes[0].pos}}
       >
-        <fog attach="fog" args={[fogColor, 18, 52]} />
-        <hemisphereLight args={['#E0F2FE', '#D6C5A5', 0.9]} />
+        <fog attach="fog" args={[fogColor, 12, 36]} />
+        <hemisphereLight args={['#334155', '#090D16', 0.6]} />
         <directionalLight
-          position={[8, 14, 10]}
-          intensity={1.75}
-          color="#FFF7ED"
+          position={[6, 12, 8]}
+          intensity={1.55}
+          color="#E2E8F0"
           castShadow
           shadow-mapSize-width={1024}
           shadow-mapSize-height={1024}
         />
-        <directionalLight position={[-6, 6, -8]} intensity={0.45} color="#BFDBFE" />
-        <CameraRig keyframes={keyframes} />
+        <directionalLight position={[-7, 4, -6]} intensity={0.95} color={rimColor} />
+        <CameraRig keyframes={keyframes} shakeIntensity={shakeIntensity} />
+        <FloatingDust color={dustColor} />
         {children}
       </ThreeCanvas>
+      {/* Subtle cinematic vignette */}
+      <AbsoluteFill
+        style={{
+          pointerEvents: 'none',
+          background:
+            'radial-gradient(circle at 50% 45%, transparent 55%, rgba(2, 6, 15, 0.58) 100%)',
+        }}
+      />
     </AbsoluteFill>
   );
 };

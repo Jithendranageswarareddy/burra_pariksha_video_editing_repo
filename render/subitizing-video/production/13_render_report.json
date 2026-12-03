@@ -1,7 +1,8 @@
 {
   "schemaVersion": "1.0.0",
+  "edition": "v3-masterpiece-thriller",
   "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
-  "outputPath": "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v2.mp4",
+  "outputPath": "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v3.mp4",
   "renderConfig": {
     "concurrency": 2,
     "glBackend": "angle",
@@ -14,8 +15,8 @@
   "ffprobeTelemetry": {
     "durationSec": 74.517,
     "nbFrames": 2235,
-    "sizeBytes": 10908049,
-    "videoBitrateBps": 844767,
+    "sizeBytes": 13798866,
+    "videoBitrateBps": 1155186,
     "audioCodec": "aac",
     "audioSampleRate": 48000,
     "audioChannels": 2,
@@ -23,5 +24,5 @@
   },
   "durationDeltaVsInputSec": 0.027,
   "status": "PASSED",
-  "renderedAt": "2026-12-03T17:57:42Z"
+  "renderedAt": "2026-12-03T18:52:45Z"
 }

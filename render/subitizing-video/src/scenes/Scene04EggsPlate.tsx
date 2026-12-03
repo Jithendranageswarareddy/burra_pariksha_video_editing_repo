@@ -4,9 +4,9 @@ import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 import {GlbModel} from '../components/GlbModel';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [-1.8, 4.2, 5.6], target: [-1.6, 0.2, 0]},
-  {frame: 180, pos: [-1.4, 3.8, 5.0], target: [-1.4, 0.2, 0]},
-  {frame: 286, pos: [1.8, 3.6, 5.2], target: [1.6, 0.2, 0]},
+  {frame: 0, pos: [-1.8, 4.2, 5.8], target: [-1.6, 0.2, 0]},
+  {frame: 170, pos: [-1.4, 3.8, 5.2], target: [-1.4, 0.2, 0]},
+  {frame: 286, pos: [1.8, 3.8, 5.6], target: [1.6, 0.2, 0]},
 ];
 
 export const Scene04EggsPlate: React.FC = () => {
@@ -37,23 +37,22 @@ export const Scene04EggsPlate: React.FC = () => {
       <ThreeStage
         keyframes={KEYFRAMES}
         fov={38}
-        skyTop="#FEF3C7"
-        skyBottom="#F7F4EC"
-        fogColor="#FFFBEB"
+        skyTop="#090D16"
+        skyBottom="#1E293B"
+        fogColor="#0F172A"
+        rimColor="#F59E0B"
+        shakeIntensity={frame >= 195 ? 0.03 : 0}
       >
-        {/* Warm sunlit wooden kitchen table */}
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow>
           <planeGeometry args={[24, 16]} />
-          <meshStandardMaterial color="#D6B083" roughness={0.75} />
+          <meshStandardMaterial color="#1E293B" roughness={0.78} />
         </mesh>
 
-        {/* Left Ceramic Plate + 3 Eggs */}
         <GlbModel assetPath="assets/plate.glb" position={[-1.6, 0.01, 0]} scale={1.15} />
         {leftEggs.map((p, i) => (
           <GlbModel key={`le-${i}`} assetPath="assets/egg.glb" position={p} scale={0.75 * leftPop} />
         ))}
 
-        {/* Right Ceramic Plate + 7 Eggs */}
         <GlbModel assetPath="assets/plate.glb" position={[1.6, 0.01, 0]} scale={1.25} />
         {rightEggs.map((p, i) => (
           <GlbModel key={`re-${i}`} assetPath="assets/egg.glb" position={p} scale={0.68 * rightPop} />
@@ -63,35 +62,35 @@ export const Scene04EggsPlate: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: 240,
+          top: 230,
           left: 80,
           backgroundColor: 'rgba(22, 163, 74, 0.92)',
           color: '#FFFFFF',
           padding: '12px 26px',
           borderRadius: 999,
           fontSize: 32,
-          fontWeight: 800,
+          fontWeight: 900,
           opacity: interpolate(frame, [75, 95], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
         }}
       >
-        3 EGGS ✓ INSTANT
+        3 EGGS — GRABBED INSTANTLY ✓
       </div>
 
       <div
         style={{
           position: 'absolute',
-          top: 240,
-          right: 110,
-          backgroundColor: 'rgba(234, 88, 12, 0.92)',
+          top: 230,
+          right: 90,
+          backgroundColor: 'rgba(220, 38, 38, 0.94)',
           color: '#FFFFFF',
           padding: '12px 26px',
           borderRadius: 999,
           fontSize: 32,
-          fontWeight: 800,
+          fontWeight: 900,
           opacity: interpolate(frame, [190, 210], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
         }}
       >
-        7 EGGS • COUNT
+        7 EGGS — TIME DELAY!
       </div>
     </AbsoluteFill>
   );

@@ -24,26 +24,27 @@ export const Scene06ChallengeCta: React.FC = () => {
       <ThreeStage
         keyframes={KEYFRAMES}
         fov={40}
-        skyTop="#DBEAFE"
-        skyBottom="#F7F4EC"
-        fogColor="#F8FAFC"
+        skyTop="#070B14"
+        skyBottom="#141F38"
+        fogColor="#0A101E"
+        rimColor="#FF6B2B"
       >
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.2, 0]} receiveShadow>
           <planeGeometry args={[30, 30]} />
-          <meshStandardMaterial color="#EFECE3" roughness={0.85} />
+          <meshStandardMaterial color="#0F172A" roughness={0.85} />
         </mesh>
 
-        {/* 5 Distinct 3D Objects on Pedestal (Intentional Static Hold for Counting Challenge) */}
+        {/* 5 Distinct 3D Objects on Pedestal */}
         <GlbModel assetPath="assets/bird.glb" position={[-1.9, 0.2, 0.2]} scale={0.75} />
         <GlbModel assetPath="assets/egg.glb" position={[-0.95, 0.1, -0.3]} scale={0.95} />
         <GlbModel assetPath="assets/key.glb" position={[0, 0.25, 0.3]} rotation={[0.4, 0.5, 0]} scale={0.95} />
         <mesh position={[0.95, 0.4, -0.2]} castShadow>
           <boxGeometry args={[0.62, 0.62, 0.62]} />
-          <meshStandardMaterial color="#EA580C" roughness={0.35} />
+          <meshStandardMaterial color="#FF6B2B" roughness={0.35} />
         </mesh>
         <mesh position={[1.9, 0.45, 0.15]} castShadow>
           <octahedronGeometry args={[0.45]} />
-          <meshStandardMaterial color="#2563EB" roughness={0.3} />
+          <meshStandardMaterial color="#38BDF8" roughness={0.3} />
         </mesh>
       </ThreeStage>
 
@@ -59,15 +60,16 @@ export const Scene06ChallengeCta: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 56,
+            fontSize: 54,
             fontWeight: 900,
-            color: '#1E293B',
+            color: '#FFFFFF',
+            textShadow: '0 4px 18px rgba(0,0,0,0.85)',
             fontFamily: '"Noto Sans Telugu", system-ui, sans-serif',
           }}
         >
           ఎన్ని వస్తువులు కనిపిస్తున్నాయి?
         </div>
-        <div style={{fontSize: 30, fontWeight: 700, color: '#EA580C', marginTop: 10}}>
+        <div style={{fontSize: 30, fontWeight: 800, color: '#FF6B2B', marginTop: 10}}>
           COMMENT YOUR ANSWER BELOW!
         </div>
       </div>
@@ -86,13 +88,13 @@ export const Scene06ChallengeCta: React.FC = () => {
         >
           <div
             style={{
-              backgroundColor: '#2563EB',
+              backgroundColor: '#FF6B2B',
               color: '#FFFFFF',
               padding: '22px 46px',
               borderRadius: 999,
-              fontSize: 40,
+              fontSize: 38,
               fontWeight: 900,
-              boxShadow: '0 14px 36px rgba(37, 99, 235, 0.35)',
+              boxShadow: '0 0 36px rgba(255, 107, 43, 0.65)',
               fontFamily: '"Noto Sans Telugu", system-ui, sans-serif',
             }}
           >

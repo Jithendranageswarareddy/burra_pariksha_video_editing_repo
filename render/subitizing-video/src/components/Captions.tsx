@@ -20,7 +20,7 @@ export const Captions: React.FC = () => {
     () =>
       createTikTokStyleCaptions({
         captions: rawCaptions,
-        combineTokensWithinMilliseconds: 1600,
+        combineTokensWithinMilliseconds: 1500,
       }),
     [],
   );
@@ -39,7 +39,7 @@ export const Captions: React.FC = () => {
         pointerEvents: 'none',
         justifyContent: 'flex-end',
         alignItems: 'center',
-        paddingBottom: 340,
+        paddingBottom: 350,
         paddingLeft: 90,
         paddingRight: 140,
       }}
@@ -49,23 +49,19 @@ export const Captions: React.FC = () => {
           fontFamily: '"Noto Sans Telugu", system-ui, sans-serif',
           fontSize: 44,
           fontWeight: 800,
-          lineHeight: 1.38,
+          lineHeight: 1.35,
           textAlign: 'center',
           color: '#FFFFFF',
-          textShadow: '0 4px 14px rgba(15, 23, 42, 0.92), 0 1px 3px rgba(0,0,0,0.9)',
-          backgroundColor: 'rgba(15, 23, 42, 0.35)',
-          padding: '10px 22px',
-          borderRadius: 14,
+          textShadow: '0 4px 16px rgba(0, 0, 0, 0.96), 0 2px 4px rgba(0, 0, 0, 0.95)',
         }}
       >
         {activePage.tokens.map((token, idx) => {
-          const isCurrent =
-            currentMs >= token.fromMs && currentMs < token.toMs;
+          const isCurrent = currentMs >= token.fromMs && currentMs < token.toMs;
           return (
             <span
               key={`${token.fromMs}-${idx}`}
               style={{
-                color: isCurrent ? '#FBBF24' : '#FFFFFF',
+                color: isCurrent ? '#FF6B2B' : '#FFFFFF',
               }}
             >
               {token.text}

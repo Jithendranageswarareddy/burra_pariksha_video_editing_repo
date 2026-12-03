@@ -236,20 +236,20 @@
       "lastError": null
     },
     "12": {
-      "stageVersion": "1.0.0",
+      "stageVersion": "2.0.0-v3",
       "status": "completed",
       "startedAt": "2026-12-03T17:58:23.733Z",
-      "completedAt": "2026-12-03T17:58:23.733Z",
+      "completedAt": "2026-12-03T18:53:17.445Z",
       "inputHashes": {
         "12_qa_report.md": "0b53e77a4c6031670441179e0a5830c7f3a1983d141293c7b6e17600203c438b"
       },
       "outputFiles": [
         "13_render_report.json",
-        "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v2.mp4"
+        "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v3.mp4"
       ],
       "outputHashes": {
-        "13_render_report.json": "cd786bb95af822b64c694d22871d0f8260332f39894d492c6b7e4fad01219161",
-        "v2.mp4": "b093a6c0557409f03ea6c7f7c262436035e2f657fd5c7cfd530ee6c5bf6159e9"
+        "13_render_report.json": "56b4989c912a3652c198961cf2a697fd9e2860971ecadac9d850a7bbad7190d7",
+        "v3.mp4": "731ad242ffd32ed1f1b14b1c97b5a04c9db33b410ab08ba0dd47cb7049dcd29a"
       },
       "validationPassed": true,
       "retryCount": 0,

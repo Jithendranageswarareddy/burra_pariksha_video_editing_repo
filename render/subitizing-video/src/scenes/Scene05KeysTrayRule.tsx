@@ -4,9 +4,9 @@ import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 import {GlbModel} from '../components/GlbModel';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [-1.8, 3.8, 5.2], target: [-1.6, 0.1, 0]},
-  {frame: 100, pos: [1.8, 3.8, 5.0], target: [1.6, 0.1, 0]},
-  {frame: 316, pos: [0, 5.0, 7.4], target: [0, 0.2, 0]},
+  {frame: 0, pos: [-1.8, 3.8, 5.4], target: [-1.6, 0.1, 0]},
+  {frame: 100, pos: [1.8, 3.8, 5.4], target: [1.6, 0.1, 0]},
+  {frame: 316, pos: [0, 5.2, 7.6], target: [0, 0.2, 0]},
 ];
 
 export const Scene05KeysTrayRule: React.FC = () => {
@@ -34,22 +34,22 @@ export const Scene05KeysTrayRule: React.FC = () => {
       <ThreeStage
         keyframes={KEYFRAMES}
         fov={38}
-        skyTop="#E2E8F0"
-        skyBottom="#F7F4EC"
-        fogColor="#F8FAFC"
+        skyTop="#090D16"
+        skyBottom="#1A2234"
+        fogColor="#0D1322"
+        rimColor="#F59E0B"
+        shakeIntensity={frame >= 90 && frame < 165 ? 0.035 : 0}
       >
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow>
           <planeGeometry args={[24, 16]} />
-          <meshStandardMaterial color="#E7DFD1" roughness={0.85} />
+          <meshStandardMaterial color="#111827" roughness={0.85} />
         </mesh>
 
-        {/* Left Wooden Tray + 2 Keys */}
         <GlbModel assetPath="assets/tray.glb" position={[-1.6, 0, 0]} scale={0.95} />
         {twoKeys.map((k, i) => (
           <GlbModel key={`lk-${i}`} assetPath="assets/key.glb" position={k.pos} rotation={k.rot} scale={0.8} />
         ))}
 
-        {/* Right Wooden Tray + 6 Keys */}
         <GlbModel assetPath="assets/tray.glb" position={[1.6, 0, 0]} scale={1.05} />
         {sixKeys.map((k, i) => (
           <GlbModel key={`rk-${i}`} assetPath="assets/key.glb" position={k.pos} rotation={k.rot} scale={0.72} />
@@ -60,41 +60,41 @@ export const Scene05KeysTrayRule: React.FC = () => {
         <div
           style={{
             position: 'absolute',
-            top: 240,
+            top: 230,
             left: 80,
             right: 80,
             display: 'flex',
             justifyContent: 'center',
-            gap: 28,
+            gap: 24,
             transform: `scale(${ruleProgress})`,
             opacity: interpolate(frame, [155, 175], [0, 1], {extrapolateRight: 'clamp'}),
           }}
         >
           <div
             style={{
-              backgroundColor: 'rgba(37, 99, 235, 0.94)',
+              backgroundColor: 'rgba(22, 163, 74, 0.94)',
               color: '#FFFFFF',
-              padding: '18px 34px',
+              padding: '18px 30px',
               borderRadius: 20,
-              fontSize: 36,
+              fontSize: 34,
               fontWeight: 900,
-              boxShadow: '0 10px 30px rgba(37, 99, 235, 0.25)',
+              boxShadow: '0 0 28px rgba(34, 197, 94, 0.45)',
             }}
           >
-            ≤ 4 PARALLEL
+            ≤ 4 PARALLEL LOCK
           </div>
           <div
             style={{
-              backgroundColor: 'rgba(234, 88, 12, 0.94)',
+              backgroundColor: 'rgba(220, 38, 38, 0.94)',
               color: '#FFFFFF',
-              padding: '18px 34px',
+              padding: '18px 30px',
               borderRadius: 20,
-              fontSize: 36,
+              fontSize: 34,
               fontWeight: 900,
-              boxShadow: '0 10px 30px rgba(234, 88, 12, 0.25)',
+              boxShadow: '0 0 28px rgba(239, 68, 68, 0.45)',
             }}
           >
-            ≥ 5 SERIAL
+            ≥ 5 SERIAL SCAN
           </div>
         </div>
       )}
