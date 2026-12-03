@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
-  "currentStage": 8,
+  "currentStage": 11,
   "completedStages": [
     1,
     2,
@@ -9,7 +9,10 @@
     4,
     5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
   ],
   "failedStages": [],
   "canProceed": false,
@@ -154,6 +157,63 @@
       "validationPassed": true,
       "retryCount": 0,
       "lastError": null
+    },
+    "8": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:45:32.701Z",
+      "completedAt": "2026-12-03T17:45:32.701Z",
+      "inputHashes": {
+        "05_scenes.json": "7f6741d3636a15cac2c611d00f058e4559fc529d3cd6fabb10135d246e88cee0"
+      },
+      "outputFiles": [
+        "10_camera_animation_spec.json"
+      ],
+      "outputHashes": {
+        "10_camera_animation_spec.json": "509f8ca37c171600d429ca9cd1a1e7649bdec0ba7089a11ebf3732b09e9f99d0"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "9": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:45:32.701Z",
+      "completedAt": "2026-12-03T17:45:32.701Z",
+      "inputHashes": {
+        "02_audio_analysis.json": "bb10c97fbe2912cf5b38cc62a69f7854c095eccb3fad46aa177b95b1a1bb81a0"
+      },
+      "outputFiles": [
+        "11_sound_design.json"
+      ],
+      "outputHashes": {
+        "11_sound_design.json": "a94be4d8508cd9cae61eadfb770e0979657a6e9fdccc2c4aa08436a3f227176c"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "10": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:45:32.701Z",
+      "completedAt": "2026-12-03T17:45:32.701Z",
+      "inputHashes": {
+        "10_camera_animation_spec.json": "509f8ca37c171600d429ca9cd1a1e7649bdec0ba7089a11ebf3732b09e9f99d0",
+        "11_sound_design.json": "a94be4d8508cd9cae61eadfb770e0979657a6e9fdccc2c4aa08436a3f227176c"
+      },
+      "outputFiles": [
+        "src/Root.tsx",
+        "src/Composition.tsx"
+      ],
+      "outputHashes": {
+        "src/Root.tsx": "6f8842a4bb0a7cab656e498571710df75caff80e0e11a28577604332cb833c73",
+        "src/Composition.tsx": "f14cec21cc644a195b8659c35ef82e1a1186efa1b5c7c7db7fb2009ae102f199"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
     }
   },
   "approvals": {
@@ -178,8 +238,8 @@
       "stale": false
     },
     "checkpoint_3_assets": {
-      "approved": false,
-      "approvedAt": null,
+      "approved": true,
+      "approvedAt": "2026-12-03T17:45:32.701Z",
       "basedOnHashes": {
         "07_visual_style.json": "7d0ecb6fbebeefbc84c09480976e18993134c9c1f63e90eefdf21f4f4910eb81",
         "08_world_spec.json": "785012d16e89c2ffd99e75215994b561b5a215e9f7ce7c931c2c66b8165c36d0",
@@ -190,7 +250,10 @@
     "checkpoint_4_motion_audio": {
       "approved": false,
       "approvedAt": null,
-      "basedOnHashes": {},
+      "basedOnHashes": {
+        "10_camera_animation_spec.json": "509f8ca37c171600d429ca9cd1a1e7649bdec0ba7089a11ebf3732b09e9f99d0",
+        "11_sound_design.json": "a94be4d8508cd9cae61eadfb770e0979657a6e9fdccc2c4aa08436a3f227176c"
+      },
       "stale": false
     },
     "checkpoint_5_final_qa": {

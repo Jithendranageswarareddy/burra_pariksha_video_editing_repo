@@ -11,8 +11,11 @@
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.2.0",
+    "@remotion/captions": "^4.0.548",
     "@remotion/cli": "4.0.548",
+    "@remotion/media-utils": "^4.0.548",
     "@remotion/three": "^4.0.548",
+    "@remotion/transitions": "^4.0.548",
     "@types/three": "^0.170.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",

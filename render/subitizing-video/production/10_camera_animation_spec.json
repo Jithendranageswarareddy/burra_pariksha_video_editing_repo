@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "totalFrames": 2237,
+  "determinism": "useCurrentFrame-only",
+  "scenes": [
+    {
+      "id": "scene_01_highway_birds",
+      "interval": [0, 545],
+      "camera": {
+        "keyframes": [
+          { "frame": 0, "pos": [0, 1.4, 11.5], "target": [0, 2.2, 0] },
+          { "frame": 94, "pos": [0, 2.5, 8.2], "target": [0, 2.7, 0] },
+          { "frame": 185, "pos": [-1.4, 1.8, 7.6], "target": [-0.8, 1.3, 0] },
+          { "frame": 360, "pos": [1.8, 1.8, 7.6], "target": [0.8, 1.3, 0] },
+          { "frame": 544, "pos": [0.4, 2.1, 8.8], "target": [0, 1.9, 0] }
+        ],
+        "easing": "easeInOutCubic"
+      },
+      "secondaryMotion": ["drifting_clouds", "foreground_grass_sway", "bird_bob_spring"]
+    },
+    {
+      "id": "scene_02_parallel_brain",
+      "interval": [545, 902],
+      "camera": {
+        "keyframes": [
+          { "frame": 545, "pos": [0, 1.8, 8.5], "target": [0, 0.8, 0] },
+          { "frame": 750, "pos": [0, 1.3, 6.2], "target": [0, 0.9, 0] },
+          { "frame": 901, "pos": [0.4, 1.4, 6.4], "target": [0, 0.9, 0] }
+        ],
+        "easing": "easeOutCubic"
+      },
+      "secondaryMotion": ["brain_prism_slow_orbit", "simultaneous_4_sphere_pop", "light_pulse_ring"]
+    },
+    {
+      "id": "scene_03_serial_counting",
+      "interval": [902, 1233],
+      "camera": {
+        "keyframes": [
+          { "frame": 902, "pos": [-1.2, 2.0, 8.0], "target": [-0.5, 0.8, 0] },
+          { "frame": 1150, "pos": [1.2, 1.6, 6.8], "target": [0.5, 0.8, 0] },
+          { "frame": 1232, "pos": [0.6, 1.7, 7.2], "target": [0, 0.8, 0] }
+        ],
+        "easing": "easeInOutCubic"
+      },
+      "secondaryMotion": ["sequential_spotlight_scan_1_to_6", "sphere_scale_emphasis"]
+    },
+    {
+      "id": "scene_04_eggs_plate",
+      "interval": [1233, 1520],
+      "camera": {
+        "keyframes": [
+          { "frame": 1233, "pos": [-1.8, 4.2, 5.6], "target": [-1.6, 0.2, 0] },
+          { "frame": 1425, "pos": [-1.4, 3.8, 5.0], "target": [-1.4, 0.2, 0] },
+          { "frame": 1519, "pos": [1.8, 3.6, 5.2], "target": [1.6, 0.2, 0] }
+        ],
+        "easing": "easeInOutCubic"
+      },
+      "secondaryMotion": ["3_eggs_pop_left", "7_eggs_settle_right"]
+    },
+    {
+      "id": "scene_05_keys_tray_rule",
+      "interval": [1520, 1837],
+      "camera": {
+        "keyframes": [
+          { "frame": 1520, "pos": [-1.8, 3.8, 5.2], "target": [-1.6, 0.1, 0] },
+          { "frame": 1620, "pos": [1.8, 3.8, 5.0], "target": [1.6, 0.1, 0] },
+          { "frame": 1836, "pos": [0, 5.0, 7.4], "target": [0, 0.2, 0] }
+        ],
+        "easing": "easeInOutCubic"
+      },
+      "secondaryMotion": ["key_glint_rotation", "rule_lockup_spring"]
+    },
+    {
+      "id": "scene_06_challenge_cta",
+      "interval": [1837, 2237],
+      "camera": {
+        "keyframes": [
+          { "frame": 1837, "pos": [0, 2.4, 7.5], "target": [0, 0.8, 0] },
+          { "frame": 2030, "pos": [0, 2.4, 7.5], "target": [0, 0.8, 0] },
+          { "frame": 2236, "pos": [0, 2.6, 8.4], "target": [0, 1.0, 0] }
+        ],
+        "easing": "easeOutCubic",
+        "intentionalStaticHold": [1849, 2030]
+      },
+      "secondaryMotion": ["5_challenge_objects_gentle_float", "cta_pill_reveal"]
+    }
+  ]
+}

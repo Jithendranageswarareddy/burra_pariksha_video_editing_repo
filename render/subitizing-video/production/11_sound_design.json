@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "narration": {
+    "path": "audio/narration_mastered.mp3",
+    "loudnorm": "I=-16:TP=-1.5:LRA=11",
+    "volume": 1.0
+  },
+  "bgm": {
+    "path": "audio/bgm_ambient.mp3",
+    "duckingDb": -20,
+    "volume": 0.14,
+    "fadeInFrames": 45,
+    "fadeOutFrames": 60
+  },
+  "sfx": [
+    { "id": "3_birds_pop", "path": "audio/sfx/pop.ogg", "frame": 94, "volume": 0.35, "reason": "3 birds instant recognition" },
+    { "id": "trans_to_parallel", "path": "audio/sfx/swoosh.ogg", "frame": 540, "volume": 0.28, "reason": "Transition into brain parallel mode" },
+    { "id": "4_spheres_ding", "path": "audio/sfx/ding.ogg", "frame": 650, "volume": 0.32, "reason": "4 spheres illuminate simultaneously" },
+    { "id": "trans_to_serial", "path": "audio/sfx/swoosh.ogg", "frame": 897, "volume": 0.28, "reason": "Transition into serial counting mode" },
+    { "id": "serial_tick_1", "path": "audio/sfx/tick.ogg", "frame": 990, "volume": 0.25, "reason": "Serial count step 1" },
+    { "id": "serial_tick_2", "path": "audio/sfx/tick.ogg", "frame": 1020, "volume": 0.25, "reason": "Serial count step 2" },
+    { "id": "serial_tick_3", "path": "audio/sfx/tick.ogg", "frame": 1050, "volume": 0.25, "reason": "Serial count step 3" },
+    { "id": "serial_tick_4", "path": "audio/sfx/tick.ogg", "frame": 1080, "volume": 0.25, "reason": "Serial count step 4" },
+    { "id": "serial_tick_5", "path": "audio/sfx/tick.ogg", "frame": 1110, "volume": 0.25, "reason": "Serial count step 5" },
+    { "id": "serial_tick_6", "path": "audio/sfx/tick.ogg", "frame": 1140, "volume": 0.25, "reason": "Serial count step 6" },
+    { "id": "trans_to_eggs", "path": "audio/sfx/swoosh.ogg", "frame": 1228, "volume": 0.28, "reason": "Transition to kitchen eggs" },
+    { "id": "3_eggs_pop", "path": "audio/sfx/pop.ogg", "frame": 1322, "volume": 0.32, "reason": "3 eggs instant recognition" },
+    { "id": "trans_to_keys", "path": "audio/sfx/swoosh.ogg", "frame": 1515, "volume": 0.28, "reason": "Transition to wooden tray keys" },
+    { "id": "2_keys_pop", "path": "audio/sfx/pop.ogg", "frame": 1528, "volume": 0.32, "reason": "2 keys instant recognition" },
+    { "id": "trans_to_cta", "path": "audio/sfx/swoosh.ogg", "frame": 1832, "volume": 0.28, "reason": "Transition to challenge & CTA" },
+    { "id": "cta_ding", "path": "audio/sfx/ding.ogg", "frame": 2111, "volume": 0.35, "reason": "Burra Pariksha follow CTA" }
+  ],
+  "maxTruePeakDbtp": -1.0
+}
