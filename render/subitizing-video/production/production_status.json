@@ -1,11 +1,13 @@
 {
   "schemaVersion": "1.0.0",
   "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
-  "currentStage": 4,
+  "currentStage": 6,
   "completedStages": [
     1,
     2,
-    3
+    3,
+    4,
+    5
   ],
   "failedStages": [],
   "canProceed": false,
@@ -68,12 +70,54 @@
       "validationPassed": true,
       "retryCount": 0,
       "lastError": null
+    },
+    "4": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:32:39.604Z",
+      "completedAt": "2026-12-03T17:32:39.604Z",
+      "inputHashes": {
+        "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda"
+      },
+      "outputFiles": [
+        "03_reference_analysis.md",
+        "04_creative_direction.md"
+      ],
+      "outputHashes": {
+        "03_reference_analysis.md": "b10527462a90e8f50be9a0184b16ef1909054d8c455f17cd65872120400ec1c5",
+        "04_creative_direction.md": "cc536562af652f7ae71efeb360808785d1f3ca0fc675a8835b895e3b32b28624"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "5": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:32:39.604Z",
+      "completedAt": "2026-12-03T17:32:39.604Z",
+      "inputHashes": {
+        "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda",
+        "02_audio_analysis.json": "bb10c97fbe2912cf5b38cc62a69f7854c095eccb3fad46aa177b95b1a1bb81a0",
+        "04_creative_direction.md": "cc536562af652f7ae71efeb360808785d1f3ca0fc675a8835b895e3b32b28624"
+      },
+      "outputFiles": [
+        "05_scenes.json",
+        "06_storyboard.md"
+      ],
+      "outputHashes": {
+        "05_scenes.json": "7f6741d3636a15cac2c611d00f058e4559fc529d3cd6fabb10135d246e88cee0",
+        "06_storyboard.md": "a6156469cf4056e6dccc9eaef86a9ec4a236327dc3cf0ebf840b4f2b85ab4e36"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
     }
   },
   "approvals": {
     "checkpoint_1_understanding": {
-      "approved": false,
-      "approvedAt": null,
+      "approved": true,
+      "approvedAt": "2026-12-03T17:32:39.604Z",
       "basedOnHashes": {
         "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda",
         "02_audio_analysis.json": "bb10c97fbe2912cf5b38cc62a69f7854c095eccb3fad46aa177b95b1a1bb81a0",
@@ -84,7 +128,11 @@
     "checkpoint_2_storyboard": {
       "approved": false,
       "approvedAt": null,
-      "basedOnHashes": {},
+      "basedOnHashes": {
+        "04_creative_direction.md": "cc536562af652f7ae71efeb360808785d1f3ca0fc675a8835b895e3b32b28624",
+        "05_scenes.json": "7f6741d3636a15cac2c611d00f058e4559fc529d3cd6fabb10135d246e88cee0",
+        "06_storyboard.md": "a6156469cf4056e6dccc9eaef86a9ec4a236327dc3cf0ebf840b4f2b85ab4e36"
+      },
       "stale": false
     },
     "checkpoint_3_assets": {

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schemas/scenes.schema.json",
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "totalFrames": 2237,
+  "scenes": [
+    {
+      "id": "scene_01_highway_birds",
+      "startFrame": 0,
+      "endFrame": 545,
+      "medium": "3d-threejs",
+      "intent": "Hook: Contrast instant recognition of 3 birds vs. serial counting of 8 birds on sunlit highway power lines",
+      "cameraPlan": "Wide crane-up over sunlit highway to power lines, push-in on 3 birds (instant), then lateral tracking pan across 8 birds",
+      "transitionIn": "fade",
+      "objects": ["highway_road", "utility_poles", "power_lines", "3_birds_group", "8_birds_group", "clouds"]
+    },
+    {
+      "id": "scene_02_parallel_brain",
+      "startFrame": 545,
+      "endFrame": 902,
+      "medium": "hybrid",
+      "intent": "Core Concept: Show how the brain processes up to 4 objects simultaneously (Parallel Processing) without eye movement",
+      "cameraPlan": "Smooth dolly-in toward stylized 3D translucent brain/prism core as 4 luminous spheres snap in simultaneously",
+      "transitionIn": "slide-up",
+      "objects": ["stylized_brain_core", "4_parallel_spheres", "simultaneous_flash_rings"]
+    },
+    {
+      "id": "scene_03_serial_counting",
+      "startFrame": 902,
+      "endFrame": 1233,
+      "medium": "hybrid",
+      "intent": "Core Concept: Crossing from 4 to 5+ triggers Serial Counting mode, forcing sequential eye-scan one by one",
+      "cameraPlan": "Slight Dutch-tilt shift + sequential spotlight pan stepping 1 -> 2 -> 3 -> 4 -> 5 -> 6",
+      "transitionIn": "wipe",
+      "objects": ["6_counting_spheres", "eye_scan_spotlight", "sequential_counters_1_to_6"]
+    },
+    {
+      "id": "scene_04_eggs_plate",
+      "startFrame": 1233,
+      "endFrame": 1520,
+      "medium": "3d-threejs",
+      "intent": "Everyday Example 1: Sunlit kitchen table comparing 3 eggs on a ceramic plate (instant) vs. 7 eggs (stop and count)",
+      "cameraPlan": "Top-down 3/4 kitchen shot over left plate (3 eggs), then lateral pan + slight push-in to right plate (7 eggs)",
+      "transitionIn": "slide-left",
+      "objects": ["sunlit_table", "plate_left_3_eggs", "plate_right_7_eggs"]
+    },
+    {
+      "id": "scene_05_keys_tray_rule",
+      "startFrame": 1520,
+      "endFrame": 1837,
+      "medium": "3d-threejs",
+      "intent": "Everyday Example 2 & Rule: Wooden entryway tray with 2 keys (walk-by glance) vs. 6 keys (stop & search), then <=4 vs >=5 rule",
+      "cameraPlan": "Quick pass-by dolly over 2 keys, slow overhead reveal of 6 keys, then clean pull-back to <=4 vs >=5 rule lockup",
+      "transitionIn": "slide-left",
+      "objects": ["wood_tray_2_keys", "wood_tray_6_keys", "rule_comparison_lockup"]
+    },
+    {
+      "id": "scene_06_challenge_cta",
+      "startFrame": 1837,
+      "endFrame": 2237,
+      "medium": "hybrid",
+      "intent": "Interactive Challenge & CTA: Intentional comprehension hold with 5 distinct 3D objects, comment prompt, and Burra Pariksha follow card",
+      "cameraPlan": "Gentle settle into intentional static hold for viewer counting (1849-2019), then subtle zoom-out to Burra Pariksha CTA",
+      "transitionIn": "fade",
+      "objects": ["5_challenge_objects", "question_prompt", "burra_pariksha_cta"]
+    }
+  ]
+}
