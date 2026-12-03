@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "1.0.0",
+  "audioPath": "input/audio/AUD_PROD_TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_TP01_S02.mp3",
+  "codec": "mp3",
+  "sampleRate": 48000,
+  "channels": 1,
+  "channelLayout": "mono",
+  "bitRate": 192066,
+  "durationSec": 74.544,
+  "fps": 30,
+  "totalFrames": 2237,
+  "alignmentMethod": "ffmpeg-silencedetect-script-anchored",
+  "segmentCount": 25,
+  "segments": [
+    {
+      "index": 0,
+      "lineNumber": 1,
+      "startMs": 0,
+      "endMs": 2566,
+      "startFrame": 0,
+      "endFrame": 77,
+      "text": "హైవే మీద వెళ్తున్నప్పుడు పవర్ లైన్స్ చూడండి."
+    },
+    {
+      "index": 1,
+      "lineNumber": 2,
+      "startMs": 3135,
+      "endMs": 5380,
+      "startFrame": 94,
+      "endFrame": 161,
+      "text": "అక్కడ మూడు పక్షులు ఉంటే క్షణంలో చెప్పేస్తాం."
+    },
+    {
+      "index": 2,
+      "lineNumber": 3,
+      "startMs": 5943,
+      "endMs": 8578,
+      "startFrame": 178,
+      "endFrame": 257,
+      "text": "కానీ అదే లైన్ మీద ఎనిమిది పక్షులు ఉంటే ఏమవుతుంది?"
+    },
+    {
+      "index": 3,
+      "lineNumber": 4,
+      "startMs": 9141,
+      "endMs": 11828,
+      "startFrame": 274,
+      "endFrame": 355,
+      "text": "వాటిని లెక్కపెట్టడానికి మనం ఆగి చూడాల్సి వస్తుంది."
+    },
+    {
+      "index": 4,
+      "lineNumber": 5,
+      "startMs": 12364,
+      "endMs": 15028,
+      "startFrame": 371,
+      "endFrame": 451,
+      "text": "అసలు మూడు పక్షులైతే ఎందుకు సెకనులో తెలుస్తాయి?"
+    },
+    {
+      "index": 5,
+      "lineNumber": 6,
+      "startMs": 15579,
+      "endMs": 17747,
+      "startFrame": 467,
+      "endFrame": 532,
+      "text": "ఎనిమిది పక్షులైతే ఎందుకు ఆగి లెక్కపెట్టాలి?"
+    },
+    {
+      "index": 6,
+      "lineNumber": 8,
+      "startMs": 18596,
+      "endMs": 20935,
+      "startFrame": 558,
+      "endFrame": 628,
+      "text": "దీని వెనుక మన మెదడు చేసే ఒక మ్యాజిక్ ఉంది."
+    },
+    {
+      "index": 7,
+      "lineNumber": 9,
+      "startMs": 21512,
+      "endMs": 24413,
+      "startFrame": 645,
+      "endFrame": 732,
+      "text": "నాలుగు వరకు వస్తువులు ఉన్నప్పుడు ఒకే చూపులో గుర్తిస్తాం."
+    },
+    {
+      "index": 8,
+      "lineNumber": 10,
+      "startMs": 24989,
+      "endMs": 26807,
+      "startFrame": 750,
+      "endFrame": 804,
+      "text": "దీనిని పారలల్ ప్రాసెసింగ్ అని అంటారు."
+    },
+    {
+      "index": 9,
+      "lineNumber": 11,
+      "startMs": 27375,
+      "endMs": 29484,
+      "startFrame": 821,
+      "endFrame": 885,
+      "text": "దీనికి కంటి కదలికలు అసలు అవసరం లేదు."
+    },
+    {
+      "index": 10,
+      "lineNumber": 12,
+      "startMs": 30054,
+      "endMs": 32435,
+      "startFrame": 902,
+      "endFrame": 973,
+      "text": "కానీ వస్తువులు నాలుగు దాటి ఐదుకు చేరినప్పుడు?"
+    },
+    {
+      "index": 11,
+      "lineNumber": 13,
+      "startMs": 32943,
+      "endMs": 35248,
+      "startFrame": 988,
+      "endFrame": 1057,
+      "text": "మన బ్రెయిన్ సీరియల్ కౌంటింగ్ మోడ్‌లోకి మారుతుంది."
+    },
+    {
+      "index": 12,
+      "lineNumber": 14,
+      "startMs": 35869,
+      "endMs": 38290,
+      "startFrame": 1076,
+      "endFrame": 1149,
+      "text": "అప్పుడు ఒక్కో వస్తువును కళ్ళతో లెక్కపెట్టాలి."
+    },
+    {
+      "index": 13,
+      "lineNumber": 15,
+      "startMs": 38861,
+      "endMs": 40682,
+      "startFrame": 1166,
+      "endFrame": 1220,
+      "text": "అందుకే మనకు సమయం ఎక్కువ పడుతుంది."
+    },
+    {
+      "index": 14,
+      "lineNumber": 17,
+      "startMs": 41515,
+      "endMs": 43496,
+      "startFrame": 1245,
+      "endFrame": 1305,
+      "text": "ఇలాంటి అనుభవం మనకు రోజూ ఎదురవుతుంది."
+    },
+    {
+      "index": 15,
+      "lineNumber": 18,
+      "startMs": 44079,
+      "endMs": 47321,
+      "startFrame": 1322,
+      "endFrame": 1420,
+      "text": "ప్లేట్‌లో మూడు గుడ్లు ఉంటే కళ్లు ఆటోమేటిక్‌గా పట్టుకుంటాయి."
+    },
+    {
+      "index": 16,
+      "lineNumber": 19,
+      "startMs": 47896,
+      "endMs": 50353,
+      "startFrame": 1437,
+      "endFrame": 1511,
+      "text": "కానీ ఏడు గుడ్లు ఉంటే మాత్రం ఆగి లెక్కపెట్టాలి."
+    },
+    {
+      "index": 17,
+      "lineNumber": 20,
+      "startMs": 50929,
+      "endMs": 53030,
+      "startFrame": 1528,
+      "endFrame": 1591,
+      "text": "ట్రేలో రెండు కీస్ ఉంటే నడుస్తూనే గుర్తుపడతాం."
+    },
+    {
+      "index": 18,
+      "lineNumber": 21,
+      "startMs": 53601,
+      "endMs": 55358,
+      "startFrame": 1608,
+      "endFrame": 1661,
+      "text": "అదే ఆరు కీస్ ఉంటే ఆగి వెతుక్కోవాలి."
+    },
+    {
+      "index": 19,
+      "lineNumber": 22,
+      "startMs": 55908,
+      "endMs": 58372,
+      "startFrame": 1677,
+      "endFrame": 1751,
+      "text": "తక్కువ సంఖ్య ఉంటే పారలల్ ప్రాసెసింగ్ వాడండి."
+    },
+    {
+      "index": 20,
+      "lineNumber": 23,
+      "startMs": 58967,
+      "endMs": 60790,
+      "startFrame": 1769,
+      "endFrame": 1824,
+      "text": "ఎక్కువ ఉంటేనే సీరియల్ కౌంటింగ్ చేయండి."
+    },
+    {
+      "index": 21,
+      "lineNumber": 25,
+      "startMs": 61624,
+      "endMs": 64359,
+      "startFrame": 1849,
+      "endFrame": 1931,
+      "text": "ఇప్పుడు స్క్రీన్ పై ఎన్ని వస్తువులు కనిపిస్తున్నాయి?"
+    },
+    {
+      "index": 22,
+      "lineNumber": 26,
+      "startMs": 64973,
+      "endMs": 67285,
+      "startFrame": 1949,
+      "endFrame": 2019,
+      "text": "వాటిని మీరు క్షణంలో గుర్తించారో లేదో చెప్పండి."
+    },
+    {
+      "index": 23,
+      "lineNumber": 27,
+      "startMs": 67848,
+      "endMs": 69847,
+      "startFrame": 2035,
+      "endFrame": 2095,
+      "text": "కామెంట్ సెక్షన్‌లో మీ సమాధానం రాయండి."
+    },
+    {
+      "index": 24,
+      "lineNumber": 28,
+      "startMs": 70375,
+      "endMs": 73827,
+      "startFrame": 2111,
+      "endFrame": 2215,
+      "text": "ఇలాంటి ఇంట్రెస్టింగ్ విషయాల కోసం బుర్ర పరీక్ష ని ఫాలో అవ్వండి."
+    }
+  ]
+}

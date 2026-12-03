@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
+  "checkedAt": "2026-12-03T17:27:29.450Z",
+  "inputs": {
+    "script": {
+      "path": "input/script/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02.md",
+      "sha256": "aeb1fa1c433dc4f4d57ec13d7336057edde8a6fd16de2d272a6431dd4b87d5cd"
+    },
+    "audio": {
+      "path": "input/audio/AUD_PROD_TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_TP01_S02.mp3",
+      "sha256": "07b4b966234770c963d6596578943d4babe790a0da9ba82a364ab17366cea8a2"
+    },
+    "rules": {
+      "path": "input/Video output rules/rules.json",
+      "sha256": "af7a8ccb15b0d7c082b2555a0e061669b199721387347b81a019737e205fcbc2",
+      "schemaVersion": "1.0.0"
+    }
+  },
+  "toolsAvailable": {
+    "node": "v22.18.0",
+    "ffprobeBundled": true,
+    "ffmpegBundled": true,
+    "fasterWhisper": false
+  },
+  "validationPassed": true
+}

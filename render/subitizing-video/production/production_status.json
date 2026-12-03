@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
+  "currentStage": 4,
+  "completedStages": [
+    1,
+    2,
+    3
+  ],
+  "failedStages": [],
+  "canProceed": false,
+  "stages": {
+    "1": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:27:29.450Z",
+      "completedAt": "2026-12-03T17:27:29.450Z",
+      "inputHashes": {
+        "script": "aeb1fa1c433dc4f4d57ec13d7336057edde8a6fd16de2d272a6431dd4b87d5cd",
+        "audio": "07b4b966234770c963d6596578943d4babe790a0da9ba82a364ab17366cea8a2",
+        "rules": "af7a8ccb15b0d7c082b2555a0e061669b199721387347b81a019737e205fcbc2"
+      },
+      "outputFiles": [
+        "00_preflight.json"
+      ],
+      "outputHashes": {
+        "00_preflight.json": "f2cfa35017df3d32555d97b1f5b1931f7444e854f760b7184da4e511d153b224"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "2": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:27:29.450Z",
+      "completedAt": "2026-12-03T17:27:29.450Z",
+      "inputHashes": {
+        "script": "aeb1fa1c433dc4f4d57ec13d7336057edde8a6fd16de2d272a6431dd4b87d5cd"
+      },
+      "outputFiles": [
+        "01_script_analysis.json"
+      ],
+      "outputHashes": {
+        "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "3": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:27:29.450Z",
+      "completedAt": "2026-12-03T17:27:29.450Z",
+      "inputHashes": {
+        "audio": "07b4b966234770c963d6596578943d4babe790a0da9ba82a364ab17366cea8a2",
+        "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda"
+      },
+      "outputFiles": [
+        "02_audio_analysis.json",
+        "02_captions_words.json"
+      ],
+      "outputHashes": {
+        "02_audio_analysis.json": "bb10c97fbe2912cf5b38cc62a69f7854c095eccb3fad46aa177b95b1a1bb81a0",
+        "02_captions_words.json": "0bed81a2f2b5d78f09e104c05888eab79c3fc415cb5b41118f1f0d5817a8b33f"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    }
+  },
+  "approvals": {
+    "checkpoint_1_understanding": {
+      "approved": false,
+      "approvedAt": null,
+      "basedOnHashes": {
+        "01_script_analysis.json": "f107212b3ff4c189bae001eea499f9ad76d876c8212f99fdbf8a22ea1f36dbda",
+        "02_audio_analysis.json": "bb10c97fbe2912cf5b38cc62a69f7854c095eccb3fad46aa177b95b1a1bb81a0",
+        "02_captions_words.json": "0bed81a2f2b5d78f09e104c05888eab79c3fc415cb5b41118f1f0d5817a8b33f"
+      },
+      "stale": false
+    },
+    "checkpoint_2_storyboard": {
+      "approved": false,
+      "approvedAt": null,
+      "basedOnHashes": {},
+      "stale": false
+    },
+    "checkpoint_3_assets": {
+      "approved": false,
+      "approvedAt": null,
+      "basedOnHashes": {},
+      "stale": false
+    },
+    "checkpoint_4_motion_audio": {
+      "approved": false,
+      "approvedAt": null,
+      "basedOnHashes": {},
+      "stale": false
+    },
+    "checkpoint_5_final_qa": {
+      "approved": false,
+      "approvedAt": null,
+      "basedOnHashes": {},
+      "stale": false
+    }
+  }
+}

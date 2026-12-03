@@ -1,0 +1,1379 @@
+[
+  {
+    "text": "హైవే",
+    "startMs": 0,
+    "endMs": 263,
+    "timestampMs": 132,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": " మీద",
+    "startMs": 263,
+    "endMs": 460,
+    "timestampMs": 362,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": " వెళ్తున్నప్పుడు",
+    "startMs": 460,
+    "endMs": 1447,
+    "timestampMs": 954,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": " పవర్",
+    "startMs": 1447,
+    "endMs": 1710,
+    "timestampMs": 1579,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": " లైన్స్",
+    "startMs": 1710,
+    "endMs": 2105,
+    "timestampMs": 1908,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": " చూడండి.",
+    "startMs": 2105,
+    "endMs": 2566,
+    "timestampMs": 2336,
+    "confidence": 0.92,
+    "lineNumber": 1,
+    "needsReview": false
+  },
+  {
+    "text": "అక్కడ",
+    "startMs": 3135,
+    "endMs": 3423,
+    "timestampMs": 3279,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": " మూడు",
+    "startMs": 3423,
+    "endMs": 3653,
+    "timestampMs": 3538,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": " పక్షులు",
+    "startMs": 3653,
+    "endMs": 4056,
+    "timestampMs": 3855,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 4056,
+    "endMs": 4286,
+    "timestampMs": 4171,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": " క్షణంలో",
+    "startMs": 4286,
+    "endMs": 4689,
+    "timestampMs": 4488,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": " చెప్పేస్తాం.",
+    "startMs": 4689,
+    "endMs": 5380,
+    "timestampMs": 5035,
+    "confidence": 0.92,
+    "lineNumber": 2,
+    "needsReview": false
+  },
+  {
+    "text": "కానీ",
+    "startMs": 5943,
+    "endMs": 6194,
+    "timestampMs": 6069,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " అదే",
+    "startMs": 6194,
+    "endMs": 6382,
+    "timestampMs": 6288,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " లైన్",
+    "startMs": 6382,
+    "endMs": 6633,
+    "timestampMs": 6508,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " మీద",
+    "startMs": 6633,
+    "endMs": 6821,
+    "timestampMs": 6727,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " ఎనిమిది",
+    "startMs": 6821,
+    "endMs": 7260,
+    "timestampMs": 7041,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " పక్షులు",
+    "startMs": 7260,
+    "endMs": 7699,
+    "timestampMs": 7480,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 7699,
+    "endMs": 7950,
+    "timestampMs": 7825,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": " ఏమవుతుంది?",
+    "startMs": 7950,
+    "endMs": 8578,
+    "timestampMs": 8264,
+    "confidence": 0.92,
+    "lineNumber": 3,
+    "needsReview": false
+  },
+  {
+    "text": "వాటిని",
+    "startMs": 9141,
+    "endMs": 9499,
+    "timestampMs": 9320,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": " లెక్కపెట్టడానికి",
+    "startMs": 9499,
+    "endMs": 10454,
+    "timestampMs": 9977,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": " మనం",
+    "startMs": 10454,
+    "endMs": 10633,
+    "timestampMs": 10544,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": " ఆగి",
+    "startMs": 10633,
+    "endMs": 10812,
+    "timestampMs": 10723,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": " చూడాల్సి",
+    "startMs": 10812,
+    "endMs": 11290,
+    "timestampMs": 11051,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": " వస్తుంది.",
+    "startMs": 11290,
+    "endMs": 11828,
+    "timestampMs": 11559,
+    "confidence": 0.92,
+    "lineNumber": 4,
+    "needsReview": false
+  },
+  {
+    "text": "అసలు",
+    "startMs": 12364,
+    "endMs": 12624,
+    "timestampMs": 12494,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": " మూడు",
+    "startMs": 12624,
+    "endMs": 12884,
+    "timestampMs": 12754,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": " పక్షులైతే",
+    "startMs": 12884,
+    "endMs": 13469,
+    "timestampMs": 13177,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": " ఎందుకు",
+    "startMs": 13469,
+    "endMs": 13859,
+    "timestampMs": 13664,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": " సెకనులో",
+    "startMs": 13859,
+    "endMs": 14314,
+    "timestampMs": 14087,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": " తెలుస్తాయి?",
+    "startMs": 14314,
+    "endMs": 15028,
+    "timestampMs": 14671,
+    "confidence": 0.92,
+    "lineNumber": 5,
+    "needsReview": false
+  },
+  {
+    "text": "ఎనిమిది",
+    "startMs": 15579,
+    "endMs": 15968,
+    "timestampMs": 15774,
+    "confidence": 0.92,
+    "lineNumber": 6,
+    "needsReview": false
+  },
+  {
+    "text": " పక్షులైతే",
+    "startMs": 15968,
+    "endMs": 16468,
+    "timestampMs": 16218,
+    "confidence": 0.92,
+    "lineNumber": 6,
+    "needsReview": false
+  },
+  {
+    "text": " ఎందుకు",
+    "startMs": 16468,
+    "endMs": 16802,
+    "timestampMs": 16635,
+    "confidence": 0.92,
+    "lineNumber": 6,
+    "needsReview": false
+  },
+  {
+    "text": " ఆగి",
+    "startMs": 16802,
+    "endMs": 16969,
+    "timestampMs": 16886,
+    "confidence": 0.92,
+    "lineNumber": 6,
+    "needsReview": false
+  },
+  {
+    "text": " లెక్కపెట్టాలి?",
+    "startMs": 16969,
+    "endMs": 17747,
+    "timestampMs": 17358,
+    "confidence": 0.92,
+    "lineNumber": 6,
+    "needsReview": false
+  },
+  {
+    "text": "దీని",
+    "startMs": 18596,
+    "endMs": 18863,
+    "timestampMs": 18730,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " వెనుక",
+    "startMs": 18863,
+    "endMs": 19197,
+    "timestampMs": 19030,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " మన",
+    "startMs": 19197,
+    "endMs": 19331,
+    "timestampMs": 19264,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " మెదడు",
+    "startMs": 19331,
+    "endMs": 19665,
+    "timestampMs": 19498,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " చేసే",
+    "startMs": 19665,
+    "endMs": 19932,
+    "timestampMs": 19799,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " ఒక",
+    "startMs": 19932,
+    "endMs": 20066,
+    "timestampMs": 19999,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " మ్యాజిక్",
+    "startMs": 20066,
+    "endMs": 20601,
+    "timestampMs": 20334,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంది.",
+    "startMs": 20601,
+    "endMs": 20935,
+    "timestampMs": 20768,
+    "confidence": 0.92,
+    "lineNumber": 8,
+    "needsReview": false
+  },
+  {
+    "text": "నాలుగు",
+    "startMs": 21512,
+    "endMs": 21860,
+    "timestampMs": 21686,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " వరకు",
+    "startMs": 21860,
+    "endMs": 22092,
+    "timestampMs": 21976,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " వస్తువులు",
+    "startMs": 22092,
+    "endMs": 22614,
+    "timestampMs": 22353,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " ఉన్నప్పుడు",
+    "startMs": 22614,
+    "endMs": 23194,
+    "timestampMs": 22904,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " ఒకే",
+    "startMs": 23194,
+    "endMs": 23368,
+    "timestampMs": 23281,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " చూపులో",
+    "startMs": 23368,
+    "endMs": 23716,
+    "timestampMs": 23542,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": " గుర్తిస్తాం.",
+    "startMs": 23716,
+    "endMs": 24413,
+    "timestampMs": 24065,
+    "confidence": 0.92,
+    "lineNumber": 9,
+    "needsReview": false
+  },
+  {
+    "text": "దీనిని",
+    "startMs": 24989,
+    "endMs": 25320,
+    "timestampMs": 25155,
+    "confidence": 0.92,
+    "lineNumber": 10,
+    "needsReview": false
+  },
+  {
+    "text": " పారలల్",
+    "startMs": 25320,
+    "endMs": 25651,
+    "timestampMs": 25486,
+    "confidence": 0.92,
+    "lineNumber": 10,
+    "needsReview": false
+  },
+  {
+    "text": " ప్రాసెసింగ్",
+    "startMs": 25651,
+    "endMs": 26257,
+    "timestampMs": 25954,
+    "confidence": 0.92,
+    "lineNumber": 10,
+    "needsReview": false
+  },
+  {
+    "text": " అని",
+    "startMs": 26257,
+    "endMs": 26422,
+    "timestampMs": 26340,
+    "confidence": 0.92,
+    "lineNumber": 10,
+    "needsReview": false
+  },
+  {
+    "text": " అంటారు.",
+    "startMs": 26422,
+    "endMs": 26807,
+    "timestampMs": 26615,
+    "confidence": 0.92,
+    "lineNumber": 10,
+    "needsReview": false
+  },
+  {
+    "text": "దీనికి",
+    "startMs": 27375,
+    "endMs": 27783,
+    "timestampMs": 27579,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": " కంటి",
+    "startMs": 27783,
+    "endMs": 28055,
+    "timestampMs": 27919,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": " కదలికలు",
+    "startMs": 28055,
+    "endMs": 28531,
+    "timestampMs": 28293,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": " అసలు",
+    "startMs": 28531,
+    "endMs": 28803,
+    "timestampMs": 28667,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": " అవసరం",
+    "startMs": 28803,
+    "endMs": 29143,
+    "timestampMs": 28973,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": " లేదు.",
+    "startMs": 29143,
+    "endMs": 29484,
+    "timestampMs": 29314,
+    "confidence": 0.92,
+    "lineNumber": 11,
+    "needsReview": false
+  },
+  {
+    "text": "కానీ",
+    "startMs": 30054,
+    "endMs": 30292,
+    "timestampMs": 30173,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": " వస్తువులు",
+    "startMs": 30292,
+    "endMs": 30828,
+    "timestampMs": 30560,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": " నాలుగు",
+    "startMs": 30828,
+    "endMs": 31185,
+    "timestampMs": 31007,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": " దాటి",
+    "startMs": 31185,
+    "endMs": 31423,
+    "timestampMs": 31304,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": " ఐదుకు",
+    "startMs": 31423,
+    "endMs": 31721,
+    "timestampMs": 31572,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": " చేరినప్పుడు?",
+    "startMs": 31721,
+    "endMs": 32435,
+    "timestampMs": 32078,
+    "confidence": 0.92,
+    "lineNumber": 12,
+    "needsReview": false
+  },
+  {
+    "text": "మన",
+    "startMs": 32943,
+    "endMs": 33048,
+    "timestampMs": 32996,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": " బ్రెయిన్",
+    "startMs": 33048,
+    "endMs": 33467,
+    "timestampMs": 33258,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": " సీరియల్",
+    "startMs": 33467,
+    "endMs": 33834,
+    "timestampMs": 33651,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": " కౌంటింగ్",
+    "startMs": 33834,
+    "endMs": 34253,
+    "timestampMs": 34044,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": " మోడ్‌లోకి",
+    "startMs": 34253,
+    "endMs": 34724,
+    "timestampMs": 34489,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": " మారుతుంది.",
+    "startMs": 34724,
+    "endMs": 35248,
+    "timestampMs": 34986,
+    "confidence": 0.92,
+    "lineNumber": 13,
+    "needsReview": false
+  },
+  {
+    "text": "అప్పుడు",
+    "startMs": 35869,
+    "endMs": 36282,
+    "timestampMs": 36076,
+    "confidence": 0.92,
+    "lineNumber": 14,
+    "needsReview": false
+  },
+  {
+    "text": " ఒక్కో",
+    "startMs": 36282,
+    "endMs": 36577,
+    "timestampMs": 36430,
+    "confidence": 0.92,
+    "lineNumber": 14,
+    "needsReview": false
+  },
+  {
+    "text": " వస్తువును",
+    "startMs": 36577,
+    "endMs": 37108,
+    "timestampMs": 36843,
+    "confidence": 0.92,
+    "lineNumber": 14,
+    "needsReview": false
+  },
+  {
+    "text": " కళ్ళతో",
+    "startMs": 37108,
+    "endMs": 37462,
+    "timestampMs": 37285,
+    "confidence": 0.92,
+    "lineNumber": 14,
+    "needsReview": false
+  },
+  {
+    "text": " లెక్కపెట్టాలి.",
+    "startMs": 37462,
+    "endMs": 38290,
+    "timestampMs": 37876,
+    "confidence": 0.92,
+    "lineNumber": 14,
+    "needsReview": false
+  },
+  {
+    "text": "అందుకే",
+    "startMs": 38861,
+    "endMs": 39238,
+    "timestampMs": 39050,
+    "confidence": 0.92,
+    "lineNumber": 15,
+    "needsReview": false
+  },
+  {
+    "text": " మనకు",
+    "startMs": 39238,
+    "endMs": 39489,
+    "timestampMs": 39364,
+    "confidence": 0.92,
+    "lineNumber": 15,
+    "needsReview": false
+  },
+  {
+    "text": " సమయం",
+    "startMs": 39489,
+    "endMs": 39740,
+    "timestampMs": 39615,
+    "confidence": 0.92,
+    "lineNumber": 15,
+    "needsReview": false
+  },
+  {
+    "text": " ఎక్కువ",
+    "startMs": 39740,
+    "endMs": 40117,
+    "timestampMs": 39929,
+    "confidence": 0.92,
+    "lineNumber": 15,
+    "needsReview": false
+  },
+  {
+    "text": " పడుతుంది.",
+    "startMs": 40117,
+    "endMs": 40682,
+    "timestampMs": 40400,
+    "confidence": 0.92,
+    "lineNumber": 15,
+    "needsReview": false
+  },
+  {
+    "text": "ఇలాంటి",
+    "startMs": 41515,
+    "endMs": 41886,
+    "timestampMs": 41701,
+    "confidence": 0.92,
+    "lineNumber": 17,
+    "needsReview": false
+  },
+  {
+    "text": " అనుభవం",
+    "startMs": 41886,
+    "endMs": 42257,
+    "timestampMs": 42072,
+    "confidence": 0.92,
+    "lineNumber": 17,
+    "needsReview": false
+  },
+  {
+    "text": " మనకు",
+    "startMs": 42257,
+    "endMs": 42505,
+    "timestampMs": 42381,
+    "confidence": 0.92,
+    "lineNumber": 17,
+    "needsReview": false
+  },
+  {
+    "text": " రోజూ",
+    "startMs": 42505,
+    "endMs": 42753,
+    "timestampMs": 42629,
+    "confidence": 0.92,
+    "lineNumber": 17,
+    "needsReview": false
+  },
+  {
+    "text": " ఎదురవుతుంది.",
+    "startMs": 42753,
+    "endMs": 43496,
+    "timestampMs": 43125,
+    "confidence": 0.92,
+    "lineNumber": 17,
+    "needsReview": false
+  },
+  {
+    "text": "ప్లేట్‌లో",
+    "startMs": 44079,
+    "endMs": 44630,
+    "timestampMs": 44355,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " మూడు",
+    "startMs": 44630,
+    "endMs": 44875,
+    "timestampMs": 44753,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " గుడ్లు",
+    "startMs": 44875,
+    "endMs": 45242,
+    "timestampMs": 45059,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 45242,
+    "endMs": 45487,
+    "timestampMs": 45365,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " కళ్లు",
+    "startMs": 45487,
+    "endMs": 45793,
+    "timestampMs": 45640,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " ఆటోమేటిక్‌గా",
+    "startMs": 45793,
+    "endMs": 46527,
+    "timestampMs": 46160,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": " పట్టుకుంటాయి.",
+    "startMs": 46527,
+    "endMs": 47321,
+    "timestampMs": 46924,
+    "confidence": 0.92,
+    "lineNumber": 18,
+    "needsReview": false
+  },
+  {
+    "text": "కానీ",
+    "startMs": 47896,
+    "endMs": 48142,
+    "timestampMs": 48019,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " ఏడు",
+    "startMs": 48142,
+    "endMs": 48326,
+    "timestampMs": 48234,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " గుడ్లు",
+    "startMs": 48326,
+    "endMs": 48695,
+    "timestampMs": 48511,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 48695,
+    "endMs": 48941,
+    "timestampMs": 48818,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " మాత్రం",
+    "startMs": 48941,
+    "endMs": 49310,
+    "timestampMs": 49126,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " ఆగి",
+    "startMs": 49310,
+    "endMs": 49494,
+    "timestampMs": 49402,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": " లెక్కపెట్టాలి.",
+    "startMs": 49494,
+    "endMs": 50353,
+    "timestampMs": 49924,
+    "confidence": 0.92,
+    "lineNumber": 19,
+    "needsReview": false
+  },
+  {
+    "text": "ట్రేలో",
+    "startMs": 50929,
+    "endMs": 51244,
+    "timestampMs": 51087,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": " రెండు",
+    "startMs": 51244,
+    "endMs": 51507,
+    "timestampMs": 51376,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": " కీస్",
+    "startMs": 51507,
+    "endMs": 51717,
+    "timestampMs": 51612,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 51717,
+    "endMs": 51927,
+    "timestampMs": 51822,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": " నడుస్తూనే",
+    "startMs": 51927,
+    "endMs": 52400,
+    "timestampMs": 52164,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": " గుర్తుపడతాం.",
+    "startMs": 52400,
+    "endMs": 53030,
+    "timestampMs": 52715,
+    "confidence": 0.92,
+    "lineNumber": 20,
+    "needsReview": false
+  },
+  {
+    "text": "అదే",
+    "startMs": 53601,
+    "endMs": 53777,
+    "timestampMs": 53689,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": " ఆరు",
+    "startMs": 53777,
+    "endMs": 53953,
+    "timestampMs": 53865,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": " కీస్",
+    "startMs": 53953,
+    "endMs": 54187,
+    "timestampMs": 54070,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 54187,
+    "endMs": 54421,
+    "timestampMs": 54304,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": " ఆగి",
+    "startMs": 54421,
+    "endMs": 54597,
+    "timestampMs": 54509,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": " వెతుక్కోవాలి.",
+    "startMs": 54597,
+    "endMs": 55358,
+    "timestampMs": 54978,
+    "confidence": 0.92,
+    "lineNumber": 21,
+    "needsReview": false
+  },
+  {
+    "text": "తక్కువ",
+    "startMs": 55908,
+    "endMs": 56287,
+    "timestampMs": 56098,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": " సంఖ్య",
+    "startMs": 56287,
+    "endMs": 56603,
+    "timestampMs": 56445,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటే",
+    "startMs": 56603,
+    "endMs": 56856,
+    "timestampMs": 56730,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": " పారలల్",
+    "startMs": 56856,
+    "endMs": 57235,
+    "timestampMs": 57046,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": " ప్రాసెసింగ్",
+    "startMs": 57235,
+    "endMs": 57930,
+    "timestampMs": 57583,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": " వాడండి.",
+    "startMs": 57930,
+    "endMs": 58372,
+    "timestampMs": 58151,
+    "confidence": 0.92,
+    "lineNumber": 22,
+    "needsReview": false
+  },
+  {
+    "text": "ఎక్కువ",
+    "startMs": 58967,
+    "endMs": 59289,
+    "timestampMs": 59128,
+    "confidence": 0.92,
+    "lineNumber": 23,
+    "needsReview": false
+  },
+  {
+    "text": " ఉంటేనే",
+    "startMs": 59289,
+    "endMs": 59611,
+    "timestampMs": 59450,
+    "confidence": 0.92,
+    "lineNumber": 23,
+    "needsReview": false
+  },
+  {
+    "text": " సీరియల్",
+    "startMs": 59611,
+    "endMs": 59986,
+    "timestampMs": 59799,
+    "confidence": 0.92,
+    "lineNumber": 23,
+    "needsReview": false
+  },
+  {
+    "text": " కౌంటింగ్",
+    "startMs": 59986,
+    "endMs": 60415,
+    "timestampMs": 60201,
+    "confidence": 0.92,
+    "lineNumber": 23,
+    "needsReview": false
+  },
+  {
+    "text": " చేయండి.",
+    "startMs": 60415,
+    "endMs": 60790,
+    "timestampMs": 60603,
+    "confidence": 0.92,
+    "lineNumber": 23,
+    "needsReview": false
+  },
+  {
+    "text": "ఇప్పుడు",
+    "startMs": 61624,
+    "endMs": 62031,
+    "timestampMs": 61828,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": " స్క్రీన్",
+    "startMs": 62031,
+    "endMs": 62497,
+    "timestampMs": 62264,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": " పై",
+    "startMs": 62497,
+    "endMs": 62613,
+    "timestampMs": 62555,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": " ఎన్ని",
+    "startMs": 62613,
+    "endMs": 62904,
+    "timestampMs": 62759,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": " వస్తువులు",
+    "startMs": 62904,
+    "endMs": 63428,
+    "timestampMs": 63166,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": " కనిపిస్తున్నాయి?",
+    "startMs": 63428,
+    "endMs": 64359,
+    "timestampMs": 63894,
+    "confidence": 0.92,
+    "lineNumber": 25,
+    "needsReview": false
+  },
+  {
+    "text": "వాటిని",
+    "startMs": 64973,
+    "endMs": 65311,
+    "timestampMs": 65142,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": " మీరు",
+    "startMs": 65311,
+    "endMs": 65537,
+    "timestampMs": 65424,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": " క్షణంలో",
+    "startMs": 65537,
+    "endMs": 65932,
+    "timestampMs": 65735,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": " గుర్తించారో",
+    "startMs": 65932,
+    "endMs": 66552,
+    "timestampMs": 66242,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": " లేదో",
+    "startMs": 66552,
+    "endMs": 66778,
+    "timestampMs": 66665,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": " చెప్పండి.",
+    "startMs": 66778,
+    "endMs": 67285,
+    "timestampMs": 67032,
+    "confidence": 0.92,
+    "lineNumber": 26,
+    "needsReview": false
+  },
+  {
+    "text": "కామెంట్",
+    "startMs": 67848,
+    "endMs": 68272,
+    "timestampMs": 68060,
+    "confidence": 0.92,
+    "lineNumber": 27,
+    "needsReview": false
+  },
+  {
+    "text": " సెక్షన్‌లో",
+    "startMs": 68272,
+    "endMs": 68878,
+    "timestampMs": 68575,
+    "confidence": 0.92,
+    "lineNumber": 27,
+    "needsReview": false
+  },
+  {
+    "text": " మీ",
+    "startMs": 68878,
+    "endMs": 68999,
+    "timestampMs": 68939,
+    "confidence": 0.92,
+    "lineNumber": 27,
+    "needsReview": false
+  },
+  {
+    "text": " సమాధానం",
+    "startMs": 68999,
+    "endMs": 69423,
+    "timestampMs": 69211,
+    "confidence": 0.92,
+    "lineNumber": 27,
+    "needsReview": false
+  },
+  {
+    "text": " రాయండి.",
+    "startMs": 69423,
+    "endMs": 69847,
+    "timestampMs": 69635,
+    "confidence": 0.92,
+    "lineNumber": 27,
+    "needsReview": false
+  },
+  {
+    "text": "ఇలాంటి",
+    "startMs": 70375,
+    "endMs": 70759,
+    "timestampMs": 70567,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " ఇంట్రెస్టింగ్",
+    "startMs": 70759,
+    "endMs": 71590,
+    "timestampMs": 71175,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " విషయాల",
+    "startMs": 71590,
+    "endMs": 71974,
+    "timestampMs": 71782,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " కోసం",
+    "startMs": 71974,
+    "endMs": 72230,
+    "timestampMs": 72102,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " బుర్ర",
+    "startMs": 72230,
+    "endMs": 72550,
+    "timestampMs": 72390,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " పరీక్ష",
+    "startMs": 72550,
+    "endMs": 72934,
+    "timestampMs": 72742,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " ని",
+    "startMs": 72934,
+    "endMs": 73062,
+    "timestampMs": 72998,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " ఫాలో",
+    "startMs": 73062,
+    "endMs": 73318,
+    "timestampMs": 73190,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  },
+  {
+    "text": " అవ్వండి.",
+    "startMs": 73318,
+    "endMs": 73827,
+    "timestampMs": 73573,
+    "confidence": 0.92,
+    "lineNumber": 28,
+    "needsReview": false
+  }
+]
