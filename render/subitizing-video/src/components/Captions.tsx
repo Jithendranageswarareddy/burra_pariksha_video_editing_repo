@@ -3,8 +3,8 @@ import {createTikTokStyleCaptions, type Caption} from '@remotion/captions';
 import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import captionsData from '../../production/02_captions_words.json';
 
-const rawCaptions: Caption[] = captionsData.map((w) => ({
-  text: w.text,
+const rawCaptions: Caption[] = captionsData.map((w, i) => ({
+  text: i > 0 && !w.text.startsWith(' ') ? ' ' + w.text : w.text,
   startMs: w.startMs,
   endMs: w.endMs,
   timestampMs: w.timestampMs,

@@ -3,9 +3,9 @@ import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [-1.2, 2.0, 8.0], target: [-0.5, 0.8, 0]},
-  {frame: 248, pos: [1.2, 1.6, 6.8], target: [0.5, 0.8, 0]},
-  {frame: 330, pos: [0.6, 1.7, 7.2], target: [0, 0.8, 0]},
+  {frame: 0, pos: [-0.8, 2.0, 10.2], target: [-0.2, 0.8, 0]},
+  {frame: 248, pos: [0.8, 1.7, 9.2], target: [0.2, 0.8, 0]},
+  {frame: 330, pos: [0.3, 1.8, 9.5], target: [0, 0.8, 0]},
 ];
 
 export const Scene03SerialCounting: React.FC = () => {

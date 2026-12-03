@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
+  "outputPath": "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v2.mp4",
+  "renderConfig": {
+    "concurrency": 2,
+    "glBackend": "angle",
+    "videoImageFormat": "png",
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "ffprobeTelemetry": {
+    "durationSec": 74.517,
+    "nbFrames": 2235,
+    "sizeBytes": 10908049,
+    "videoBitrateBps": 844767,
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioChannels": 2,
+    "audioBitrateBps": 317376
+  },
+  "durationDeltaVsInputSec": 0.027,
+  "status": "PASSED",
+  "renderedAt": "2026-12-03T17:57:42Z"
+}

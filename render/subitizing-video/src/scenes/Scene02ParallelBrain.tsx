@@ -3,9 +3,9 @@ import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from
 import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [0, 1.8, 8.5], target: [0, 0.8, 0]},
-  {frame: 205, pos: [0, 1.3, 6.2], target: [0, 0.9, 0]},
-  {frame: 356, pos: [0.4, 1.4, 6.4], target: [0, 0.9, 0]},
+  {frame: 0, pos: [0, 1.9, 10.5], target: [0, 0.9, 0]},
+  {frame: 205, pos: [0, 1.4, 8.6], target: [0, 0.9, 0]},
+  {frame: 356, pos: [0.3, 1.5, 8.8], target: [0, 0.9, 0]},
 ];
 
 export const Scene02ParallelBrain: React.FC = () => {

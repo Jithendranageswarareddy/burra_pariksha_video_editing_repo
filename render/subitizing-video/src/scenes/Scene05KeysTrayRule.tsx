@@ -19,12 +19,12 @@ export const Scene05KeysTrayRule: React.FC = () => {
   ];
 
   const sixKeys: {pos: [number, number, number]; rot: [number, number, number]}[] = [
-    {pos: [1.05, 0.12, -0.35], rot: [0, 0.6, 0]},
-    {pos: [1.55, 0.12, -0.3], rot: [0, -0.2, 0]},
-    {pos: [2.05, 0.12, -0.25], rot: [0, 1.1, 0]},
-    {pos: [1.1, 0.12, 0.28], rot: [0, -0.8, 0]},
-    {pos: [1.6, 0.12, 0.3], rot: [0, 0.2, 0]},
-    {pos: [2.1, 0.12, 0.25], rot: [0, 1.8, 0]},
+    {pos: [0.95, 0.12, -0.38], rot: [0, 0.3, 0]},
+    {pos: [1.6, 0.12, -0.38], rot: [0, -0.2, 0]},
+    {pos: [2.2, 0.12, -0.35], rot: [0, 0.9, 0]},
+    {pos: [0.95, 0.12, 0.32], rot: [0, -0.6, 0]},
+    {pos: [1.6, 0.12, 0.34], rot: [0, 0.15, 0]},
+    {pos: [2.2, 0.12, 0.32], rot: [0, 1.4, 0]},
   ];
 
   const ruleProgress = spring({frame: frame - 160, fps, config: {damping: 14}});

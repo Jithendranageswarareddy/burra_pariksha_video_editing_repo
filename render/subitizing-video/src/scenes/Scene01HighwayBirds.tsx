@@ -4,11 +4,11 @@ import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 import {GlbModel} from '../components/GlbModel';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [0, 1.4, 11.5], target: [0, 2.2, 0]},
-  {frame: 94, pos: [0, 2.5, 8.2], target: [0, 2.7, 0]},
-  {frame: 185, pos: [-1.4, 1.8, 7.6], target: [-0.8, 1.3, 0]},
-  {frame: 360, pos: [1.8, 1.8, 7.6], target: [0.8, 1.3, 0]},
-  {frame: 544, pos: [0.4, 2.1, 8.8], target: [0, 1.9, 0]},
+  {frame: 0, pos: [0, 1.4, 12.2], target: [0, 2.2, 0]},
+  {frame: 94, pos: [0, 2.5, 8.8], target: [0, 2.7, 0]},
+  {frame: 185, pos: [-0.9, 1.9, 10.2], target: [-0.4, 1.35, 0]},
+  {frame: 360, pos: [0.9, 1.9, 10.2], target: [0.4, 1.35, 0]},
+  {frame: 544, pos: [0.2, 2.1, 10.5], target: [0, 1.9, 0]},
 ];
 
 export const Scene01HighwayBirds: React.FC = () => {

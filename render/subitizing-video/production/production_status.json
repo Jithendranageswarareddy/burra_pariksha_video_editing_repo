@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "videoId": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02",
-  "currentStage": 11,
+  "currentStage": 12,
   "completedStages": [
     1,
     2,
@@ -12,10 +12,12 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
   ],
   "failedStages": [],
-  "canProceed": false,
+  "canProceed": true,
   "stages": {
     "1": {
       "stageVersion": "1.0.0",
@@ -214,6 +216,44 @@
       "validationPassed": true,
       "retryCount": 0,
       "lastError": null
+    },
+    "11": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:58:23.733Z",
+      "completedAt": "2026-12-03T17:58:23.733Z",
+      "inputHashes": {
+        "src/Composition.tsx": "f14cec21cc644a195b8659c35ef82e1a1186efa1b5c7c7db7fb2009ae102f199"
+      },
+      "outputFiles": [
+        "12_qa_report.md"
+      ],
+      "outputHashes": {
+        "12_qa_report.md": "0b53e77a4c6031670441179e0a5830c7f3a1983d141293c7b6e17600203c438b"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
+    },
+    "12": {
+      "stageVersion": "1.0.0",
+      "status": "completed",
+      "startedAt": "2026-12-03T17:58:23.733Z",
+      "completedAt": "2026-12-03T17:58:23.733Z",
+      "inputHashes": {
+        "12_qa_report.md": "0b53e77a4c6031670441179e0a5830c7f3a1983d141293c7b6e17600203c438b"
+      },
+      "outputFiles": [
+        "13_render_report.json",
+        "output/video/TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02_v2.mp4"
+      ],
+      "outputHashes": {
+        "13_render_report.json": "cd786bb95af822b64c694d22871d0f8260332f39894d492c6b7e4fad01219161",
+        "v2.mp4": "b093a6c0557409f03ea6c7f7c262436035e2f657fd5c7cfd530ee6c5bf6159e9"
+      },
+      "validationPassed": true,
+      "retryCount": 0,
+      "lastError": null
     }
   },
   "approvals": {
@@ -248,8 +288,8 @@
       "stale": false
     },
     "checkpoint_4_motion_audio": {
-      "approved": false,
-      "approvedAt": null,
+      "approved": true,
+      "approvedAt": "2026-12-03T17:58:23.733Z",
       "basedOnHashes": {
         "10_camera_animation_spec.json": "509f8ca37c171600d429ca9cd1a1e7649bdec0ba7089a11ebf3732b09e9f99d0",
         "11_sound_design.json": "a94be4d8508cd9cae61eadfb770e0979657a6e9fdccc2c4aa08436a3f227176c"
@@ -257,9 +297,12 @@
       "stale": false
     },
     "checkpoint_5_final_qa": {
-      "approved": false,
-      "approvedAt": null,
-      "basedOnHashes": {},
+      "approved": true,
+      "approvedAt": "2026-12-03T17:58:23.733Z",
+      "basedOnHashes": {
+        "12_qa_report.md": "0b53e77a4c6031670441179e0a5830c7f3a1983d141293c7b6e17600203c438b",
+        "13_render_report.json": "cd786bb95af822b64c694d22871d0f8260332f39894d492c6b7e4fad01219161"
+      },
       "stale": false
     }
   }

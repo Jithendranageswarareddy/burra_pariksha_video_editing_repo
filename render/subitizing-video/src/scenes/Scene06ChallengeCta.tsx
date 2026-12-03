@@ -4,9 +4,9 @@ import {ThreeStage, type CameraKeyframe} from '../components/ThreeStage';
 import {GlbModel} from '../components/GlbModel';
 
 const KEYFRAMES: CameraKeyframe[] = [
-  {frame: 0, pos: [0, 2.4, 7.5], target: [0, 0.8, 0]},
-  {frame: 193, pos: [0, 2.4, 7.5], target: [0, 0.8, 0]},
-  {frame: 399, pos: [0, 2.6, 8.4], target: [0, 1.0, 0]},
+  {frame: 0, pos: [0, 2.7, 10.6], target: [0, 0.6, 0]},
+  {frame: 193, pos: [0, 2.7, 10.6], target: [0, 0.6, 0]},
+  {frame: 399, pos: [0, 2.9, 11.4], target: [0, 0.8, 0]},
 ];
 
 export const Scene06ChallengeCta: React.FC = () => {
