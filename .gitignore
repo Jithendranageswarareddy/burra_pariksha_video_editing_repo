@@ -1,0 +1,8 @@
+node_modules/
+skills/_extracted/
+skills/*.zip
+input/reference videos/
+.remotion/
+dist/
+build/
+*.log
