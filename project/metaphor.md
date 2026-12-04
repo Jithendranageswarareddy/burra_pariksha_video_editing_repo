@@ -1,14 +1,14 @@
-# Central Metaphor: The Mind Archive — Lantern vs. Running Crowd
-**World:** Misty dusk highway (0–18s) -> underground brick-and-concrete Mind Archive staffed by 25+ uniformed brain-workers (18–41s) -> real human home hallway/kitchen & street doorway (41–74.5s, last 25%+). Dark shadows = cognitive overload; golden overhead lantern / doorway sky = effortless instant clarity.
+# Central Metaphor: The Mind Archive — Lantern vs. Running Civilian Crowd
+**World:** Misty dusk highway (0–18s) -> underground brick-and-concrete Mind Archive staffed by 24+ instanced civilians (18–41s) -> busy real human courtyard, kitchen/hallway & sunlit street exit with passing crowd (41–74.5s, last 25%+). Shadows = cognitive trap; golden lantern / sunlit exit = instant clarity.
 | Script Idea | Physical Visual Metaphor |
 |---|---|
-| 3 birds vs 8 birds on highway wires (0–18s) | Lone traveler on misty asphalt sees 3 `Stork.glb` birds under warm `birbeck_street_underpass` glow instantly; darkness drops as 8 crowded birds force a hunting torch sweep |
-| <=4 Subitizing / Parallel Processing (18–30s) | Inside Mind Archive (`concrete_wall_008`, `cobblestone_floor_01`), a hero observer hangs ONE `brass_diya_lantern` lighting 4 `old_military_crate`s simultaneously while 25+ `Soldier.glb` workers stand calmly idle |
-| 5+ Serial Counting Overload (30–41s) | A 5th crate slams down shattering the wide lantern glow; 25+ instanced workers break into frantic `Run`/`Walk` sprints carrying narrow lights to count 6+ crates one by one |
-| Real-life Plates, Keys & Final Test (41–74.5s) | Real human walking past `wooden_table_02` (`dark_wood`) & `brick_wall_005` home doorway: instant glance catches small groups (`3` / `2`), large groups (`6` / `7`) halt him; sunlit `aarfontein_dusk` street exit frames 5 test objects |
-**Free Assets (Stage 5):**
-- **Environment:** `concrete_road_barrier` (https://polyhaven.com/a/concrete_road_barrier, CC0), `covered_car` (https://polyhaven.com/a/covered_car, CC0), Quaternius `Building1_Large.glb` (https://github.com/trebeljahr/quaternius-showcase, CC0)
-- **Character & 25+ Crowd:** `Soldier.glb` rigged with Idle/Walk/Run (https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Soldier.glb, MIT — Mixamo alternative requiring zero login)
-- **Props:** `Stork.glb` animated bird (https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Stork.glb, MIT), `brass_diya_lantern` (https://polyhaven.com/a/brass_diya_lantern, CC0), `old_military_crate` (https://polyhaven.com/a/old_military_crate, CC0), `wooden_table_02` (https://polyhaven.com/a/wooden_table_02, CC0), `hanging_industrial_lamp` (https://polyhaven.com/a/hanging_industrial_lamp, CC0)
-- **2 HDRIs (CC0):** `birbeck_street_underpass` (https://polyhaven.com/a/birbeck_street_underpass), `aarfontein_dusk` (https://polyhaven.com/a/aarfontein_dusk)
-- **5 PBR Texture Sets (CC0, albedo+normal+roughness):** `asphalt_04`, `concrete_wall_008`, `cobblestone_floor_01`, `brick_wall_005`, `dark_wood` (https://polyhaven.com/textures)
+| 3 vs 8 birds on highway wires (0–18s) | Twilight asphalt highway (`asphalt_04`, `concrete_road_barrier`): 3 `Stork.glb` birds lit cleanly by overhead lamp vs 8 crowded birds forcing a narrow torch scan |
+| <=4 Subitizing / Parallel Processing (18–30s) | Mind Archive (`concrete_wall_008`, `cobblestone_floor_01`): ONE golden `brass_diya_lantern` lights 4 `old_military_crate`s simultaneously while 24+ varied `CesiumMan.glb`/`Michelle.glb` civilians stand calmly |
+| 5+ Serial Counting Overload (30–41s) | 5th crate drops, killing wide lantern glow; 24+ civilians scramble (`Run`/`Walk` with staggered offsets, scales & earthy clothing tints) counting 6+ crates one by one |
+| Real Human Courtyard & Exit (41–74.5s) | Bustling real street/courtyard (`Building1_Large.glb`, `wooden_table_02`, `dark_wood`, `brick_wall_005`): passing civilian crowd glances effortlessly at small sets (`3`/`2`), stalls at `6`/`7`, and converges toward the sunlit `aarfontein_dusk` doorway for the 5-object sight test |
+**Free Assets (Stage 5, true licences):**
+- **Environment:** `concrete_road_barrier`, `covered_car` (https://polyhaven.com, CC0-1.0); `Building1_Large.glb` (https://github.com/trebeljahr/quaternius-showcase, CC0-1.0)
+- **Civilian Characters & 24+ Crowd:** `CesiumMan.glb` (https://github.com/KhronosGroup/glTF-Sample-Assets, CC-BY-4.0), `Michelle.glb` (https://github.com/mrdoob/three.js, MIT) — instanced with tint, scale & clip-offset variation
+- **Props:** `Stork.glb` (https://github.com/mrdoob/three.js, MIT), `brass_diya_lantern`, `old_military_crate`, `wooden_table_02`, `hanging_industrial_lamp` (https://polyhaven.com, CC0-1.0)
+- **2 HDRIs (CC0-1.0):** `birbeck_street_underpass`, `aarfontein_dusk` (https://polyhaven.com/hdris)
+- **5 PBR Texture Sets (CC0-1.0, albedo+normal+roughness):** `asphalt_04`, `concrete_wall_008`, `cobblestone_floor_01`, `brick_wall_005`, `dark_wood` (https://polyhaven.com/textures)

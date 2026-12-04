@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "2.0.0",
+  "assets": [
+    {
+      "name": "CesiumMan.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/CesiumMan.glb",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+      "license": "CC-BY-4.0 (Khronos glTF-Sample-Assets)",
+      "file_size_bytes": 438044,
+      "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9"
+    },
+    {
+      "name": "Michelle.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/Michelle.glb",
+      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Michelle.glb",
+      "license": "MIT (three.js examples / Mixamo)",
+      "file_size_bytes": 3276888,
+      "sha256": "7a87e15a99ccbc5e5877be66e1e4ecae0a581adcafa0cce1a5569f49909e968e"
+    },
+    {
+      "name": "Stork.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/Stork.glb",
+      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Stork.glb",
+      "license": "MIT (three.js examples / mirko)",
+      "file_size_bytes": 76852,
+      "sha256": "60ca9355daaddeab33d93d6856d99c12b7ed086f989bf1a1ba288f7e96e1559b"
+    },
+    {
+      "name": "Building1_Large.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/Building1_Large.glb",
+      "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/buildings_pack_2/Building1_Large.glb",
+      "license": "CC0-1.0 (Quaternius)",
+      "file_size_bytes": 1937948,
+      "sha256": "98f546b93ac2c62234746b615fa74420dfc2327918086941a861a9121cf30c1e"
+    },
+    {
+      "name": "concrete_road_barrier.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/concrete_road_barrier.gltf",
+      "included_files": [
+        "textures/concrete_road_barrier_nor_gl_1k.jpg",
+        "textures/concrete_road_barrier_arm_1k.jpg",
+        "textures/concrete_road_barrier_diff_1k.jpg",
+        "concrete_road_barrier.bin"
+      ],
+      "source_url": "https://polyhaven.com/a/concrete_road_barrier",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 3750787,
+      "sha256": "c371e87d303fff3f0c9fbe88520f7837514364e5c66aac3244e115ffa673d061"
+    },
+    {
+      "name": "covered_car.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/covered_car.gltf",
+      "included_files": [
+        "covered_car.bin",
+        "textures/covered_car_nor_gl_1k.jpg",
+        "textures/covered_car_arm_1k.jpg",
+        "textures/covered_car_diff_1k.jpg"
+      ],
+      "source_url": "https://polyhaven.com/a/covered_car",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 2349276,
+      "sha256": "80b210b08673833a8085812b9ee71286213b2af92654886e5a1a368977265aa7"
+    },
+    {
+      "name": "hanging_industrial_lamp.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/hanging_industrial_lamp.gltf",
+      "included_files": [
+        "textures/hanging_industrial_lamp_emissive_1k.jpg",
+        "textures/hanging_industrial_lamp_nor_gl_1k.jpg",
+        "textures/hanging_industrial_lamp_diff_1k.jpg",
+        "textures/hanging_industrial_lamp_arm_1k.jpg",
+        "textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg",
+        "hanging_industrial_lamp.bin"
+      ],
+      "source_url": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 3243654,
+      "sha256": "97e31aac7c350bc40294e78f39f66d5aa998ac2703be1d09b5dab9ae7027876f"
+    },
+    {
+      "name": "brass_diya_lantern.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/brass_diya_lantern.gltf",
+      "included_files": [
+        "textures/brass_diya_lantern_nor_gl_1k.jpg",
+        "textures/brass_diya_lantern_arm_1k.jpg",
+        "brass_diya_lantern.bin",
+        "textures/brass_diya_lantern_diff_1k.jpg"
+      ],
+      "source_url": "https://polyhaven.com/a/brass_diya_lantern",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1969803,
+      "sha256": "6b908c48f0f5300ba561cbcfe38e938863e8d1d33569e9a1fab6c7e9c16f8e95"
+    },
+    {
+      "name": "old_military_crate.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/old_military_crate.gltf",
+      "included_files": [
+        "textures/old_military_crate_nor_gl_1k.jpg",
+        "textures/old_military_crate_diff_1k.jpg",
+        "textures/old_military_crate_arm_1k.jpg",
+        "old_military_crate.bin"
+      ],
+      "source_url": "https://polyhaven.com/a/old_military_crate",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 2495423,
+      "sha256": "ef4b69dca61542c4d724c4807233161129150220695742b5137ed65d8d2e1f24"
+    },
+    {
+      "name": "wooden_table_02.gltf",
+      "category": "model_gltf_pbr",
+      "local_path": "project/assets/models/wooden_table_02.gltf",
+      "included_files": [
+        "textures/wooden_table_02_diff_1k.jpg",
+        "textures/wooden_table_02_nor_gl_1k.jpg",
+        "wooden_table_02.bin",
+        "textures/wooden_table_02_arm_1k.jpg"
+      ],
+      "source_url": "https://polyhaven.com/a/wooden_table_02",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 485316,
+      "sha256": "bb38e301840cb629d72c43c83fdb7fb308518efe2d0bc01e1ed0e9a9e43ed9d3"
+    },
+    {
+      "name": "birbeck_street_underpass_1k.hdr",
+      "category": "hdri",
+      "local_path": "project/assets/hdris/birbeck_street_underpass_1k.hdr",
+      "source_url": "https://polyhaven.com/a/birbeck_street_underpass",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1722457,
+      "sha256": "716795f8efccd382e5c9592d0e54e7842f2580d46868af9b8d6b8335d5aee7f1"
+    },
+    {
+      "name": "aarfontein_dusk_1k.hdr",
+      "category": "hdri",
+      "local_path": "project/assets/hdris/aarfontein_dusk_1k.hdr",
+      "source_url": "https://polyhaven.com/a/aarfontein_dusk",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1597055,
+      "sha256": "934313b7ab01271542d51c6ed501d43f2c7b6f342e5e84dc5fbfb7b017b5a519"
+    },
+    {
+      "name": "asphalt_04",
+      "category": "pbr_texture_set",
+      "local_path": "project/assets/textures/asphalt_04",
+      "maps": {
+        "albedo": "project/assets/textures/asphalt_04/albedo.jpg",
+        "normal": "project/assets/textures/asphalt_04/normal.jpg",
+        "roughness": "project/assets/textures/asphalt_04/roughness.jpg"
+      },
+      "source_url": "https://polyhaven.com/a/asphalt_04",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 2349586
+    },
+    {
+      "name": "concrete_wall_008",
+      "category": "pbr_texture_set",
+      "local_path": "project/assets/textures/concrete_wall_008",
+      "maps": {
+        "albedo": "project/assets/textures/concrete_wall_008/albedo.jpg",
+        "normal": "project/assets/textures/concrete_wall_008/normal.jpg",
+        "roughness": "project/assets/textures/concrete_wall_008/roughness.jpg"
+      },
+      "source_url": "https://polyhaven.com/a/concrete_wall_008",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1456883
+    },
+    {
+      "name": "cobblestone_floor_01",
+      "category": "pbr_texture_set",
+      "local_path": "project/assets/textures/cobblestone_floor_01",
+      "maps": {
+        "albedo": "project/assets/textures/cobblestone_floor_01/albedo.jpg",
+        "normal": "project/assets/textures/cobblestone_floor_01/normal.jpg",
+        "roughness": "project/assets/textures/cobblestone_floor_01/roughness.jpg"
+      },
+      "source_url": "https://polyhaven.com/a/cobblestone_floor_01",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1572669
+    },
+    {
+      "name": "brick_wall_005",
+      "category": "pbr_texture_set",
+      "local_path": "project/assets/textures/brick_wall_005",
+      "maps": {
+        "albedo": "project/assets/textures/brick_wall_005/albedo.jpg",
+        "normal": "project/assets/textures/brick_wall_005/normal.jpg",
+        "roughness": "project/assets/textures/brick_wall_005/roughness.jpg"
+      },
+      "source_url": "https://polyhaven.com/a/brick_wall_005",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 2381118
+    },
+    {
+      "name": "dark_wood",
+      "category": "pbr_texture_set",
+      "local_path": "project/assets/textures/dark_wood",
+      "maps": {
+        "albedo": "project/assets/textures/dark_wood/albedo.jpg",
+        "normal": "project/assets/textures/dark_wood/normal.jpg",
+        "roughness": "project/assets/textures/dark_wood/roughness.jpg"
+      },
+      "source_url": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0-1.0 (Poly Haven)",
+      "file_size_bytes": 1673507
+    }
+  ]
+}

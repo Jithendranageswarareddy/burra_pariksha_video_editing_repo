@@ -4,15 +4,16 @@ import {staticFile} from 'remotion';
 import type * as THREE from 'three';
 
 const PRELOAD_ASSETS = [
-  'assets/bird.glb',
-  'assets/egg.glb',
-  'assets/plate.glb',
-  'assets/key.glb',
-  'assets/tray.glb',
-  'assets/pole.glb',
-  'assets/grass_tuft.glb',
-  'assets/doorway_frame.glb',
-  'assets/pedestal.glb',
+  'project_assets/models/CesiumMan.glb',
+  'project_assets/models/Michelle.glb',
+  'project_assets/models/Stork.glb',
+  'project_assets/models/Building1_Large.glb',
+  'project_assets/models/concrete_road_barrier.gltf',
+  'project_assets/models/covered_car.gltf',
+  'project_assets/models/hanging_industrial_lamp.gltf',
+  'project_assets/models/brass_diya_lantern.gltf',
+  'project_assets/models/old_military_crate.gltf',
+  'project_assets/models/wooden_table_02.gltf',
 ];
 
 for (const asset of PRELOAD_ASSETS) {

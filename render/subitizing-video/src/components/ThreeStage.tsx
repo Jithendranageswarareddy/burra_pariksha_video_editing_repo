@@ -14,6 +14,7 @@ export type CameraShot = {
   rollDeg?: number;
   shake?: number;
   fov?: number;
+  fovEnd?: number;
   easing?: 'quad' | 'crashIn' | 'expoOut';
 };
 
@@ -58,16 +59,26 @@ const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
   const sx = shake > 0 ? (Math.sin(frame * 1.9) * 0.6 + Math.cos(frame * 3.1) * 0.4) * shake : 0;
   const sy = shake > 0 ? (Math.cos(frame * 2.3) * 0.7 + Math.sin(frame * 3.7) * 0.3) * shake : 0;
 
-  if (activeShot.fov && camera instanceof THREE.PerspectiveCamera && camera.fov !== activeShot.fov) {
-    camera.fov = activeShot.fov;
+  // Interpolate FOV smoothly between fov and fovEnd when specified
+  const targetFov =
+    activeShot.fov !== undefined
+      ? activeShot.fov + ((activeShot.fovEnd ?? activeShot.fov) - activeShot.fov) * progress
+      : 42;
+  if (camera instanceof THREE.PerspectiveCamera && Math.abs(camera.fov - targetFov) > 0.01) {
+    camera.fov = targetFov;
     camera.updateProjectionMatrix();
   }
 
   camera.position.set(px + sx, py + sy, pz);
   camera.lookAt(tx, ty, tz);
-  if (activeShot.rollDeg) {
-    camera.rotateZ((activeShot.rollDeg * Math.PI) / 180);
-  }
+
+  // Subtle deterministic handheld noise (0.2-0.5 deg) on every shot per spec Stage 6
+  const handheldYawRad = ((Math.sin(frame * 0.19) * 0.32) * Math.PI) / 180;
+  const handheldPitchRad = ((Math.cos(frame * 0.23) * 0.28) * Math.PI) / 180;
+  const handheldRollRad = (((activeShot.rollDeg ?? 0) + Math.sin(frame * 0.17) * 0.35) * Math.PI) / 180;
+  camera.rotateY(handheldYawRad);
+  camera.rotateX(handheldPitchRad);
+  camera.rotateZ(handheldRollRad);
   return null;
 };
 

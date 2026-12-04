@@ -1,215 +1,203 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {Easing, interpolate, useCurrentFrame} from 'remotion';
+import {AnimatedGlbActor} from '../components/AnimatedGlbActor';
 import {GlbModel} from '../components/GlbModel';
+import {HdriLighting, PbrPlane} from '../components/PbrEnvironment';
 import {VolumetricBeam} from '../components/ThreeStage';
 
-const THREE_BIRD_X = [-1.08, 0, 1.08];
-const EIGHT_BIRD_X = [-1.82, -1.3, -0.78, -0.26, 0.26, 0.78, 1.3, 1.82];
+const THREE_BIRD_X = [-1.15, 0, 1.15];
+const EIGHT_BIRD_X = [-1.85, -1.32, -0.79, -0.26, 0.26, 0.79, 1.32, 1.85];
 
 function makeCatenary(yMid: number, sag: number, z: number): THREE.TubeGeometry {
   const curve = new THREE.QuadraticBezierCurve3(
-    new THREE.Vector3(-3.3, yMid + sag, z),
+    new THREE.Vector3(-4.2, yMid + sag, z),
     new THREE.Vector3(0, yMid, z),
-    new THREE.Vector3(3.3, yMid + sag, z),
+    new THREE.Vector3(4.2, yMid + sag, z),
   );
-  return new THREE.TubeGeometry(curve, 36, 0.024, 6, false);
+  return new THREE.TubeGeometry(curve, 32, 0.025, 6, false);
 }
 
 export const World01HighwayAmbush: React.FC<{visible: boolean}> = ({visible}) => {
   const frame = useCurrentFrame();
+  const upperWireGeo = useMemo(() => makeCatenary(5.45, 0.36, 0), []);
+  const lowerWireGeo = useMemo(() => makeCatenary(4.15, 0.4, 0.25), []);
 
-  const upperWireGeo = useMemo(() => makeCatenary(5.45, 0.34, 0), []);
-  const lowerWireGeo = useMemo(() => makeCatenary(4.15, 0.38, 0.2), []);
-
-  // 3 safe target crows drop smoothly in unison
-  const birds3Y = interpolate(frame, [82, 98], [7.2, 5.46], {
+  const birds3Y = interpolate(frame, [82, 98], [7.2, 5.45], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: Easing.out(Easing.cubic),
   });
-  const birds3Scale = interpolate(frame, [80, 92], [0.01, 0.72], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-    easing: Easing.out(Easing.back(1.2)),
-  });
-
-  // 8 predator ambush on lower wire starting frame 170
   const showLowerSwarm = frame >= 170;
   const isRedAlert = (frame >= 170 && frame < 363) || frame >= 459;
-  const alertPulse = isRedAlert ? 0.5 + 0.5 * Math.sin(frame * 0.45) : 0;
+  const alertPulse = isRedAlert ? 0.5 + 0.5 * Math.sin(frame * 0.42) : 0;
 
-  // Hunting flashlight scan in Beat 4 (266..363)
   const scanNorm = interpolate(frame, [266, 363], [0, 7], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const scanX = interpolate(scanNorm, [0, 7], [-1.82, 1.82]);
+  const scanX = interpolate(scanNorm, [0, 7], [-1.85, 1.85]);
   const isScanning = frame >= 266 && frame < 363;
 
-  // Blinding twin oncoming vehicle headlights blasting down highway
-  const carZ = interpolate(frame, [0, 260], [-20, -2.5], {
+  const carZ = interpolate(frame, [0, 260], [-18, -3.5], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
 
-  const grassSway = Math.sin(frame * 0.065) * 0.1;
-
   return (
     <group visible={visible}>
-      {/* Night storm highway backdrop + emergency crimson glow on ambush beats */}
-      <mesh position={[0, 4.8, -14]}>
-        <planeGeometry args={[28, 12]} />
-        <meshBasicMaterial color={isRedAlert ? '#2D1418' : '#1E2D42'} />
-      </mesh>
-      {isRedAlert && (
-        <pointLight
-          position={[0, 4.4, -2.2]}
-          color="#EF4444"
-          intensity={3.5 + alertPulse * 5.0}
-          distance={14}
-        />
-      )}
+      {visible && <HdriLighting hdrPath="project_assets/hdris/birbeck_street_underpass_1k.hdr" intensity={0.7} />}
 
-      {/* Wet dark highway asphalt & center dashes */}
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -4]} receiveShadow>
-        <planeGeometry args={[18, 52]} />
-        <meshStandardMaterial color="#0D1118" roughness={0.42} metalness={0.28} />
-      </mesh>
-      {[-16, -12, -8, -4, 0, 4].map((zPos, idx) => (
-        <mesh key={idx} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.015, zPos]}>
-          <planeGeometry args={[0.16, 1.8]} />
-          <meshBasicMaterial color="#B59B62" transparent opacity={0.68} />
-        </mesh>
+      {/* Real PBR Wet Asphalt Road (albedo + normal + roughness) */}
+      <PbrPlane
+        textureDir="project_assets/textures/asphalt_04"
+        size={[18, 48]}
+        repeat={[6, 16]}
+        position={[0, 0, -6]}
+        tint="#707885"
+        metalness={0.22}
+      />
+
+      {/* Real PBR Highway Concrete Road Barriers framing left & right shoulders */}
+      {[-8, -3, 2].map((bz, i) => (
+        <React.Fragment key={`bar-${i}`}>
+          <GlbModel
+            assetPath="project_assets/models/concrete_road_barrier.gltf"
+            position={[-2.9, 0, bz]}
+            rotation={[0, Math.PI / 2, 0]}
+            scale={1.0}
+          />
+          <GlbModel
+            assetPath="project_assets/models/concrete_road_barrier.gltf"
+            position={[2.9, 0, bz]}
+            rotation={[0, Math.PI / 2, 0]}
+            scale={1.0}
+          />
+        </React.Fragment>
       ))}
 
-      {/* Blinding Twin Headlight Cones rushing toward foreground */}
-      <group position={[0.95, 0.62, carZ]}>
-        <mesh position={[-0.48, 0, 0]}>
-          <sphereGeometry args={[0.18, 12, 10]} />
-          <meshBasicMaterial color="#FFFBEB" />
-        </mesh>
-        <mesh position={[0.48, 0, 0]}>
-          <sphereGeometry args={[0.18, 12, 10]} />
-          <meshBasicMaterial color="#FFFBEB" />
-        </mesh>
-        <pointLight color="#FEF08A" intensity={7.5} distance={18} decay={1.6} />
+      {/* Real Covered Car GLTF with twin blinding volumetric headlight cones */}
+      <group position={[0.9, 0, carZ]}>
+        <GlbModel
+          assetPath="project_assets/models/covered_car.gltf"
+          position={[0, 0, 0]}
+          rotation={[0, 0, 0]}
+          scale={1.0}
+        />
+        <pointLight position={[0, 0.85, 2.2]} color="#FEF08A" intensity={6.5} distance={16} />
         <VolumetricBeam
-          position={[-0.48, 0, 0.25]}
+          position={[-0.55, 0.72, 2.1]}
           rotation={[-Math.PI / 2.08, 0, 0]}
-          radiusTop={0.18}
-          radiusBottom={1.85}
-          height={10.5}
+          radiusTop={0.16}
+          radiusBottom={1.65}
+          height={9.5}
           color="#FEF08A"
-          opacity={0.22}
+          opacity={0.2}
         />
         <VolumetricBeam
-          position={[0.48, 0, 0.25]}
+          position={[0.55, 0.72, 2.1]}
           rotation={[-Math.PI / 2.08, 0, 0]}
-          radiusTop={0.18}
-          radiusBottom={1.85}
-          height={10.5}
+          radiusTop={0.16}
+          radiusBottom={1.65}
+          height={9.5}
           color="#FEF08A"
-          opacity={0.22}
+          opacity={0.2}
         />
       </group>
 
-      {/* Utility poles framing left & right */}
-      <GlbModel assetPath="assets/pole.glb" position={[-3.3, 0, 0]} scale={[0.92, 0.85, 0.92]} />
-      <GlbModel assetPath="assets/pole.glb" position={[3.3, 0, 0]} scale={[0.92, 0.85, 0.92]} />
-
-      {/* Catenary wires */}
-      <mesh geometry={upperWireGeo}>
-        <meshStandardMaterial color="#181F28" metalness={0.5} roughness={0.6} />
-      </mesh>
-      <mesh geometry={lowerWireGeo}>
-        <meshStandardMaterial color="#141A22" metalness={0.5} roughness={0.65} />
-      </mesh>
-
-      {/* Wide emerald-gold safety shaft lighting the 3 safe targets (Beats 2 & 5) */}
+      {/* Overhead Hanging Industrial Lamp & Wide Golden Safety Light Shaft */}
+      <GlbModel
+        assetPath="project_assets/models/hanging_industrial_lamp.gltf"
+        position={[0, 8.6, 0]}
+        scale={2.2}
+      />
       <VolumetricBeam
-        position={[0, 8.8, 0.1]}
-        radiusTop={0.48}
+        position={[0, 8.3, 0]}
+        radiusTop={0.45}
         radiusBottom={2.6}
         height={6.2}
-        color={frame >= 86 && frame < 170 ? '#FBBF24' : '#FFAA33'}
-        opacity={frame < 170 || (frame >= 363 && frame < 459) ? 0.20 : 0.04}
+        color="#FFAA33"
+        opacity={frame < 170 || (frame >= 363 && frame < 459) ? 0.2 : 0.05}
       />
 
-      {/* 3 safe targets with subtle emerald-amber clarity rings around perches */}
-      {THREE_BIRD_X.map((bx, idx) => {
-        const ySag = 0.025 * bx * bx;
-        const bob = Math.sin(frame * 0.09 + idx * 1.4) * 0.03;
-        return (
-          <group key={`b3-${idx}`} position={[bx, birds3Y + ySag + bob, 0]}>
-            <GlbModel
-              assetPath="assets/bird.glb"
-              rotation={[0, idx === 2 ? Math.PI - 0.35 : 0.35, 0]}
-              scale={birds3Scale}
-              emissiveColor="#10B981"
-              emissiveIntensity={frame >= 86 && frame < 170 ? 0.22 : 0.12}
-            />
-          </group>
-        );
-      })}
+      {/* Lone civilian traveler by shoulder looking up at power lines */}
+      <AnimatedGlbActor
+        assetPath="project_assets/models/CesiumMan.glb"
+        position={[-1.95, 0, 3.8]}
+        rotation={[0, 2.75, 0]}
+        scale={0.95}
+        tintColor="#4A5568"
+        speed={0.12}
+      />
 
-      {/* Narrow anxious hunting beam scanning predators 1->8 in Beat 4 */}
+      {/* Catenary power wires */}
+      <mesh geometry={upperWireGeo}>
+        <meshStandardMaterial color="#1E2530" metalness={0.6} roughness={0.5} />
+      </mesh>
+      <mesh geometry={lowerWireGeo}>
+        <meshStandardMaterial color="#171D26" metalness={0.6} roughness={0.55} />
+      </mesh>
+
+      {/* 3 Real Rigged Stork.glb birds on upper wire (parallel instant clarity) */}
+      {THREE_BIRD_X.map((bx, idx) => (
+        <AnimatedGlbActor
+          key={`b3-${idx}`}
+          assetPath="project_assets/models/Stork.glb"
+          position={[bx, birds3Y + 0.02 * bx * bx, 0]}
+          rotation={[0, idx === 2 ? -Math.PI * 0.45 : Math.PI * 0.45, 0]}
+          scale={0.011}
+          tintColor="#E6B87A"
+          clipOffsetSec={idx * 0.35}
+          speed={0.25}
+        />
+      ))}
+
+      {/* Narrow hunting torch cone scanning the 8 birds in Beat 4 */}
       {isScanning && (
         <group position={[scanX, 6.8, 0.35]}>
-          <pointLight color="#FFE4A0" intensity={5.8} distance={5} />
+          <pointLight color="#FFE4A0" intensity={5.6} distance={5} />
           <VolumetricBeam
             position={[0, 0, 0]}
             radiusTop={0.1}
-            radiusBottom={0.58}
+            radiusBottom={0.55}
             height={3.6}
             color="#FFE08A"
-            opacity={0.32}
+            opacity={0.3}
           />
         </group>
       )}
 
-      {/* 8 swarming predator silhouettes with pulsing crimson threat rim */}
+      {/* 8 Real Stork.glb predators swarming lower wire with pulsing crimson backlight */}
+      {isRedAlert && (
+        <pointLight
+          position={[0, 4.3, -1.8]}
+          color="#EF4444"
+          intensity={3.5 + alertPulse * 4.5}
+          distance={12}
+        />
+      )}
       {showLowerSwarm &&
         EIGHT_BIRD_X.map((bx, idx) => {
           const dropFrame = 170 + idx * 7;
-          const yOffset = interpolate(frame, [dropFrame, dropFrame + 14], [2.4, 0], {
+          const yOff = interpolate(frame, [dropFrame, dropFrame + 14], [2.2, 0], {
             extrapolateLeft: 'clamp',
             extrapolateRight: 'clamp',
             easing: Easing.out(Easing.cubic),
           });
-          const sc = interpolate(frame, [dropFrame, dropFrame + 8], [0.01, 0.50], {
-            extrapolateLeft: 'clamp',
-            extrapolateRight: 'clamp',
-          });
-          const ySag = 0.028 * bx * bx;
-          const zShift = idx % 2 === 0 ? 0.16 : 0.26;
-          const litByBeam = isScanning && Math.abs(scanNorm - idx) < 0.65;
+          const lit = isScanning && Math.abs(scanNorm - idx) < 0.65;
           return (
-            <GlbModel
+            <AnimatedGlbActor
               key={`b8-${idx}`}
-              assetPath="assets/bird.glb"
-              position={[bx, 4.15 + ySag + yOffset, zShift]}
-              rotation={[0, idx % 2 === 0 ? 0.45 : Math.PI - 0.45, 0]}
-              scale={sc}
-              emissiveColor={litByBeam ? '#FBBF24' : '#EF4444'}
-              emissiveIntensity={litByBeam ? 0.62 : 0.16 + alertPulse * 0.22}
+              assetPath="project_assets/models/Stork.glb"
+              position={[bx, 4.15 + 0.025 * bx * bx + yOff, idx % 2 === 0 ? 0.2 : 0.3]}
+              rotation={[0, idx % 2 === 0 ? Math.PI * 0.42 : -Math.PI * 0.42, 0]}
+              scale={0.0082}
+              tintColor={lit ? '#FBBF24' : '#7F1D1D'}
+              clipOffsetSec={idx * 0.28}
+              speed={0.65}
             />
           );
         })}
-
-      {/* Foreground roadside silhouette grass blades framing camera */}
-      <GlbModel
-        assetPath="assets/grass_tuft.glb"
-        position={[-1.4, 0.0, 7.6]}
-        rotation={[0.08, 0.2, grassSway]}
-        scale={1.45}
-      />
-      <GlbModel
-        assetPath="assets/grass_tuft.glb"
-        position={[1.45, 0.0, 7.8]}
-        rotation={[0.05, -0.3, -grassSway]}
-        scale={1.35}
-      />
     </group>
   );
 };

@@ -3,7 +3,7 @@
 Per-video input goes ONLY in `/project/input/video.json`:
 `{ "script_te": "...", "voiceover": "path.wav", "emotion": "one line", "reference": "rank1_animation_reference_video.mp4" }`
 
-You are building a 9:16 (1080x1920, 30fps) cinematic 3D video. Quality is judged by AUTOMATED GATES below. A stage is not finished until its gate prints PASS. Never skip a gate, never self-approve a stage that has a USER CHECKPOINT: stop and write the file `CHECKPOINT_<n>.md`, then exit.
+You are building a 9:16 (1080x1920, 30fps) cinematic 3D video. Quality is judged by AUTOMATED GATES below. A stage is not finished until its gate prints PASS. Never skip a gate, never self-approve a stage that has a USER CHECKPOINT: stop and write the file `CHECKPOINT_<n>.md`, then exit. If a gate cannot be met with the specified method, stop and report. Never substitute a weaker method and mark PASS.
 
 ## 0. HARD BANS (any of these = the run is a FAIL)
 - No Telugu-script text anywhere in the video. Subtitles are Tenglish (Telugu words in English letters) only.

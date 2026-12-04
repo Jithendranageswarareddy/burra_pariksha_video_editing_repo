@@ -1,923 +1,1076 @@
 {
-  "source": "TOP001_QA_SUB001_PERC_SUBIT_BSC_WE02.md + RMS/silencedetect",
+  "method": "torchaudio.pipelines.MMS_FA",
   "words": [
     {
       "word": "హైవే",
-      "start": 0.0,
-      "end": 0.39,
-      "segment": 0
+      "start": 0.2,
+      "end": 0.5,
+      "segment": 0,
+      "align_score": 0.734
     },
     {
       "word": "మీద",
-      "start": 0.39,
-      "end": 0.725,
-      "segment": 0
+      "start": 0.58,
+      "end": 0.78,
+      "segment": 0,
+      "align_score": 0.913
     },
     {
       "word": "వెళ్తున్నప్పుడు",
-      "start": 0.725,
-      "end": 1.506,
-      "segment": 0
+      "start": 0.8,
+      "end": 1.38,
+      "segment": 0,
+      "align_score": 0.933
     },
     {
       "word": "పవర్",
-      "start": 1.506,
-      "end": 1.785,
-      "segment": 0
+      "start": 1.6,
+      "end": 1.84,
+      "segment": 0,
+      "align_score": 0.762
     },
     {
       "word": "లైన్స్",
-      "start": 1.785,
-      "end": 2.064,
-      "segment": 0
+      "start": 1.901,
+      "end": 2.141,
+      "segment": 0,
+      "align_score": 0.99
     },
     {
       "word": "చూడండి.",
-      "start": 2.064,
-      "end": 2.566,
-      "segment": 0
+      "start": 2.181,
+      "end": 2.541,
+      "segment": 0,
+      "align_score": 0.748
     },
     {
       "word": "అక్కడ",
-      "start": 3.135,
-      "end": 3.441,
-      "segment": 1
+      "start": 3.121,
+      "end": 3.381,
+      "segment": 1,
+      "align_score": 0.993
     },
     {
       "word": "మూడు",
-      "start": 3.441,
-      "end": 3.696,
-      "segment": 1
+      "start": 3.401,
+      "end": 3.621,
+      "segment": 1,
+      "align_score": 0.986
     },
     {
       "word": "పక్షులు",
-      "start": 3.696,
-      "end": 4.104,
-      "segment": 1
+      "start": 3.661,
+      "end": 4.001,
+      "segment": 1,
+      "align_score": 0.869
     },
     {
       "word": "ఉంటే",
-      "start": 4.104,
-      "end": 4.309,
-      "segment": 1
+      "start": 4.081,
+      "end": 4.261,
+      "segment": 1,
+      "align_score": 0.749
     },
     {
       "word": "క్షణంలో",
-      "start": 4.309,
-      "end": 4.768,
-      "segment": 1
+      "start": 4.341,
+      "end": 4.761,
+      "segment": 1,
+      "align_score": 0.818
     },
     {
       "word": "చెప్పేస్తాం.",
-      "start": 4.768,
-      "end": 5.38,
-      "segment": 1
+      "start": 4.821,
+      "end": 5.361,
+      "segment": 1,
+      "align_score": 0.825
     },
     {
       "word": "కానీ",
-      "start": 5.943,
-      "end": 6.247,
-      "segment": 2
+      "start": 5.922,
+      "end": 6.162,
+      "segment": 2,
+      "align_score": 0.976
     },
     {
       "word": "అదే",
-      "start": 6.247,
-      "end": 6.45,
-      "segment": 2
+      "start": 6.422,
+      "end": 6.602,
+      "segment": 2,
+      "align_score": 0.989
     },
     {
       "word": "లైన్",
-      "start": 6.45,
-      "end": 6.652,
-      "segment": 2
+      "start": 6.702,
+      "end": 6.882,
+      "segment": 2,
+      "align_score": 0.99
     },
     {
       "word": "మీద",
-      "start": 6.652,
-      "end": 6.956,
-      "segment": 2
+      "start": 6.922,
+      "end": 7.102,
+      "segment": 2,
+      "align_score": 0.995
     },
     {
       "word": "ఎనిమిది",
-      "start": 6.956,
-      "end": 7.362,
-      "segment": 2
+      "start": 7.182,
+      "end": 7.462,
+      "segment": 2,
+      "align_score": 0.814
     },
     {
       "word": "పక్షులు",
-      "start": 7.362,
-      "end": 7.767,
-      "segment": 2
+      "start": 7.502,
+      "end": 7.802,
+      "segment": 2,
+      "align_score": 0.857
     },
     {
       "word": "ఉంటే",
-      "start": 7.767,
-      "end": 7.97,
-      "segment": 2
+      "start": 7.842,
+      "end": 8.002,
+      "segment": 2,
+      "align_score": 0.748
     },
     {
       "word": "ఏమవుతుంది?",
-      "start": 7.97,
-      "end": 8.578,
-      "segment": 2
+      "start": 8.062,
+      "end": 8.542,
+      "segment": 2,
+      "align_score": 0.852
     },
     {
       "word": "వాటిని",
-      "start": 9.141,
-      "end": 9.496,
-      "segment": 3
+      "start": 9.122,
+      "end": 9.443,
+      "segment": 3,
+      "align_score": 0.999
     },
     {
       "word": "లెక్కపెట్టడానికి",
-      "start": 9.496,
-      "end": 10.358,
-      "segment": 3
+      "start": 9.483,
+      "end": 10.263,
+      "segment": 3,
+      "align_score": 0.983
     },
     {
       "word": "మనం",
-      "start": 10.358,
-      "end": 10.611,
-      "segment": 3
+      "start": 10.503,
+      "end": 10.703,
+      "segment": 3,
+      "align_score": 0.998
     },
     {
       "word": "ఆగి",
-      "start": 10.611,
-      "end": 10.814,
-      "segment": 3
+      "start": 10.823,
+      "end": 10.963,
+      "segment": 3,
+      "align_score": 0.967
     },
     {
       "word": "చూడాల్సి",
-      "start": 10.814,
-      "end": 11.321,
-      "segment": 3
+      "start": 11.003,
+      "end": 11.383,
+      "segment": 3,
+      "align_score": 0.831
     },
     {
       "word": "వస్తుంది.",
-      "start": 11.321,
-      "end": 11.828,
-      "segment": 3
+      "start": 11.403,
+      "end": 11.803,
+      "segment": 3,
+      "align_score": 0.844
     },
     {
       "word": "అసలు",
-      "start": 12.364,
-      "end": 12.636,
-      "segment": 4
+      "start": 12.363,
+      "end": 12.623,
+      "segment": 4,
+      "align_score": 0.988
     },
     {
       "word": "మూడు",
-      "start": 12.636,
-      "end": 12.908,
-      "segment": 4
+      "start": 12.663,
+      "end": 12.903,
+      "segment": 4,
+      "align_score": 0.94
     },
     {
       "word": "పక్షులైతే",
-      "start": 12.908,
-      "end": 13.56,
-      "segment": 4
+      "start": 12.943,
+      "end": 13.444,
+      "segment": 4,
+      "align_score": 0.895
     },
     {
       "word": "ఎందుకు",
-      "start": 13.56,
-      "end": 13.941,
-      "segment": 4
+      "start": 13.584,
+      "end": 13.884,
+      "segment": 4,
+      "align_score": 0.829
     },
     {
       "word": "సెకనులో",
-      "start": 13.941,
-      "end": 14.376,
-      "segment": 4
+      "start": 13.964,
+      "end": 14.384,
+      "segment": 4,
+      "align_score": 0.886
     },
     {
       "word": "తెలుస్తాయి?",
-      "start": 14.376,
-      "end": 15.028,
-      "segment": 4
+      "start": 14.484,
+      "end": 14.984,
+      "segment": 4,
+      "align_score": 0.999
     },
     {
       "word": "ఎనిమిది",
-      "start": 15.579,
-      "end": 15.973,
-      "segment": 5
+      "start": 15.624,
+      "end": 15.904,
+      "segment": 5,
+      "align_score": 0.825
     },
     {
       "word": "పక్షులైతే",
-      "start": 15.973,
-      "end": 16.564,
-      "segment": 5
+      "start": 15.944,
+      "end": 16.424,
+      "segment": 5,
+      "align_score": 0.897
     },
     {
       "word": "ఎందుకు",
-      "start": 16.564,
-      "end": 16.909,
-      "segment": 5
+      "start": 16.604,
+      "end": 16.865,
+      "segment": 5,
+      "align_score": 0.83
     },
     {
       "word": "ఆగి",
-      "start": 16.909,
-      "end": 17.106,
-      "segment": 5
+      "start": 16.965,
+      "end": 17.065,
+      "segment": 5,
+      "align_score": 0.992
     },
     {
       "word": "లెక్కపెట్టాలి?",
-      "start": 17.106,
-      "end": 17.747,
-      "segment": 5
+      "start": 17.105,
+      "end": 17.665,
+      "segment": 5,
+      "align_score": 0.979
     },
     {
       "word": "దీని",
-      "start": 18.596,
-      "end": 18.938,
-      "segment": 6
+      "start": 18.605,
+      "end": 18.785,
+      "segment": 6,
+      "align_score": 0.997
     },
     {
       "word": "వెనుక",
-      "start": 18.938,
-      "end": 19.281,
-      "segment": 6
+      "start": 18.845,
+      "end": 19.105,
+      "segment": 6,
+      "align_score": 0.987
     },
     {
       "word": "మన",
-      "start": 19.281,
-      "end": 19.509,
-      "segment": 6
+      "start": 19.165,
+      "end": 19.325,
+      "segment": 6,
+      "align_score": 0.963
     },
     {
       "word": "మెదడు",
-      "start": 19.509,
-      "end": 19.908,
-      "segment": 6
+      "start": 19.385,
+      "end": 19.645,
+      "segment": 6,
+      "align_score": 0.941
     },
     {
       "word": "చేసే",
-      "start": 19.908,
-      "end": 20.193,
-      "segment": 6
+      "start": 19.685,
+      "end": 19.965,
+      "segment": 6,
+      "align_score": 0.799
     },
     {
       "word": "ఒక",
-      "start": 20.193,
-      "end": 20.365,
-      "segment": 6
+      "start": 20.105,
+      "end": 20.225,
+      "segment": 6,
+      "align_score": 0.998
     },
     {
       "word": "మ్యాజిక్",
-      "start": 20.365,
-      "end": 20.65,
-      "segment": 6
+      "start": 20.285,
+      "end": 20.626,
+      "segment": 6,
+      "align_score": 0.976
     },
     {
       "word": "ఉంది.",
-      "start": 20.65,
-      "end": 20.935,
-      "segment": 6
+      "start": 20.666,
+      "end": 20.886,
+      "segment": 6,
+      "align_score": 0.67
     },
     {
       "word": "నాలుగు",
-      "start": 21.512,
-      "end": 21.881,
-      "segment": 7
+      "start": 21.506,
+      "end": 21.846,
+      "segment": 7,
+      "align_score": 0.898
     },
     {
       "word": "వరకు",
-      "start": 21.881,
-      "end": 22.198,
-      "segment": 7
+      "start": 21.886,
+      "end": 22.146,
+      "segment": 7,
+      "align_score": 0.99
     },
     {
       "word": "వస్తువులు",
-      "start": 22.198,
-      "end": 22.725,
-      "segment": 7
+      "start": 22.226,
+      "end": 22.626,
+      "segment": 7,
+      "align_score": 0.973
     },
     {
       "word": "ఉన్నప్పుడు",
-      "start": 22.725,
-      "end": 23.2,
-      "segment": 7
+      "start": 22.686,
+      "end": 23.086,
+      "segment": 7,
+      "align_score": 0.995
     },
     {
       "word": "ఒకే",
-      "start": 23.2,
-      "end": 23.358,
-      "segment": 7
+      "start": 23.186,
+      "end": 23.366,
+      "segment": 7,
+      "align_score": 0.996
     },
     {
       "word": "చూపులో",
-      "start": 23.358,
-      "end": 23.78,
-      "segment": 7
+      "start": 23.506,
+      "end": 23.826,
+      "segment": 7,
+      "align_score": 0.852
     },
     {
       "word": "గుర్తిస్తాం.",
-      "start": 23.78,
-      "end": 24.413,
-      "segment": 7
+      "start": 23.906,
+      "end": 24.407,
+      "segment": 7,
+      "align_score": 0.997
     },
     {
       "word": "దీనిని",
-      "start": 24.989,
-      "end": 25.393,
-      "segment": 8
+      "start": 25.007,
+      "end": 25.227,
+      "segment": 8,
+      "align_score": 0.76
     },
     {
       "word": "పారలల్",
-      "start": 25.393,
-      "end": 25.797,
-      "segment": 8
+      "start": 25.287,
+      "end": 25.667,
+      "segment": 8,
+      "align_score": 0.967
     },
     {
       "word": "ప్రాసెసింగ్",
-      "start": 25.797,
-      "end": 26.302,
-      "segment": 8
+      "start": 25.707,
+      "end": 26.207,
+      "segment": 8,
+      "align_score": 0.823
     },
     {
       "word": "అని",
-      "start": 26.302,
-      "end": 26.453,
-      "segment": 8
+      "start": 26.247,
+      "end": 26.367,
+      "segment": 8,
+      "align_score": 0.728
     },
     {
       "word": "అంటారు.",
-      "start": 26.453,
-      "end": 26.807,
-      "segment": 8
+      "start": 26.427,
+      "end": 26.787,
+      "segment": 8,
+      "align_score": 0.817
     },
     {
       "word": "దీనికి",
-      "start": 27.375,
-      "end": 27.777,
-      "segment": 9
+      "start": 27.387,
+      "end": 27.667,
+      "segment": 9,
+      "align_score": 0.998
     },
     {
       "word": "కంటి",
-      "start": 27.777,
-      "end": 28.028,
-      "segment": 9
+      "start": 27.727,
+      "end": 27.968,
+      "segment": 9,
+      "align_score": 0.715
     },
     {
       "word": "కదలికలు",
-      "start": 28.028,
-      "end": 28.58,
-      "segment": 9
+      "start": 27.988,
+      "end": 28.408,
+      "segment": 9,
+      "align_score": 0.965
     },
     {
       "word": "అసలు",
-      "start": 28.58,
-      "end": 28.831,
-      "segment": 9
+      "start": 28.568,
+      "end": 28.808,
+      "segment": 9,
+      "align_score": 0.975
     },
     {
       "word": "అవసరం",
-      "start": 28.831,
-      "end": 29.233,
-      "segment": 9
+      "start": 28.848,
+      "end": 29.168,
+      "segment": 9,
+      "align_score": 0.998
     },
     {
       "word": "లేదు.",
-      "start": 29.233,
-      "end": 29.484,
-      "segment": 9
+      "start": 29.208,
+      "end": 29.428,
+      "segment": 9,
+      "align_score": 0.979
     },
     {
       "word": "కానీ",
-      "start": 30.054,
-      "end": 30.352,
-      "segment": 10
+      "start": 30.048,
+      "end": 30.308,
+      "segment": 10,
+      "align_score": 0.991
     },
     {
       "word": "వస్తువులు",
-      "start": 30.352,
-      "end": 30.848,
-      "segment": 10
+      "start": 30.448,
+      "end": 30.908,
+      "segment": 10,
+      "align_score": 0.992
     },
     {
       "word": "నాలుగు",
-      "start": 30.848,
-      "end": 31.195,
-      "segment": 10
+      "start": 30.948,
+      "end": 31.208,
+      "segment": 10,
+      "align_score": 0.954
     },
     {
       "word": "దాటి",
-      "start": 31.195,
-      "end": 31.493,
-      "segment": 10
+      "start": 31.248,
+      "end": 31.488,
+      "segment": 10,
+      "align_score": 0.982
     },
     {
       "word": "ఐదుకు",
-      "start": 31.493,
-      "end": 31.84,
-      "segment": 10
+      "start": 31.548,
+      "end": 31.829,
+      "segment": 10,
+      "align_score": 0.979
     },
     {
       "word": "చేరినప్పుడు?",
-      "start": 31.84,
-      "end": 32.435,
-      "segment": 10
+      "start": 31.869,
+      "end": 32.389,
+      "segment": 10,
+      "align_score": 0.856
     },
     {
       "word": "మన",
-      "start": 32.943,
-      "end": 33.157,
-      "segment": 11
+      "start": 32.929,
+      "end": 33.089,
+      "segment": 11,
+      "align_score": 0.999
     },
     {
       "word": "బ్రెయిన్",
-      "start": 33.157,
-      "end": 33.425,
-      "segment": 11
+      "start": 33.149,
+      "end": 33.409,
+      "segment": 11,
+      "align_score": 0.926
     },
     {
       "word": "సీరియల్",
-      "start": 33.425,
-      "end": 33.747,
-      "segment": 11
+      "start": 33.489,
+      "end": 33.769,
+      "segment": 11,
+      "align_score": 0.956
     },
     {
       "word": "కౌంటింగ్",
-      "start": 33.747,
-      "end": 34.176,
-      "segment": 11
+      "start": 33.829,
+      "end": 34.209,
+      "segment": 11,
+      "align_score": 0.726
     },
     {
       "word": "మోడ్‌లోకి",
-      "start": 34.176,
-      "end": 34.605,
-      "segment": 11
+      "start": 34.249,
+      "end": 34.689,
+      "segment": 11,
+      "align_score": 0.919
     },
     {
       "word": "మారుతుంది.",
-      "start": 34.605,
-      "end": 35.248,
-      "segment": 11
+      "start": 34.729,
+      "end": 35.249,
+      "segment": 11,
+      "align_score": 0.882
     },
     {
       "word": "అప్పుడు",
-      "start": 35.869,
-      "end": 36.223,
-      "segment": 12
+      "start": 35.87,
+      "end": 36.17,
+      "segment": 12,
+      "align_score": 0.999
     },
     {
       "word": "ఒక్కో",
-      "start": 36.223,
-      "end": 36.459,
-      "segment": 12
+      "start": 36.29,
+      "end": 36.51,
+      "segment": 12,
+      "align_score": 0.756
     },
     {
       "word": "వస్తువును",
-      "start": 36.459,
-      "end": 37.05,
-      "segment": 12
+      "start": 36.57,
+      "end": 37.01,
+      "segment": 12,
+      "align_score": 0.966
     },
     {
       "word": "కళ్ళతో",
-      "start": 37.05,
-      "end": 37.522,
-      "segment": 12
+      "start": 37.29,
+      "end": 37.61,
+      "segment": 12,
+      "align_score": 0.987
     },
     {
       "word": "లెక్కపెట్టాలి.",
-      "start": 37.522,
-      "end": 38.29,
-      "segment": 12
+      "start": 37.67,
+      "end": 38.27,
+      "segment": 12,
+      "align_score": 0.986
     },
     {
       "word": "అందుకే",
-      "start": 38.861,
-      "end": 39.206,
-      "segment": 13
+      "start": 38.87,
+      "end": 39.191,
+      "segment": 13,
+      "align_score": 0.831
     },
     {
       "word": "మనకు",
-      "start": 39.206,
-      "end": 39.501,
-      "segment": 13
+      "start": 39.251,
+      "end": 39.511,
+      "segment": 13,
+      "align_score": 0.958
     },
     {
       "word": "సమయం",
-      "start": 39.501,
-      "end": 39.845,
-      "segment": 13
+      "start": 39.651,
+      "end": 39.931,
+      "segment": 13,
+      "align_score": 0.998
     },
     {
       "word": "ఎక్కువ",
-      "start": 39.845,
-      "end": 40.141,
-      "segment": 13
+      "start": 39.971,
+      "end": 40.191,
+      "segment": 13,
+      "align_score": 0.997
     },
     {
       "word": "పడుతుంది.",
-      "start": 40.141,
-      "end": 40.682,
-      "segment": 13
+      "start": 40.251,
+      "end": 40.671,
+      "segment": 13,
+      "align_score": 0.886
     },
     {
       "word": "ఇలాంటి",
-      "start": 41.515,
-      "end": 41.845,
-      "segment": 14
+      "start": 41.531,
+      "end": 41.851,
+      "segment": 14,
+      "align_score": 0.823
     },
     {
       "word": "అనుభవం",
-      "start": 41.845,
-      "end": 42.27,
-      "segment": 14
+      "start": 41.911,
+      "end": 42.251,
+      "segment": 14,
+      "align_score": 0.949
     },
     {
       "word": "మనకు",
-      "start": 42.27,
-      "end": 42.553,
-      "segment": 14
+      "start": 42.291,
+      "end": 42.531,
+      "segment": 14,
+      "align_score": 0.999
     },
     {
       "word": "రోజూ",
-      "start": 42.553,
-      "end": 42.789,
-      "segment": 14
+      "start": 42.591,
+      "end": 42.831,
+      "segment": 14,
+      "align_score": 0.999
     },
     {
       "word": "ఎదురవుతుంది.",
-      "start": 42.789,
-      "end": 43.496,
-      "segment": 14
+      "start": 42.892,
+      "end": 43.472,
+      "segment": 14,
+      "align_score": 0.861
     },
     {
       "word": "ప్లేట్‌లో",
-      "start": 44.079,
-      "end": 44.524,
-      "segment": 15
+      "start": 44.052,
+      "end": 44.532,
+      "segment": 15,
+      "align_score": 0.988
     },
     {
       "word": "మూడు",
-      "start": 44.524,
-      "end": 44.842,
-      "segment": 15
+      "start": 44.612,
+      "end": 44.852,
+      "segment": 15,
+      "align_score": 0.995
     },
     {
       "word": "గుడ్లు",
-      "start": 44.842,
-      "end": 45.16,
-      "segment": 15
+      "start": 44.892,
+      "end": 45.172,
+      "segment": 15,
+      "align_score": 0.983
     },
     {
       "word": "ఉంటే",
-      "start": 45.16,
-      "end": 45.414,
-      "segment": 15
+      "start": 45.232,
+      "end": 45.432,
+      "segment": 15,
+      "align_score": 0.749
     },
     {
       "word": "కళ్లు",
-      "start": 45.414,
-      "end": 45.732,
-      "segment": 15
+      "start": 45.532,
+      "end": 45.832,
+      "segment": 15,
+      "align_score": 0.998
     },
     {
       "word": "ఆటోమేటిక్‌గా",
-      "start": 45.732,
-      "end": 46.495,
-      "segment": 15
+      "start": 45.952,
+      "end": 46.633,
+      "segment": 15,
+      "align_score": 0.922
     },
     {
       "word": "పట్టుకుంటాయి.",
-      "start": 46.495,
-      "end": 47.321,
-      "segment": 15
+      "start": 46.693,
+      "end": 47.293,
+      "segment": 15,
+      "align_score": 0.902
     },
     {
       "word": "కానీ",
-      "start": 47.896,
-      "end": 48.239,
-      "segment": 16
+      "start": 47.893,
+      "end": 48.113,
+      "segment": 16,
+      "align_score": 0.988
     },
     {
       "word": "ఏడు",
-      "start": 48.239,
-      "end": 48.41,
-      "segment": 16
+      "start": 48.213,
+      "end": 48.413,
+      "segment": 16,
+      "align_score": 0.997
     },
     {
       "word": "గుడ్లు",
-      "start": 48.41,
-      "end": 48.696,
-      "segment": 16
+      "start": 48.433,
+      "end": 48.693,
+      "segment": 16,
+      "align_score": 0.997
     },
     {
       "word": "ఉంటే",
-      "start": 48.696,
-      "end": 48.925,
-      "segment": 16
+      "start": 48.773,
+      "end": 49.013,
+      "segment": 16,
+      "align_score": 0.749
     },
     {
       "word": "మాత్రం",
-      "start": 48.925,
-      "end": 49.382,
-      "segment": 16
+      "start": 49.193,
+      "end": 49.533,
+      "segment": 16,
+      "align_score": 0.977
     },
     {
       "word": "ఆగి",
-      "start": 49.382,
-      "end": 49.61,
-      "segment": 16
+      "start": 49.633,
+      "end": 49.733,
+      "segment": 16,
+      "align_score": 0.999
     },
     {
       "word": "లెక్కపెట్టాలి.",
-      "start": 49.61,
-      "end": 50.353,
-      "segment": 16
+      "start": 49.773,
+      "end": 50.354,
+      "segment": 16,
+      "align_score": 0.992
     },
     {
       "word": "ట్రేలో",
-      "start": 50.929,
-      "end": 51.209,
-      "segment": 17
+      "start": 50.914,
+      "end": 51.174,
+      "segment": 17,
+      "align_score": 0.989
     },
     {
       "word": "రెండు",
-      "start": 51.209,
-      "end": 51.443,
-      "segment": 17
+      "start": 51.234,
+      "end": 51.454,
+      "segment": 17,
+      "align_score": 0.78
     },
     {
       "word": "కీస్",
-      "start": 51.443,
-      "end": 51.629,
-      "segment": 17
+      "start": 51.494,
+      "end": 51.674,
+      "segment": 17,
+      "align_score": 0.996
     },
     {
       "word": "ఉంటే",
-      "start": 51.629,
-      "end": 51.816,
-      "segment": 17
+      "start": 51.714,
+      "end": 51.894,
+      "segment": 17,
+      "align_score": 0.741
     },
     {
       "word": "నడుస్తూనే",
-      "start": 51.816,
-      "end": 52.33,
-      "segment": 17
+      "start": 51.954,
+      "end": 52.374,
+      "segment": 17,
+      "align_score": 0.955
     },
     {
       "word": "గుర్తుపడతాం.",
-      "start": 52.33,
-      "end": 53.03,
-      "segment": 17
+      "start": 52.434,
+      "end": 53.014,
+      "segment": 17,
+      "align_score": 0.977
     },
     {
       "word": "అదే",
-      "start": 53.601,
-      "end": 53.821,
-      "segment": 18
+      "start": 53.614,
+      "end": 53.774,
+      "segment": 18,
+      "align_score": 0.974
     },
     {
       "word": "ఆరు",
-      "start": 53.821,
-      "end": 54.04,
-      "segment": 18
+      "start": 53.854,
+      "end": 54.035,
+      "segment": 18,
+      "align_score": 0.866
     },
     {
       "word": "కీస్",
-      "start": 54.04,
-      "end": 54.26,
-      "segment": 18
+      "start": 54.075,
+      "end": 54.255,
+      "segment": 18,
+      "align_score": 0.995
     },
     {
       "word": "ఉంటే",
-      "start": 54.26,
-      "end": 54.48,
-      "segment": 18
+      "start": 54.315,
+      "end": 54.495,
+      "segment": 18,
+      "align_score": 0.749
     },
     {
       "word": "ఆగి",
-      "start": 54.48,
-      "end": 54.699,
-      "segment": 18
+      "start": 54.615,
+      "end": 54.715,
+      "segment": 18,
+      "align_score": 0.998
     },
     {
       "word": "వెతుక్కోవాలి.",
-      "start": 54.699,
-      "end": 55.358,
-      "segment": 18
+      "start": 54.755,
+      "end": 55.375,
+      "segment": 18,
+      "align_score": 0.917
     },
     {
       "word": "తక్కువ",
-      "start": 55.908,
-      "end": 56.346,
-      "segment": 19
+      "start": 55.895,
+      "end": 56.215,
+      "segment": 19,
+      "align_score": 0.983
     },
     {
       "word": "సంఖ్య",
-      "start": 56.346,
-      "end": 56.729,
-      "segment": 19
+      "start": 56.255,
+      "end": 56.495,
+      "segment": 19,
+      "align_score": 0.83
     },
     {
       "word": "ఉంటే",
-      "start": 56.729,
-      "end": 56.948,
-      "segment": 19
+      "start": 56.555,
+      "end": 56.755,
+      "segment": 19,
+      "align_score": 0.718
     },
     {
       "word": "పారలల్",
-      "start": 56.948,
-      "end": 57.386,
-      "segment": 19
+      "start": 57.075,
+      "end": 57.475,
+      "segment": 19,
+      "align_score": 0.969
     },
     {
       "word": "ప్రాసెసింగ్",
-      "start": 57.386,
-      "end": 57.934,
-      "segment": 19
+      "start": 57.515,
+      "end": 57.956,
+      "segment": 19,
+      "align_score": 0.782
     },
     {
       "word": "వాడండి.",
-      "start": 57.934,
-      "end": 58.372,
-      "segment": 19
+      "start": 57.976,
+      "end": 58.356,
+      "segment": 19,
+      "align_score": 0.847
     },
     {
       "word": "ఎక్కువ",
-      "start": 58.967,
-      "end": 59.289,
-      "segment": 20
+      "start": 59.016,
+      "end": 59.276,
+      "segment": 20,
+      "align_score": 0.998
     },
     {
       "word": "ఉంటేనే",
-      "start": 59.289,
-      "end": 59.61,
-      "segment": 20
+      "start": 59.356,
+      "end": 59.676,
+      "segment": 20,
+      "align_score": 0.78
     },
     {
       "word": "సీరియల్",
-      "start": 59.61,
-      "end": 59.932,
-      "segment": 20
+      "start": 59.796,
+      "end": 60.116,
+      "segment": 20,
+      "align_score": 0.926
     },
     {
       "word": "కౌంటింగ్",
-      "start": 59.932,
-      "end": 60.361,
-      "segment": 20
+      "start": 60.136,
+      "end": 60.456,
+      "segment": 20,
+      "align_score": 0.732
     },
     {
       "word": "చేయండి.",
-      "start": 60.361,
-      "end": 60.79,
-      "segment": 20
+      "start": 60.476,
+      "end": 60.796,
+      "segment": 20,
+      "align_score": 0.672
     },
     {
       "word": "ఇప్పుడు",
-      "start": 61.624,
-      "end": 61.989,
-      "segment": 21
+      "start": 61.657,
+      "end": 61.957,
+      "segment": 21,
+      "align_score": 0.994
     },
     {
       "word": "స్క్రీన్",
-      "start": 61.989,
-      "end": 62.353,
-      "segment": 21
+      "start": 62.297,
+      "end": 62.617,
+      "segment": 21,
+      "align_score": 0.991
     },
     {
       "word": "పై",
-      "start": 62.353,
-      "end": 62.536,
-      "segment": 21
+      "start": 62.677,
+      "end": 62.837,
+      "segment": 21,
+      "align_score": 0.583
     },
     {
       "word": "ఎన్ని",
-      "start": 62.536,
-      "end": 62.779,
-      "segment": 21
+      "start": 62.897,
+      "end": 63.117,
+      "segment": 21,
+      "align_score": 0.915
     },
     {
       "word": "వస్తువులు",
-      "start": 62.779,
-      "end": 63.387,
-      "segment": 21
+      "start": 63.297,
+      "end": 63.697,
+      "segment": 21,
+      "align_score": 0.994
     },
     {
       "word": "కనిపిస్తున్నాయి?",
-      "start": 63.387,
-      "end": 64.359,
-      "segment": 21
+      "start": 63.737,
+      "end": 64.377,
+      "segment": 21,
+      "align_score": 0.977
     },
     {
       "word": "వాటిని",
-      "start": 64.973,
-      "end": 65.31,
-      "segment": 22
+      "start": 64.977,
+      "end": 65.318,
+      "segment": 22,
+      "align_score": 0.974
     },
     {
       "word": "మీరు",
-      "start": 65.31,
-      "end": 65.551,
-      "segment": 22
+      "start": 65.358,
+      "end": 65.518,
+      "segment": 22,
+      "align_score": 0.994
     },
     {
       "word": "క్షణంలో",
-      "start": 65.551,
-      "end": 65.984,
-      "segment": 22
+      "start": 65.558,
+      "end": 65.958,
+      "segment": 22,
+      "align_score": 0.841
     },
     {
       "word": "గుర్తించారో",
-      "start": 65.984,
-      "end": 66.611,
-      "segment": 22
+      "start": 65.978,
+      "end": 66.518,
+      "segment": 22,
+      "align_score": 0.805
     },
     {
       "word": "లేదో",
-      "start": 66.611,
-      "end": 66.851,
-      "segment": 22
+      "start": 66.598,
+      "end": 66.798,
+      "segment": 22,
+      "align_score": 0.965
     },
     {
       "word": "చెప్పండి.",
-      "start": 66.851,
-      "end": 67.285,
-      "segment": 22
+      "start": 66.858,
+      "end": 67.298,
+      "segment": 22,
+      "align_score": 0.703
     },
     {
       "word": "కామెంట్",
-      "start": 67.848,
-      "end": 68.207,
-      "segment": 23
+      "start": 67.838,
+      "end": 68.178,
+      "segment": 23,
+      "align_score": 0.757
     },
     {
       "word": "సెక్షన్‌లో",
-      "start": 68.207,
-      "end": 68.668,
-      "segment": 23
+      "start": 68.238,
+      "end": 68.698,
+      "segment": 23,
+      "align_score": 0.806
     },
     {
       "word": "మీ",
-      "start": 68.668,
-      "end": 68.822,
-      "segment": 23
+      "start": 68.738,
+      "end": 68.798,
+      "segment": 23,
+      "align_score": 0.999
     },
     {
       "word": "సమాధానం",
-      "start": 68.822,
-      "end": 69.437,
-      "segment": 23
+      "start": 68.919,
+      "end": 69.419,
+      "segment": 23,
+      "align_score": 0.895
     },
     {
       "word": "రాయండి.",
-      "start": 69.437,
-      "end": 69.847,
-      "segment": 23
+      "start": 69.459,
+      "end": 69.839,
+      "segment": 23,
+      "align_score": 0.807
     },
     {
       "word": "ఇలాంటి",
-      "start": 70.375,
-      "end": 70.771,
-      "segment": 24
+      "start": 70.379,
+      "end": 70.679,
+      "segment": 24,
+      "align_score": 0.806
     },
     {
       "word": "ఇంట్రెస్టింగ్",
-      "start": 70.771,
-      "end": 71.394,
-      "segment": 24
+      "start": 70.719,
+      "end": 71.099,
+      "segment": 24,
+      "align_score": 0.709
     },
     {
       "word": "విషయాల",
-      "start": 71.394,
-      "end": 71.96,
-      "segment": 24
+      "start": 71.119,
+      "end": 71.519,
+      "segment": 24,
+      "align_score": 0.845
     },
     {
       "word": "కోసం",
-      "start": 71.96,
-      "end": 72.242,
-      "segment": 24
+      "start": 71.619,
+      "end": 71.959,
+      "segment": 24,
+      "align_score": 0.998
     },
     {
       "word": "బుర్ర",
-      "start": 72.242,
-      "end": 72.525,
-      "segment": 24
+      "start": 72.359,
+      "end": 72.579,
+      "segment": 24,
+      "align_score": 0.986
     },
     {
       "word": "పరీక్ష",
-      "start": 72.525,
-      "end": 72.978,
-      "segment": 24
+      "start": 72.619,
+      "end": 72.94,
+      "segment": 24,
+      "align_score": 0.822
     },
     {
       "word": "ని",
-      "start": 72.978,
-      "end": 73.091,
-      "segment": 24
+      "start": 72.98,
+      "end": 73.04,
+      "segment": 24,
+      "align_score": 0.918
     },
     {
       "word": "ఫాలో",
-      "start": 73.091,
-      "end": 73.431,
-      "segment": 24
+      "start": 73.2,
+      "end": 73.44,
+      "segment": 24,
+      "align_score": 0.534
     },
     {
       "word": "అవ్వండి.",
-      "start": 73.431,
-      "end": 73.827,
-      "segment": 24
+      "start": 73.48,
+      "end": 73.84,
+      "segment": 24,
+      "align_score": 0.701
     }
   ]
 }
