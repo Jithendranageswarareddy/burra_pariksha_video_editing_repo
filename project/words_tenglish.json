@@ -1,0 +1,1536 @@
+{
+  "words": [
+    {
+      "word": "Highway",
+      "start": 0.0,
+      "end": 0.39,
+      "segment": 0
+    },
+    {
+      "word": "meedha",
+      "start": 0.39,
+      "end": 0.725,
+      "segment": 0
+    },
+    {
+      "word": "velthunnappudu",
+      "start": 0.725,
+      "end": 1.506,
+      "segment": 0
+    },
+    {
+      "word": "power",
+      "start": 1.506,
+      "end": 1.785,
+      "segment": 0
+    },
+    {
+      "word": "lines",
+      "start": 1.785,
+      "end": 2.064,
+      "segment": 0
+    },
+    {
+      "word": "choodandi.",
+      "start": 2.064,
+      "end": 2.566,
+      "segment": 0
+    },
+    {
+      "word": "Akkada",
+      "start": 3.135,
+      "end": 3.441,
+      "segment": 1
+    },
+    {
+      "word": "moodu",
+      "start": 3.441,
+      "end": 3.696,
+      "segment": 1
+    },
+    {
+      "word": "pakshulu",
+      "start": 3.696,
+      "end": 4.104,
+      "segment": 1
+    },
+    {
+      "word": "unte",
+      "start": 4.104,
+      "end": 4.309,
+      "segment": 1
+    },
+    {
+      "word": "kshanamlo",
+      "start": 4.309,
+      "end": 4.768,
+      "segment": 1
+    },
+    {
+      "word": "cheppesthaam.",
+      "start": 4.768,
+      "end": 5.38,
+      "segment": 1
+    },
+    {
+      "word": "Kaanii",
+      "start": 5.943,
+      "end": 6.247,
+      "segment": 2
+    },
+    {
+      "word": "adhe",
+      "start": 6.247,
+      "end": 6.45,
+      "segment": 2
+    },
+    {
+      "word": "line",
+      "start": 6.45,
+      "end": 6.652,
+      "segment": 2
+    },
+    {
+      "word": "meedha",
+      "start": 6.652,
+      "end": 6.956,
+      "segment": 2
+    },
+    {
+      "word": "enimidhi",
+      "start": 6.956,
+      "end": 7.362,
+      "segment": 2
+    },
+    {
+      "word": "pakshulu",
+      "start": 7.362,
+      "end": 7.767,
+      "segment": 2
+    },
+    {
+      "word": "unte",
+      "start": 7.767,
+      "end": 7.97,
+      "segment": 2
+    },
+    {
+      "word": "emavuthundhi?",
+      "start": 7.97,
+      "end": 8.578,
+      "segment": 2
+    },
+    {
+      "word": "Vaatini",
+      "start": 9.141,
+      "end": 9.496,
+      "segment": 3
+    },
+    {
+      "word": "lekkapettadaaniki",
+      "start": 9.496,
+      "end": 10.358,
+      "segment": 3
+    },
+    {
+      "word": "manam",
+      "start": 10.358,
+      "end": 10.611,
+      "segment": 3
+    },
+    {
+      "word": "aagi",
+      "start": 10.611,
+      "end": 10.814,
+      "segment": 3
+    },
+    {
+      "word": "choodaalsi",
+      "start": 10.814,
+      "end": 11.321,
+      "segment": 3
+    },
+    {
+      "word": "vasthundhi.",
+      "start": 11.321,
+      "end": 11.828,
+      "segment": 3
+    },
+    {
+      "word": "Asalu",
+      "start": 12.364,
+      "end": 12.636,
+      "segment": 4
+    },
+    {
+      "word": "moodu",
+      "start": 12.636,
+      "end": 12.908,
+      "segment": 4
+    },
+    {
+      "word": "pakshulaithe",
+      "start": 12.908,
+      "end": 13.56,
+      "segment": 4
+    },
+    {
+      "word": "endhuku",
+      "start": 13.56,
+      "end": 13.941,
+      "segment": 4
+    },
+    {
+      "word": "sekanulo",
+      "start": 13.941,
+      "end": 14.376,
+      "segment": 4
+    },
+    {
+      "word": "thelusthaayi?",
+      "start": 14.376,
+      "end": 15.028,
+      "segment": 4
+    },
+    {
+      "word": "Enimidhi",
+      "start": 15.579,
+      "end": 15.973,
+      "segment": 5
+    },
+    {
+      "word": "pakshulaithe",
+      "start": 15.973,
+      "end": 16.564,
+      "segment": 5
+    },
+    {
+      "word": "endhuku",
+      "start": 16.564,
+      "end": 16.909,
+      "segment": 5
+    },
+    {
+      "word": "aagi",
+      "start": 16.909,
+      "end": 17.106,
+      "segment": 5
+    },
+    {
+      "word": "lekkapettaali?",
+      "start": 17.106,
+      "end": 17.747,
+      "segment": 5
+    },
+    {
+      "word": "Dheeni",
+      "start": 18.596,
+      "end": 18.938,
+      "segment": 6
+    },
+    {
+      "word": "venuka",
+      "start": 18.938,
+      "end": 19.281,
+      "segment": 6
+    },
+    {
+      "word": "mana",
+      "start": 19.281,
+      "end": 19.509,
+      "segment": 6
+    },
+    {
+      "word": "medhadu",
+      "start": 19.509,
+      "end": 19.908,
+      "segment": 6
+    },
+    {
+      "word": "chese",
+      "start": 19.908,
+      "end": 20.193,
+      "segment": 6
+    },
+    {
+      "word": "oka",
+      "start": 20.193,
+      "end": 20.365,
+      "segment": 6
+    },
+    {
+      "word": "magic",
+      "start": 20.365,
+      "end": 20.65,
+      "segment": 6
+    },
+    {
+      "word": "undhi.",
+      "start": 20.65,
+      "end": 20.935,
+      "segment": 6
+    },
+    {
+      "word": "Naalugu",
+      "start": 21.512,
+      "end": 21.881,
+      "segment": 7
+    },
+    {
+      "word": "varaku",
+      "start": 21.881,
+      "end": 22.198,
+      "segment": 7
+    },
+    {
+      "word": "vasthuvulu",
+      "start": 22.198,
+      "end": 22.725,
+      "segment": 7
+    },
+    {
+      "word": "unnappudu",
+      "start": 22.725,
+      "end": 23.2,
+      "segment": 7
+    },
+    {
+      "word": "oke",
+      "start": 23.2,
+      "end": 23.358,
+      "segment": 7
+    },
+    {
+      "word": "choopulo",
+      "start": 23.358,
+      "end": 23.78,
+      "segment": 7
+    },
+    {
+      "word": "gurthisthaam.",
+      "start": 23.78,
+      "end": 24.413,
+      "segment": 7
+    },
+    {
+      "word": "Dheenini",
+      "start": 24.989,
+      "end": 25.393,
+      "segment": 8
+    },
+    {
+      "word": "parallel",
+      "start": 25.393,
+      "end": 25.797,
+      "segment": 8
+    },
+    {
+      "word": "processing",
+      "start": 25.797,
+      "end": 26.302,
+      "segment": 8
+    },
+    {
+      "word": "ani",
+      "start": 26.302,
+      "end": 26.453,
+      "segment": 8
+    },
+    {
+      "word": "antaaru.",
+      "start": 26.453,
+      "end": 26.807,
+      "segment": 8
+    },
+    {
+      "word": "Dheeniki",
+      "start": 27.375,
+      "end": 27.777,
+      "segment": 9
+    },
+    {
+      "word": "kanti",
+      "start": 27.777,
+      "end": 28.028,
+      "segment": 9
+    },
+    {
+      "word": "kadhalikalu",
+      "start": 28.028,
+      "end": 28.58,
+      "segment": 9
+    },
+    {
+      "word": "asalu",
+      "start": 28.58,
+      "end": 28.831,
+      "segment": 9
+    },
+    {
+      "word": "avasaram",
+      "start": 28.831,
+      "end": 29.233,
+      "segment": 9
+    },
+    {
+      "word": "ledhu.",
+      "start": 29.233,
+      "end": 29.484,
+      "segment": 9
+    },
+    {
+      "word": "Kaanii",
+      "start": 30.054,
+      "end": 30.352,
+      "segment": 10
+    },
+    {
+      "word": "vasthuvulu",
+      "start": 30.352,
+      "end": 30.848,
+      "segment": 10
+    },
+    {
+      "word": "naalugu",
+      "start": 30.848,
+      "end": 31.195,
+      "segment": 10
+    },
+    {
+      "word": "dhaati",
+      "start": 31.195,
+      "end": 31.493,
+      "segment": 10
+    },
+    {
+      "word": "aidhuku",
+      "start": 31.493,
+      "end": 31.84,
+      "segment": 10
+    },
+    {
+      "word": "cherinappudu?",
+      "start": 31.84,
+      "end": 32.435,
+      "segment": 10
+    },
+    {
+      "word": "Mana",
+      "start": 32.943,
+      "end": 33.157,
+      "segment": 11
+    },
+    {
+      "word": "brain",
+      "start": 33.157,
+      "end": 33.425,
+      "segment": 11
+    },
+    {
+      "word": "serial",
+      "start": 33.425,
+      "end": 33.747,
+      "segment": 11
+    },
+    {
+      "word": "counting",
+      "start": 33.747,
+      "end": 34.176,
+      "segment": 11
+    },
+    {
+      "word": "modeloki",
+      "start": 34.176,
+      "end": 34.605,
+      "segment": 11
+    },
+    {
+      "word": "maaruthundhi.",
+      "start": 34.605,
+      "end": 35.248,
+      "segment": 11
+    },
+    {
+      "word": "Appudu",
+      "start": 35.869,
+      "end": 36.223,
+      "segment": 12
+    },
+    {
+      "word": "okko",
+      "start": 36.223,
+      "end": 36.459,
+      "segment": 12
+    },
+    {
+      "word": "vasthuvunu",
+      "start": 36.459,
+      "end": 37.05,
+      "segment": 12
+    },
+    {
+      "word": "kallatho",
+      "start": 37.05,
+      "end": 37.522,
+      "segment": 12
+    },
+    {
+      "word": "lekkapettaali.",
+      "start": 37.522,
+      "end": 38.29,
+      "segment": 12
+    },
+    {
+      "word": "Andhuke",
+      "start": 38.861,
+      "end": 39.206,
+      "segment": 13
+    },
+    {
+      "word": "manaku",
+      "start": 39.206,
+      "end": 39.501,
+      "segment": 13
+    },
+    {
+      "word": "samayam",
+      "start": 39.501,
+      "end": 39.845,
+      "segment": 13
+    },
+    {
+      "word": "ekkuva",
+      "start": 39.845,
+      "end": 40.141,
+      "segment": 13
+    },
+    {
+      "word": "paduthundhi.",
+      "start": 40.141,
+      "end": 40.682,
+      "segment": 13
+    },
+    {
+      "word": "Ilaanti",
+      "start": 41.515,
+      "end": 41.845,
+      "segment": 14
+    },
+    {
+      "word": "anubhavam",
+      "start": 41.845,
+      "end": 42.27,
+      "segment": 14
+    },
+    {
+      "word": "manaku",
+      "start": 42.27,
+      "end": 42.553,
+      "segment": 14
+    },
+    {
+      "word": "rojuu",
+      "start": 42.553,
+      "end": 42.789,
+      "segment": 14
+    },
+    {
+      "word": "edhuravuthundhi.",
+      "start": 42.789,
+      "end": 43.496,
+      "segment": 14
+    },
+    {
+      "word": "Platelo",
+      "start": 44.079,
+      "end": 44.524,
+      "segment": 15
+    },
+    {
+      "word": "moodu",
+      "start": 44.524,
+      "end": 44.842,
+      "segment": 15
+    },
+    {
+      "word": "gudlu",
+      "start": 44.842,
+      "end": 45.16,
+      "segment": 15
+    },
+    {
+      "word": "unte",
+      "start": 45.16,
+      "end": 45.414,
+      "segment": 15
+    },
+    {
+      "word": "kallu",
+      "start": 45.414,
+      "end": 45.732,
+      "segment": 15
+    },
+    {
+      "word": "automaticgaa",
+      "start": 45.732,
+      "end": 46.495,
+      "segment": 15
+    },
+    {
+      "word": "pattukuntaayi.",
+      "start": 46.495,
+      "end": 47.321,
+      "segment": 15
+    },
+    {
+      "word": "Kaanii",
+      "start": 47.896,
+      "end": 48.239,
+      "segment": 16
+    },
+    {
+      "word": "edu",
+      "start": 48.239,
+      "end": 48.41,
+      "segment": 16
+    },
+    {
+      "word": "gudlu",
+      "start": 48.41,
+      "end": 48.696,
+      "segment": 16
+    },
+    {
+      "word": "unte",
+      "start": 48.696,
+      "end": 48.925,
+      "segment": 16
+    },
+    {
+      "word": "maathram",
+      "start": 48.925,
+      "end": 49.382,
+      "segment": 16
+    },
+    {
+      "word": "aagi",
+      "start": 49.382,
+      "end": 49.61,
+      "segment": 16
+    },
+    {
+      "word": "lekkapettaali.",
+      "start": 49.61,
+      "end": 50.353,
+      "segment": 16
+    },
+    {
+      "word": "Traylo",
+      "start": 50.929,
+      "end": 51.209,
+      "segment": 17
+    },
+    {
+      "word": "rendu",
+      "start": 51.209,
+      "end": 51.443,
+      "segment": 17
+    },
+    {
+      "word": "keys",
+      "start": 51.443,
+      "end": 51.629,
+      "segment": 17
+    },
+    {
+      "word": "unte",
+      "start": 51.629,
+      "end": 51.816,
+      "segment": 17
+    },
+    {
+      "word": "nadusthuune",
+      "start": 51.816,
+      "end": 52.33,
+      "segment": 17
+    },
+    {
+      "word": "gurthupadathaam.",
+      "start": 52.33,
+      "end": 53.03,
+      "segment": 17
+    },
+    {
+      "word": "Adhe",
+      "start": 53.601,
+      "end": 53.821,
+      "segment": 18
+    },
+    {
+      "word": "aaru",
+      "start": 53.821,
+      "end": 54.04,
+      "segment": 18
+    },
+    {
+      "word": "keys",
+      "start": 54.04,
+      "end": 54.26,
+      "segment": 18
+    },
+    {
+      "word": "unte",
+      "start": 54.26,
+      "end": 54.48,
+      "segment": 18
+    },
+    {
+      "word": "aagi",
+      "start": 54.48,
+      "end": 54.699,
+      "segment": 18
+    },
+    {
+      "word": "vethukkovali.",
+      "start": 54.699,
+      "end": 55.358,
+      "segment": 18
+    },
+    {
+      "word": "Thakkuva",
+      "start": 55.908,
+      "end": 56.346,
+      "segment": 19
+    },
+    {
+      "word": "sankhya",
+      "start": 56.346,
+      "end": 56.729,
+      "segment": 19
+    },
+    {
+      "word": "unte",
+      "start": 56.729,
+      "end": 56.948,
+      "segment": 19
+    },
+    {
+      "word": "parallel",
+      "start": 56.948,
+      "end": 57.386,
+      "segment": 19
+    },
+    {
+      "word": "processing",
+      "start": 57.386,
+      "end": 57.934,
+      "segment": 19
+    },
+    {
+      "word": "vaadandi.",
+      "start": 57.934,
+      "end": 58.372,
+      "segment": 19
+    },
+    {
+      "word": "Ekkuva",
+      "start": 58.967,
+      "end": 59.289,
+      "segment": 20
+    },
+    {
+      "word": "untene",
+      "start": 59.289,
+      "end": 59.61,
+      "segment": 20
+    },
+    {
+      "word": "serial",
+      "start": 59.61,
+      "end": 59.932,
+      "segment": 20
+    },
+    {
+      "word": "counting",
+      "start": 59.932,
+      "end": 60.361,
+      "segment": 20
+    },
+    {
+      "word": "cheyandi.",
+      "start": 60.361,
+      "end": 60.79,
+      "segment": 20
+    },
+    {
+      "word": "Ippudu",
+      "start": 61.624,
+      "end": 61.989,
+      "segment": 21
+    },
+    {
+      "word": "screen",
+      "start": 61.989,
+      "end": 62.353,
+      "segment": 21
+    },
+    {
+      "word": "pai",
+      "start": 62.353,
+      "end": 62.536,
+      "segment": 21
+    },
+    {
+      "word": "enni",
+      "start": 62.536,
+      "end": 62.779,
+      "segment": 21
+    },
+    {
+      "word": "vasthuvulu",
+      "start": 62.779,
+      "end": 63.387,
+      "segment": 21
+    },
+    {
+      "word": "kanipisthunnaayi?",
+      "start": 63.387,
+      "end": 64.359,
+      "segment": 21
+    },
+    {
+      "word": "Vaatini",
+      "start": 64.973,
+      "end": 65.31,
+      "segment": 22
+    },
+    {
+      "word": "meeru",
+      "start": 65.31,
+      "end": 65.551,
+      "segment": 22
+    },
+    {
+      "word": "kshanamlo",
+      "start": 65.551,
+      "end": 65.984,
+      "segment": 22
+    },
+    {
+      "word": "gurthinchaaro",
+      "start": 65.984,
+      "end": 66.611,
+      "segment": 22
+    },
+    {
+      "word": "ledho",
+      "start": 66.611,
+      "end": 66.851,
+      "segment": 22
+    },
+    {
+      "word": "cheppandi.",
+      "start": 66.851,
+      "end": 67.285,
+      "segment": 22
+    },
+    {
+      "word": "Comment",
+      "start": 67.848,
+      "end": 68.207,
+      "segment": 23
+    },
+    {
+      "word": "sectionlo",
+      "start": 68.207,
+      "end": 68.668,
+      "segment": 23
+    },
+    {
+      "word": "mee",
+      "start": 68.668,
+      "end": 68.822,
+      "segment": 23
+    },
+    {
+      "word": "samaadhaanam",
+      "start": 68.822,
+      "end": 69.437,
+      "segment": 23
+    },
+    {
+      "word": "raayandi.",
+      "start": 69.437,
+      "end": 69.847,
+      "segment": 23
+    },
+    {
+      "word": "Ilaanti",
+      "start": 70.375,
+      "end": 70.771,
+      "segment": 24
+    },
+    {
+      "word": "interesting",
+      "start": 70.771,
+      "end": 71.394,
+      "segment": 24
+    },
+    {
+      "word": "vishayaala",
+      "start": 71.394,
+      "end": 71.96,
+      "segment": 24
+    },
+    {
+      "word": "kosam",
+      "start": 71.96,
+      "end": 72.242,
+      "segment": 24
+    },
+    {
+      "word": "Burra",
+      "start": 72.242,
+      "end": 72.525,
+      "segment": 24
+    },
+    {
+      "word": "Pariksha",
+      "start": 72.525,
+      "end": 72.978,
+      "segment": 24
+    },
+    {
+      "word": "ni",
+      "start": 72.978,
+      "end": 73.091,
+      "segment": 24
+    },
+    {
+      "word": "follow",
+      "start": 73.091,
+      "end": 73.431,
+      "segment": 24
+    },
+    {
+      "word": "avvandi.",
+      "start": 73.431,
+      "end": 73.827,
+      "segment": 24
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "segment": 0,
+      "start": 0.0,
+      "end": 1.506,
+      "words": [
+        "Highway",
+        "meedha",
+        "velthunnappudu"
+      ],
+      "key_word": "velthunnappudu"
+    },
+    {
+      "beat": 2,
+      "segment": 0,
+      "start": 1.506,
+      "end": 2.566,
+      "words": [
+        "power",
+        "lines",
+        "choodandi."
+      ],
+      "key_word": "choodandi."
+    },
+    {
+      "beat": 3,
+      "segment": 1,
+      "start": 3.135,
+      "end": 4.104,
+      "words": [
+        "Akkada",
+        "moodu",
+        "pakshulu"
+      ],
+      "key_word": "moodu"
+    },
+    {
+      "beat": 4,
+      "segment": 1,
+      "start": 4.104,
+      "end": 5.38,
+      "words": [
+        "unte",
+        "kshanamlo",
+        "cheppesthaam."
+      ],
+      "key_word": "kshanamlo"
+    },
+    {
+      "beat": 5,
+      "segment": 2,
+      "start": 5.943,
+      "end": 6.956,
+      "words": [
+        "Kaanii",
+        "adhe",
+        "line",
+        "meedha"
+      ],
+      "key_word": "line"
+    },
+    {
+      "beat": 6,
+      "segment": 2,
+      "start": 6.956,
+      "end": 8.578,
+      "words": [
+        "enimidhi",
+        "pakshulu",
+        "unte",
+        "emavuthundhi?"
+      ],
+      "key_word": "enimidhi"
+    },
+    {
+      "beat": 7,
+      "segment": 3,
+      "start": 9.141,
+      "end": 10.611,
+      "words": [
+        "Vaatini",
+        "lekkapettadaaniki",
+        "manam"
+      ],
+      "key_word": "lekkapettadaaniki"
+    },
+    {
+      "beat": 8,
+      "segment": 3,
+      "start": 10.611,
+      "end": 11.828,
+      "words": [
+        "aagi",
+        "choodaalsi",
+        "vasthundhi."
+      ],
+      "key_word": "aagi"
+    },
+    {
+      "beat": 9,
+      "segment": 4,
+      "start": 12.364,
+      "end": 13.56,
+      "words": [
+        "Asalu",
+        "moodu",
+        "pakshulaithe"
+      ],
+      "key_word": "moodu"
+    },
+    {
+      "beat": 10,
+      "segment": 4,
+      "start": 13.56,
+      "end": 15.028,
+      "words": [
+        "endhuku",
+        "sekanulo",
+        "thelusthaayi?"
+      ],
+      "key_word": "sekanulo"
+    },
+    {
+      "beat": 11,
+      "segment": 5,
+      "start": 15.579,
+      "end": 16.564,
+      "words": [
+        "Enimidhi",
+        "pakshulaithe"
+      ],
+      "key_word": "Enimidhi"
+    },
+    {
+      "beat": 12,
+      "segment": 5,
+      "start": 16.564,
+      "end": 17.747,
+      "words": [
+        "endhuku",
+        "aagi",
+        "lekkapettaali?"
+      ],
+      "key_word": "lekkapettaali?"
+    },
+    {
+      "beat": 13,
+      "segment": 6,
+      "start": 18.596,
+      "end": 19.908,
+      "words": [
+        "Dheeni",
+        "venuka",
+        "mana",
+        "medhadu"
+      ],
+      "key_word": "medhadu"
+    },
+    {
+      "beat": 14,
+      "segment": 6,
+      "start": 19.908,
+      "end": 20.935,
+      "words": [
+        "chese",
+        "oka",
+        "magic",
+        "undhi."
+      ],
+      "key_word": "magic"
+    },
+    {
+      "beat": 15,
+      "segment": 7,
+      "start": 21.512,
+      "end": 22.725,
+      "words": [
+        "Naalugu",
+        "varaku",
+        "vasthuvulu"
+      ],
+      "key_word": "Naalugu"
+    },
+    {
+      "beat": 16,
+      "segment": 7,
+      "start": 22.725,
+      "end": 24.413,
+      "words": [
+        "unnappudu",
+        "oke",
+        "choopulo",
+        "gurthisthaam."
+      ],
+      "key_word": "gurthisthaam."
+    },
+    {
+      "beat": 17,
+      "segment": 8,
+      "start": 24.989,
+      "end": 25.797,
+      "words": [
+        "Dheenini",
+        "parallel"
+      ],
+      "key_word": "parallel"
+    },
+    {
+      "beat": 18,
+      "segment": 8,
+      "start": 25.797,
+      "end": 26.807,
+      "words": [
+        "processing",
+        "ani",
+        "antaaru."
+      ],
+      "key_word": "processing"
+    },
+    {
+      "beat": 19,
+      "segment": 9,
+      "start": 27.375,
+      "end": 28.58,
+      "words": [
+        "Dheeniki",
+        "kanti",
+        "kadhalikalu"
+      ],
+      "key_word": "kadhalikalu"
+    },
+    {
+      "beat": 20,
+      "segment": 9,
+      "start": 28.58,
+      "end": 29.484,
+      "words": [
+        "asalu",
+        "avasaram",
+        "ledhu."
+      ],
+      "key_word": "avasaram"
+    },
+    {
+      "beat": 21,
+      "segment": 10,
+      "start": 30.054,
+      "end": 31.195,
+      "words": [
+        "Kaanii",
+        "vasthuvulu",
+        "naalugu"
+      ],
+      "key_word": "naalugu"
+    },
+    {
+      "beat": 22,
+      "segment": 10,
+      "start": 31.195,
+      "end": 32.435,
+      "words": [
+        "dhaati",
+        "aidhuku",
+        "cherinappudu?"
+      ],
+      "key_word": "aidhuku"
+    },
+    {
+      "beat": 23,
+      "segment": 11,
+      "start": 32.943,
+      "end": 33.747,
+      "words": [
+        "Mana",
+        "brain",
+        "serial"
+      ],
+      "key_word": "serial"
+    },
+    {
+      "beat": 24,
+      "segment": 11,
+      "start": 33.747,
+      "end": 35.248,
+      "words": [
+        "counting",
+        "modeloki",
+        "maaruthundhi."
+      ],
+      "key_word": "maaruthundhi."
+    },
+    {
+      "beat": 25,
+      "segment": 12,
+      "start": 35.869,
+      "end": 37.05,
+      "words": [
+        "Appudu",
+        "okko",
+        "vasthuvunu"
+      ],
+      "key_word": "okko"
+    },
+    {
+      "beat": 26,
+      "segment": 12,
+      "start": 37.05,
+      "end": 38.29,
+      "words": [
+        "kallatho",
+        "lekkapettaali."
+      ],
+      "key_word": "kallatho"
+    },
+    {
+      "beat": 27,
+      "segment": 13,
+      "start": 38.861,
+      "end": 39.845,
+      "words": [
+        "Andhuke",
+        "manaku",
+        "samayam"
+      ],
+      "key_word": "samayam"
+    },
+    {
+      "beat": 28,
+      "segment": 13,
+      "start": 39.845,
+      "end": 40.682,
+      "words": [
+        "ekkuva",
+        "paduthundhi."
+      ],
+      "key_word": "ekkuva"
+    },
+    {
+      "beat": 29,
+      "segment": 14,
+      "start": 41.515,
+      "end": 42.553,
+      "words": [
+        "Ilaanti",
+        "anubhavam",
+        "manaku"
+      ],
+      "key_word": "anubhavam"
+    },
+    {
+      "beat": 30,
+      "segment": 14,
+      "start": 42.553,
+      "end": 43.496,
+      "words": [
+        "rojuu",
+        "edhuravuthundhi."
+      ],
+      "key_word": "rojuu"
+    },
+    {
+      "beat": 31,
+      "segment": 15,
+      "start": 44.079,
+      "end": 45.16,
+      "words": [
+        "Platelo",
+        "moodu",
+        "gudlu"
+      ],
+      "key_word": "gudlu"
+    },
+    {
+      "beat": 32,
+      "segment": 15,
+      "start": 45.16,
+      "end": 47.321,
+      "words": [
+        "unte",
+        "kallu",
+        "automaticgaa",
+        "pattukuntaayi."
+      ],
+      "key_word": "automaticgaa"
+    },
+    {
+      "beat": 33,
+      "segment": 16,
+      "start": 47.896,
+      "end": 48.696,
+      "words": [
+        "Kaanii",
+        "edu",
+        "gudlu"
+      ],
+      "key_word": "edu"
+    },
+    {
+      "beat": 34,
+      "segment": 16,
+      "start": 48.696,
+      "end": 50.353,
+      "words": [
+        "unte",
+        "maathram",
+        "aagi",
+        "lekkapettaali."
+      ],
+      "key_word": "lekkapettaali."
+    },
+    {
+      "beat": 35,
+      "segment": 17,
+      "start": 50.929,
+      "end": 51.629,
+      "words": [
+        "Traylo",
+        "rendu",
+        "keys"
+      ],
+      "key_word": "rendu"
+    },
+    {
+      "beat": 36,
+      "segment": 17,
+      "start": 51.629,
+      "end": 53.03,
+      "words": [
+        "unte",
+        "nadusthuune",
+        "gurthupadathaam."
+      ],
+      "key_word": "gurthupadathaam."
+    },
+    {
+      "beat": 37,
+      "segment": 18,
+      "start": 53.601,
+      "end": 54.26,
+      "words": [
+        "Adhe",
+        "aaru",
+        "keys"
+      ],
+      "key_word": "aaru"
+    },
+    {
+      "beat": 38,
+      "segment": 18,
+      "start": 54.26,
+      "end": 55.358,
+      "words": [
+        "unte",
+        "aagi",
+        "vethukkovali."
+      ],
+      "key_word": "vethukkovali."
+    },
+    {
+      "beat": 39,
+      "segment": 19,
+      "start": 55.908,
+      "end": 56.948,
+      "words": [
+        "Thakkuva",
+        "sankhya",
+        "unte"
+      ],
+      "key_word": "Thakkuva"
+    },
+    {
+      "beat": 40,
+      "segment": 19,
+      "start": 56.948,
+      "end": 58.372,
+      "words": [
+        "parallel",
+        "processing",
+        "vaadandi."
+      ],
+      "key_word": "parallel"
+    },
+    {
+      "beat": 41,
+      "segment": 20,
+      "start": 58.967,
+      "end": 59.61,
+      "words": [
+        "Ekkuva",
+        "untene"
+      ],
+      "key_word": "Ekkuva"
+    },
+    {
+      "beat": 42,
+      "segment": 20,
+      "start": 59.61,
+      "end": 60.79,
+      "words": [
+        "serial",
+        "counting",
+        "cheyandi."
+      ],
+      "key_word": "serial"
+    },
+    {
+      "beat": 43,
+      "segment": 21,
+      "start": 61.624,
+      "end": 62.536,
+      "words": [
+        "Ippudu",
+        "screen",
+        "pai"
+      ],
+      "key_word": "screen"
+    },
+    {
+      "beat": 44,
+      "segment": 21,
+      "start": 62.536,
+      "end": 64.359,
+      "words": [
+        "enni",
+        "vasthuvulu",
+        "kanipisthunnaayi?"
+      ],
+      "key_word": "enni"
+    },
+    {
+      "beat": 45,
+      "segment": 22,
+      "start": 64.973,
+      "end": 65.984,
+      "words": [
+        "Vaatini",
+        "meeru",
+        "kshanamlo"
+      ],
+      "key_word": "kshanamlo"
+    },
+    {
+      "beat": 46,
+      "segment": 22,
+      "start": 65.984,
+      "end": 67.285,
+      "words": [
+        "gurthinchaaro",
+        "ledho",
+        "cheppandi."
+      ],
+      "key_word": "gurthinchaaro"
+    },
+    {
+      "beat": 47,
+      "segment": 23,
+      "start": 67.848,
+      "end": 68.668,
+      "words": [
+        "Comment",
+        "sectionlo"
+      ],
+      "key_word": "Comment"
+    },
+    {
+      "beat": 48,
+      "segment": 23,
+      "start": 68.668,
+      "end": 69.847,
+      "words": [
+        "mee",
+        "samaadhaanam",
+        "raayandi."
+      ],
+      "key_word": "samaadhaanam"
+    },
+    {
+      "beat": 49,
+      "segment": 24,
+      "start": 70.375,
+      "end": 71.96,
+      "words": [
+        "Ilaanti",
+        "interesting",
+        "vishayaala"
+      ],
+      "key_word": "interesting"
+    },
+    {
+      "beat": 50,
+      "segment": 24,
+      "start": 71.96,
+      "end": 72.978,
+      "words": [
+        "kosam",
+        "Burra",
+        "Pariksha"
+      ],
+      "key_word": "Burra"
+    },
+    {
+      "beat": 51,
+      "segment": 24,
+      "start": 72.978,
+      "end": 73.827,
+      "words": [
+        "ni",
+        "follow",
+        "avvandi."
+      ],
+      "key_word": "follow"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "referenceFile": "input/reference videos/rank1 animation reference video.mp4",
+  "durationSec": 116.733,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "sampledIntervals": 59,
+  "avg_shot_length_sec": 2.99,
+  "pct_shots_with_crowd_20plus": 45.8,
+  "pct_shots_with_visible_light_shaft": 27.1,
+  "avg_camera_displacement_px_per_sec_at_270w": 35.13,
+  "avg_camera_displacement_m_per_sec_target": 1.15
+}
