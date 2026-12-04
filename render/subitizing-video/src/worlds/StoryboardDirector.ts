@@ -8,7 +8,7 @@ export const STORYBOARD_SHOTS: CameraShot[] = storyboard.shots.map((s) => {
   const isCrash = c.type.includes('crash') || c.type.includes('whip');
   const isSlow = c.type.includes('orbit') || c.type.includes('glide');
   const highTension =
-    s.id === 3 || s.id === 4 || s.id === 6 || s.id === 11 || s.id === 12 || s.id === 13 || s.id === 17 || s.id === 19 || s.id === 21;
+    s.id === 3 || s.id === 4 || s.id === 6 || s.id === 13 || s.id === 14 || s.id === 15 || s.id === 19 || s.id === 21 || s.id === 23;
   return {
     startFrame: Math.round(s.t_start * FPS),
     endFrame: Math.round(s.t_end * FPS),
@@ -18,11 +18,19 @@ export const STORYBOARD_SHOTS: CameraShot[] = storyboard.shots.map((s) => {
     toTarget: c.lookat_end as [number, number, number],
     fov: c.fov_start,
     fovEnd: c.fov_end,
-    rollDeg: s.id === 3 ? -4.5 : s.id === 11 ? -5.5 : s.id === 6 ? 2.5 : 0,
+    rollDeg: s.id === 3 ? -4.5 : s.id === 13 ? -5.5 : s.id === 6 ? 2.5 : 0,
     shake: highTension ? 0.045 : 0.0,
     easing: isCrash ? 'crashIn' : isSlow ? 'quad' : 'expoOut',
   };
 });
+
+export function getActiveShotMeta(frame: number) {
+  const t = frame / FPS;
+  return (
+    storyboard.shots.find((s) => t >= s.t_start && t < s.t_end) ??
+    storyboard.shots[storyboard.shots.length - 1]
+  );
+}
 
 export function getStoryboardMood(frame: number): MoodPreset {
   const t = frame / FPS;

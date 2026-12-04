@@ -1,13 +1,12 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {interpolate, useCurrentFrame} from 'remotion';
-import {AnimatedGlbActor} from '../components/AnimatedGlbActor';
 import {GlbModel} from '../components/GlbModel';
 import {HdriLighting, PbrBox, PbrPlane} from '../components/PbrEnvironment';
 import {VolumetricBeam} from '../components/ThreeStage';
 
 const THREE_BIRD_X = [-1.2, 0, 1.2];
-const EIGHT_BIRD_X = [-1.96, -1.4, -0.84, -0.28, 0.28, 0.84, 1.4, 1.96];
+const EIGHT_BIRD_X = [-1.54, -1.1, -0.66, -0.22, 0.22, 0.66, 1.1, 1.54];
 
 function makeCatenary(yMid: number, sag: number, z: number): THREE.TubeGeometry {
   const curve = new THREE.QuadraticBezierCurve3(
@@ -172,16 +171,6 @@ export const World01HighwayAmbush: React.FC<{visible: boolean}> = ({visible}) =>
           opacity={0.18}
         />
       </group>
-
-      {/* Lone civilian traveler by shoulder */}
-      <AnimatedGlbActor
-        assetPath="project_assets/models/CesiumMan.glb"
-        position={[-1.9, 0, 3.6]}
-        rotation={[0, 2.75, 0]}
-        scale={0.95}
-        tintColor="#556070"
-        speed={0.12}
-      />
 
       {/* Power Wires */}
       <mesh geometry={upperWireGeo}>

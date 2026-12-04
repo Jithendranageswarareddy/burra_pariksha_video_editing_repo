@@ -2,23 +2,29 @@ import React, {useMemo} from 'react';
 import {random, useCurrentFrame} from 'remotion';
 import {AnimatedGlbActor} from './AnimatedGlbActor';
 
-const EARTHY_TINTS = ['#3F4D5E', '#5E4B3B', '#465748', '#564B5E', '#6B5942', '#3D4849'];
+// Strictly desaturated earthy tones (no near-white tint)
+const EARTHY_TINTS = [
+  '#4A3B31', // muted earth brown
+  '#3D4249', // charcoal slate
+  '#364454', // faded denim blue
+  '#4F483E', // weathered taupe
+  '#3B453F', // dusty moss
+  '#4D3D38', // dark terracotta mud
+];
 
 export const CivilianCrowd: React.FC<{
   count?: number;
-  spreadX?: number;
-  spreadZ?: number;
+  innerClearRadius?: number;
+  outerRadius?: number;
   center?: [number, number, number];
-  moveRadius?: number;
-  speed?: number;
+  crowdState?: 'idle' | 'walk' | 'run';
   seedPrefix?: string;
 }> = ({
-  count = 24,
-  spreadX = 5.4,
-  spreadZ = 5.2,
+  count = 32,
+  innerClearRadius = 2.25,
+  outerRadius = 4.6,
   center = [0, 0, 0],
-  moveRadius = 0.0,
-  speed = 0.15,
+  crowdState = 'idle',
   seedPrefix = 'crowd',
 }) => {
   const frame = useCurrentFrame();
@@ -26,40 +32,53 @@ export const CivilianCrowd: React.FC<{
   const members = useMemo(
     () =>
       Array.from({length: count}, (_, i) => {
-        const useMichelle = random(`${seedPrefix}-m-${i}`) > 0.55;
-        const baseScale = useMichelle ? 0.85 : 0.92;
+        const useXbot = random(`${seedPrefix}-xbot-${i}`) > 0.45;
+        const baseScale = useXbot ? 0.92 : 0.94;
+        const angle = (i / count) * Math.PI * 2 + (random(`${seedPrefix}-a-${i}`) - 0.5) * 0.28;
+        const rad = innerClearRadius + random(`${seedPrefix}-r-${i}`) * (outerRadius - innerClearRadius);
         return {
-          assetPath: useMichelle
-            ? 'project_assets/models/Michelle.glb'
+          assetPath: useXbot
+            ? 'project_assets/models/Xbot.glb'
             : 'project_assets/models/CesiumMan.glb',
-          x: (random(`${seedPrefix}-x-${i}`) - 0.5) * spreadX,
-          z: (random(`${seedPrefix}-z-${i}`) - 0.5) * spreadZ,
-          rotY: (random(`${seedPrefix}-r-${i}`) - 0.5) * Math.PI * 2,
-          scale: baseScale * (0.88 + random(`${seedPrefix}-s-${i}`) * 0.24),
-          clipOffsetSec: random(`${seedPrefix}-o-${i}`) * 3.0,
+          useXbot,
+          x: Math.cos(angle) * rad,
+          z: Math.sin(angle) * rad,
+          angle,
+          rad,
+          rotY: Math.atan2(-Math.cos(angle), -Math.sin(angle)) + (random(`${seedPrefix}-ry-${i}`) - 0.5) * 0.5,
+          scale: baseScale * (0.9 + random(`${seedPrefix}-s-${i}`) * 0.2),
+          clipOffsetSec: random(`${seedPrefix}-o-${i}`) * 2.5,
           tintColor: EARTHY_TINTS[i % EARTHY_TINTS.length],
           phase: random(`${seedPrefix}-p-${i}`) * Math.PI * 2,
         };
       }),
-    [count, spreadX, spreadZ, seedPrefix],
+    [count, innerClearRadius, outerRadius, seedPrefix],
   );
 
+  const isMoving = crowdState === 'walk' || crowdState === 'run';
+  const animSpeed = crowdState === 'run' ? 1.45 : crowdState === 'walk' ? 0.95 : 0.15;
+
   return (
-    <group position={center}>
+    <group position={center} name={`crowd-group-${count}`}>
       {members.map((m, i) => {
-        const dx = moveRadius > 0 ? Math.sin(frame * 0.035 * speed + m.phase) * moveRadius : 0;
-        const dz = moveRadius > 0 ? Math.cos(frame * 0.03 * speed + m.phase) * moveRadius : 0;
-        const dyRot = moveRadius > 0 ? Math.atan2(dx, dz) * 0.35 : 0;
+        const orbitAngle = isMoving
+          ? m.angle + Math.sin(frame * 0.025 * animSpeed + m.phase) * 0.22
+          : m.angle;
+        const px = isMoving ? Math.cos(orbitAngle) * m.rad : m.x;
+        const pz = isMoving ? Math.sin(orbitAngle) * m.rad : m.z;
+        const clipForActor: 'idle' | 'walk' | 'run' = m.useXbot ? crowdState : 'walk';
+        const effectiveSpeed = !m.useXbot && crowdState === 'idle' ? 0.0 : animSpeed;
         return (
           <AnimatedGlbActor
             key={`${seedPrefix}-${i}`}
             assetPath={m.assetPath}
-            position={[m.x + dx, 0, m.z + dz]}
-            rotation={[0, m.rotY + dyRot, 0]}
+            position={[px, 0, pz]}
+            rotation={[0, m.rotY, 0]}
             scale={m.scale}
             tintColor={m.tintColor}
+            clipName={clipForActor}
             clipOffsetSec={m.clipOffsetSec}
-            speed={speed}
+            speed={effectiveSpeed}
           />
         );
       })}

@@ -112,3 +112,7 @@ def audit_clip(name, video_path, clip_t_start, shot_ids, sfx_times):
 
 audit_clip("preview_10s", r"project\output\preview_10s.mp4", 0.0, [1, 2, 3, 4], [0.13, 3.0, 5.67])
 audit_clip("preview_archive_6s", r"project\output\preview_archive_6s.mp4", 18.0, [7, 8], [0.17, 3.4])
+serial_sfx = [round(x["t"] - 30.0, 2) for s in sb["shots"] if s["id"] in [13, 14, 15] for x in s.get("sfx", []) if 30.0 <= x["t"] < 38.0]
+finale_sfx = [round(x["t"] - 66.5, 2) for s in sb["shots"] if s["id"] in [25, 26, 27, 28] for x in s.get("sfx", []) if 66.5 <= x["t"] < 74.5]
+audit_clip("preview_serial_8s", r"project\output\preview_serial_8s.mp4", 30.0, [13, 14, 15], serial_sfx or [0.5, 2.7, 5.5])
+audit_clip("preview_finale_8s", r"project\output\preview_finale_8s.mp4", 66.5, [25, 26, 27, 28], finale_sfx or [0.5, 2.5, 4.5, 6.5])

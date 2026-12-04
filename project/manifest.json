@@ -11,15 +11,6 @@
       "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9"
     },
     {
-      "name": "Michelle.glb",
-      "category": "model_glb",
-      "local_path": "project/assets/models/Michelle.glb",
-      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Michelle.glb",
-      "license": "MIT (three.js examples / Mixamo)",
-      "file_size_bytes": 3276888,
-      "sha256": "7a87e15a99ccbc5e5877be66e1e4ecae0a581adcafa0cce1a5569f49909e968e"
-    },
-    {
       "name": "Stork.glb",
       "category": "model_glb",
       "local_path": "project/assets/models/Stork.glb",
@@ -220,6 +211,15 @@
       "license": "CC0-1.0 (mint.gg/free-3d-models)",
       "file_size_bytes": 1857216,
       "sha256": "d8cb600b65b0be40eb93d50de0fe4c3f68ba2460c5008db63b8e831a12863aa2"
+    },
+    {
+      "name": "Xbot.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/Xbot.glb",
+      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Xbot.glb",
+      "license": "MIT (three.js examples / Mixamo)",
+      "file_size_bytes": 2930032,
+      "sha256": "002f8d269de68e5dce3d25195caf390d1aa359bbfaae3fcf4c8dc78ec36c3ba5"
     }
   ]
 }

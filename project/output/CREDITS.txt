@@ -1,0 +1,21 @@
+ASSET CREDITS & LICENSES — BURRA PARIKSHA VIDEO PROJECT
+
+1. CC-BY-4.0 Attribution Required:
+- CesiumMan.glb
+  Source: Khronos Group glTF-Sample-Assets
+  URL: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  Modifications: Instanced with randomized scale, animation clip offset, and desaturated earthy material tinting.
+
+2. MIT Licensed Assets:
+- Xbot.glb
+  Source: three.js examples / Mixamo
+  URL: https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Xbot.glb
+  License: MIT License
+
+3. CC0 1.0 Public Domain Assets (No attribution required, listed for completeness):
+- Barn Owl (barn_owl.glb) — https://mint.gg/free-3d-models/barn-owl (CC0 1.0)
+- Building1_Large.glb — Quaternius / trebeljahr/quaternius-showcase (CC0 1.0)
+- Poly Haven Models: concrete_road_barrier, covered_car, hanging_industrial_lamp, brass_diya_lantern, old_military_crate, wooden_table_02 (https://polyhaven.com, CC0 1.0)
+- Poly Haven HDRIs: birbeck_street_underpass, aarfontein_dusk (https://polyhaven.com, CC0 1.0)
+- Poly Haven PBR Texture Sets: asphalt_04, concrete_wall_008, cobblestone_floor_01, brick_wall_005, dark_wood (https://polyhaven.com, CC0 1.0)

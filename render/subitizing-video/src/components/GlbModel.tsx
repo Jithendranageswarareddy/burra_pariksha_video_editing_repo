@@ -5,7 +5,7 @@ import * as THREE from 'three';
 
 const PRELOAD_ASSETS = [
   'project_assets/models/CesiumMan.glb',
-  'project_assets/models/Michelle.glb',
+  'project_assets/models/Xbot.glb',
   'project_assets/models/barn_owl.glb',
   'project_assets/models/Building1_Large.glb',
   'project_assets/models/concrete_road_barrier.gltf',

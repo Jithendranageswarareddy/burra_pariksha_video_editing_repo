@@ -10,6 +10,7 @@ export const AnimatedGlbActor: React.FC<{
   rotation?: [number, number, number];
   scale?: number;
   tintColor?: string;
+  clipName?: 'idle' | 'walk' | 'run';
   clipOffsetSec?: number;
   speed?: number;
 }> = ({
@@ -18,6 +19,7 @@ export const AnimatedGlbActor: React.FC<{
   rotation = [0, 0, 0],
   scale = 1,
   tintColor,
+  clipName = 'idle',
   clipOffsetSec = 0,
   speed = 1,
 }) => {
@@ -34,26 +36,30 @@ export const AnimatedGlbActor: React.FC<{
         mesh.receiveShadow = true;
         if (tintColor && mesh.material) {
           const mat = (mesh.material as THREE.MeshStandardMaterial).clone();
-          if (mat.color) {
-            mat.color.lerp(new THREE.Color(tintColor), 0.55);
-          }
+          // Override near-white textures with desaturated earthy diffuse material
+          mat.map = null;
+          mat.color.set(tintColor);
+          mat.roughness = 0.88;
+          mat.metalness = 0.05;
+          mat.needsUpdate = true;
           mesh.material = mat;
         }
       }
     });
     const m = new THREE.AnimationMixer(sceneClone);
-    const clip = gltf.animations[0];
+    const matched =
+      gltf.animations.find((a) => a.name.toLowerCase() === clipName.toLowerCase()) ??
+      gltf.animations[0];
     let dur = 1.0;
-    if (clip) {
-      dur = Math.max(0.1, clip.duration);
-      const action = m.clipAction(clip);
+    if (matched) {
+      dur = Math.max(0.1, matched.duration);
+      const action = m.clipAction(matched);
       action.play();
     }
     return {cloned: sceneClone, mixer: m, duration: dur};
-  }, [gltf.scene, gltf.animations, tintColor]);
+  }, [gltf.scene, gltf.animations, tintColor, clipName]);
 
-  // Deterministic animation scrubbing strictly from useCurrentFrame()
-  const t = ((frame / fps) * speed + clipOffsetSec) % duration;
+  const t = speed === 0 ? clipOffsetSec % duration : ((frame / fps) * speed + clipOffsetSec) % duration;
   mixer.setTime(t);
 
   return <primitive object={cloned} position={position} rotation={rotation} scale={scale} />;
