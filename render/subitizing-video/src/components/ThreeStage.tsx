@@ -14,6 +14,7 @@ export type CameraShot = {
   rollDeg?: number;
   shake?: number;
   fov?: number;
+  easing?: 'quad' | 'crashIn' | 'expoOut';
 };
 
 const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
@@ -27,6 +28,13 @@ const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
     );
   }, [shots, frame]);
 
+  const shotEasing =
+    activeShot.easing === 'crashIn'
+      ? Easing.out(Easing.exp)
+      : activeShot.easing === 'expoOut'
+        ? Easing.out(Easing.cubic)
+        : Easing.inOut(Easing.quad);
+
   const progress = interpolate(
     frame,
     [activeShot.startFrame, Math.max(activeShot.startFrame + 1, activeShot.endFrame)],
@@ -34,7 +42,7 @@ const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
     {
       extrapolateLeft: 'clamp',
       extrapolateRight: 'clamp',
-      easing: Easing.inOut(Easing.quad),
+      easing: shotEasing,
     },
   );
 
@@ -188,6 +196,7 @@ export type MoodPreset = {
   rimColor: string;
   rimIntensity: number;
   dustColor: string;
+  flashRed?: boolean;
 };
 
 export const ThreeStage: React.FC<{
@@ -201,6 +210,7 @@ export const ThreeStage: React.FC<{
   // Deterministic film grain pattern seed shifts subtly each frame
   const grainOffsetX = (frame * 37) % 100;
   const grainOffsetY = (frame * 53) % 100;
+  const redPulse = mood.flashRed ? 0.14 + 0.14 * (0.5 + 0.5 * Math.sin(frame * 0.42)) : 0;
 
   return (
     <AbsoluteFill
@@ -231,12 +241,22 @@ export const ThreeStage: React.FC<{
         {children}
       </ThreeCanvas>
 
-      {/* Subtle cinematic film vignette */}
+      {/* Subtle thriller emergency edge pulse on overload/predator beats */}
+      {redPulse > 0 && (
+        <AbsoluteFill
+          style={{
+            pointerEvents: 'none',
+            background: `radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 42%, rgba(185, 28, 28, ${redPulse}) 100%)`,
+          }}
+        />
+      )}
+
+      {/* Deep cinematic film vignette */}
       <AbsoluteFill
         style={{
           pointerEvents: 'none',
           background:
-            'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 48%, rgba(4, 6, 11, 0.68) 100%)',
+            'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 44%, rgba(2, 4, 8, 0.78) 100%)',
         }}
       />
 
@@ -244,9 +264,9 @@ export const ThreeStage: React.FC<{
       <AbsoluteFill
         style={{
           pointerEvents: 'none',
-          opacity: 0.055,
+          opacity: 0.068,
           mixBlendMode: 'overlay',
-          backgroundImage: `radial-gradient(rgba(255,255,255,0.6) 1px, transparent 0), radial-gradient(rgba(0,0,0,0.65) 1px, transparent 0)`,
+          backgroundImage: `radial-gradient(rgba(255,255,255,0.65) 1px, transparent 0), radial-gradient(rgba(0,0,0,0.7) 1px, transparent 0)`,
           backgroundSize: '4px 4px',
           backgroundPosition: `${grainOffsetX}px ${grainOffsetY}px, ${grainOffsetX + 2}px ${grainOffsetY + 2}px`,
         }}
