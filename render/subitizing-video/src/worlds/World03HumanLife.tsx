@@ -120,15 +120,15 @@ export const World03HumanLife: React.FC<{visible: boolean}> = ({visible}) => {
             />
           )}
 
-          {/* Desaturated earthy civilian standing/walking past table */}
+          {/* Desaturated earthy human civilian standing/walking past table */}
           <AnimatedGlbActor
-            assetPath="project_assets/models/Xbot.glb"
+            assetPath="project_assets/models/CesiumMan.glb"
             position={[-2.3, 0, 1.8]}
             rotation={[0, 0.5, 0]}
             scale={0.94}
             tintColor="#4A3B31"
-            clipName={crowdState}
-            speed={crowdState === 'idle' ? 0.15 : 1.0}
+            clipName="walk"
+            speed={crowdState === 'idle' ? 0.0 : 0.95}
           />
         </group>
       )}
@@ -159,6 +159,7 @@ export const World03HumanLife: React.FC<{visible: boolean}> = ({visible}) => {
           center={[0, 0, -0.8]}
           crowdState={crowdState}
           seedPrefix="courtyard32"
+          humansOnly={true}
         />
       )}
     </group>

@@ -19,6 +19,7 @@ export const CivilianCrowd: React.FC<{
   center?: [number, number, number];
   crowdState?: 'idle' | 'walk' | 'run';
   seedPrefix?: string;
+  humansOnly?: boolean;
 }> = ({
   count = 32,
   innerClearRadius = 2.25,
@@ -26,13 +27,14 @@ export const CivilianCrowd: React.FC<{
   center = [0, 0, 0],
   crowdState = 'idle',
   seedPrefix = 'crowd',
+  humansOnly = false,
 }) => {
   const frame = useCurrentFrame();
 
   const members = useMemo(
     () =>
       Array.from({length: count}, (_, i) => {
-        const useXbot = random(`${seedPrefix}-xbot-${i}`) > 0.45;
+        const useXbot = !humansOnly && random(`${seedPrefix}-xbot-${i}`) > 0.45;
         const baseScale = useXbot ? 0.92 : 0.94;
         const angle = (i / count) * Math.PI * 2 + (random(`${seedPrefix}-a-${i}`) - 0.5) * 0.28;
         const rad = innerClearRadius + random(`${seedPrefix}-r-${i}`) * (outerRadius - innerClearRadius);
@@ -52,7 +54,7 @@ export const CivilianCrowd: React.FC<{
           phase: random(`${seedPrefix}-p-${i}`) * Math.PI * 2,
         };
       }),
-    [count, innerClearRadius, outerRadius, seedPrefix],
+    [count, innerClearRadius, outerRadius, seedPrefix, humansOnly],
   );
 
   const isMoving = crowdState === 'walk' || crowdState === 'run';
