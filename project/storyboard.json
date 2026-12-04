@@ -13,23 +13,23 @@
       "camera": {
         "type": "crane_up",
         "pos_start": [
-          0.4,
-          1.0,
-          12.0
+          0.6,
+          2.2,
+          13.8
         ],
         "pos_end": [
           0.0,
-          3.8,
-          10.2
+          3.5,
+          11.4
         ],
         "lookat_start": [
           0,
-          3.2,
+          2.6,
           0
         ],
         "lookat_end": [
           0,
-          5.1,
+          4.4,
           0
         ],
         "fov_start": 46,
@@ -43,11 +43,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },
@@ -71,27 +72,27 @@
       "camera": {
         "type": "dolly_in",
         "pos_start": [
-          -1.1,
-          5.1,
-          9.6
+          -0.9,
+          5.5,
+          9.8
         ],
         "pos_end": [
           0.3,
-          5.35,
-          7.2
+          5.7,
+          8.2
         ],
         "lookat_start": [
           0,
-          5.45,
+          5.75,
           0
         ],
         "lookat_end": [
           0,
-          5.45,
+          5.75,
           0
         ],
-        "fov_start": 40,
-        "fov_end": 38
+        "fov_start": 42,
+        "fov_end": 40
       },
       "light": {
         "description": "Volumetric warm shaft against dark shadow",
@@ -101,11 +102,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },
@@ -129,26 +131,26 @@
       "camera": {
         "type": "crash_zoom_out",
         "pos_start": [
-          0.2,
-          4.35,
-          7.6
+          0.1,
+          4.3,
+          9.6
         ],
         "pos_end": [
-          -0.5,
-          4.1,
-          11.4
+          -0.2,
+          4.15,
+          11.8
         ],
         "lookat_start": [
           0,
           4.25,
-          0
+          0.25
         ],
         "lookat_end": [
           0,
           4.25,
-          0
+          0.25
         ],
-        "fov_start": 38,
+        "fov_start": 42,
         "fov_end": 46
       },
       "light": {
@@ -159,11 +161,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },
@@ -189,25 +192,25 @@
         "pos_start": [
           -1.5,
           4.25,
-          7.6
+          8.2
         ],
         "pos_end": [
           1.5,
           4.32,
-          7.6
+          8.2
         ],
         "lookat_start": [
           -1.4,
           4.2,
-          0
+          0.25
         ],
         "lookat_end": [
           1.4,
           4.2,
-          0
+          0.25
         ],
-        "fov_start": 38,
-        "fov_end": 37
+        "fov_start": 40,
+        "fov_end": 39
       },
       "light": {
         "description": "Volumetric warm shaft against dark shadow",
@@ -217,11 +220,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },
@@ -275,11 +279,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },
@@ -333,11 +338,12 @@
         "count": 3,
         "instanced_crowd": false,
         "assets": [
-          "project/assets/models/Stork.glb",
+          "project/assets/models/barn_owl.glb",
           "project/assets/models/concrete_road_barrier.gltf",
           "project/assets/models/covered_car.gltf",
           "project/assets/models/hanging_industrial_lamp.gltf",
           "project/assets/textures/asphalt_04",
+          "project/assets/textures/dark_wood",
           "project/assets/hdris/birbeck_street_underpass_1k.hdr"
         ]
       },

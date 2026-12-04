@@ -1139,17 +1139,26 @@
       "beat": 6,
       "segment": 2,
       "start": 7.182,
-      "end": 8.542,
+      "end": 7.802,
       "words": [
         "enimidhi",
-        "pakshulu",
-        "unte",
-        "emavuthundhi?"
+        "pakshulu"
       ],
       "key_word": "enimidhi"
     },
     {
       "beat": 7,
+      "segment": 2,
+      "start": 7.842,
+      "end": 8.542,
+      "words": [
+        "unte",
+        "emavuthundhi?"
+      ],
+      "key_word": "emavuthundhi?"
+    },
+    {
+      "beat": 8,
       "segment": 3,
       "start": 9.122,
       "end": 10.703,
@@ -1161,7 +1170,7 @@
       "key_word": "lekkapettadaaniki"
     },
     {
-      "beat": 8,
+      "beat": 9,
       "segment": 3,
       "start": 10.823,
       "end": 11.803,
@@ -1173,7 +1182,7 @@
       "key_word": "aagi"
     },
     {
-      "beat": 9,
+      "beat": 10,
       "segment": 4,
       "start": 12.363,
       "end": 13.444,
@@ -1185,7 +1194,7 @@
       "key_word": "moodu"
     },
     {
-      "beat": 10,
+      "beat": 11,
       "segment": 4,
       "start": 13.584,
       "end": 14.984,
@@ -1197,7 +1206,7 @@
       "key_word": "sekanulo"
     },
     {
-      "beat": 11,
+      "beat": 12,
       "segment": 5,
       "start": 15.624,
       "end": 16.424,
@@ -1208,7 +1217,7 @@
       "key_word": "Enimidhi"
     },
     {
-      "beat": 12,
+      "beat": 13,
       "segment": 5,
       "start": 16.604,
       "end": 17.665,
@@ -1220,7 +1229,7 @@
       "key_word": "lekkapettaali?"
     },
     {
-      "beat": 13,
+      "beat": 14,
       "segment": 6,
       "start": 18.605,
       "end": 19.645,
@@ -1233,7 +1242,7 @@
       "key_word": "medhadu"
     },
     {
-      "beat": 14,
+      "beat": 15,
       "segment": 6,
       "start": 19.685,
       "end": 20.886,
@@ -1246,7 +1255,7 @@
       "key_word": "magic"
     },
     {
-      "beat": 15,
+      "beat": 16,
       "segment": 7,
       "start": 21.506,
       "end": 22.626,
@@ -1258,7 +1267,7 @@
       "key_word": "Naalugu"
     },
     {
-      "beat": 16,
+      "beat": 17,
       "segment": 7,
       "start": 22.686,
       "end": 24.407,
@@ -1271,7 +1280,7 @@
       "key_word": "gurthisthaam."
     },
     {
-      "beat": 17,
+      "beat": 18,
       "segment": 8,
       "start": 25.007,
       "end": 25.667,
@@ -1282,7 +1291,7 @@
       "key_word": "parallel"
     },
     {
-      "beat": 18,
+      "beat": 19,
       "segment": 8,
       "start": 25.707,
       "end": 26.787,
@@ -1294,7 +1303,7 @@
       "key_word": "processing"
     },
     {
-      "beat": 19,
+      "beat": 20,
       "segment": 9,
       "start": 27.387,
       "end": 28.408,
@@ -1306,7 +1315,7 @@
       "key_word": "kadhalikalu"
     },
     {
-      "beat": 20,
+      "beat": 21,
       "segment": 9,
       "start": 28.568,
       "end": 29.428,
@@ -1318,7 +1327,7 @@
       "key_word": "avasaram"
     },
     {
-      "beat": 21,
+      "beat": 22,
       "segment": 10,
       "start": 30.048,
       "end": 31.208,
@@ -1330,7 +1339,7 @@
       "key_word": "naalugu"
     },
     {
-      "beat": 22,
+      "beat": 23,
       "segment": 10,
       "start": 31.248,
       "end": 32.389,
@@ -1342,7 +1351,7 @@
       "key_word": "aidhuku"
     },
     {
-      "beat": 23,
+      "beat": 24,
       "segment": 11,
       "start": 32.929,
       "end": 33.769,
@@ -1354,7 +1363,7 @@
       "key_word": "serial"
     },
     {
-      "beat": 24,
+      "beat": 25,
       "segment": 11,
       "start": 33.829,
       "end": 35.249,
@@ -1366,7 +1375,7 @@
       "key_word": "maaruthundhi."
     },
     {
-      "beat": 25,
+      "beat": 26,
       "segment": 12,
       "start": 35.87,
       "end": 37.01,
@@ -1378,7 +1387,7 @@
       "key_word": "okko"
     },
     {
-      "beat": 26,
+      "beat": 27,
       "segment": 12,
       "start": 37.29,
       "end": 38.27,
@@ -1389,7 +1398,7 @@
       "key_word": "kallatho"
     },
     {
-      "beat": 27,
+      "beat": 28,
       "segment": 13,
       "start": 38.87,
       "end": 39.931,
@@ -1401,7 +1410,7 @@
       "key_word": "samayam"
     },
     {
-      "beat": 28,
+      "beat": 29,
       "segment": 13,
       "start": 39.971,
       "end": 40.671,
@@ -1412,7 +1421,7 @@
       "key_word": "ekkuva"
     },
     {
-      "beat": 29,
+      "beat": 30,
       "segment": 14,
       "start": 41.531,
       "end": 42.531,
@@ -1424,7 +1433,7 @@
       "key_word": "anubhavam"
     },
     {
-      "beat": 30,
+      "beat": 31,
       "segment": 14,
       "start": 42.591,
       "end": 43.472,
@@ -1435,7 +1444,7 @@
       "key_word": "rojuu"
     },
     {
-      "beat": 31,
+      "beat": 32,
       "segment": 15,
       "start": 44.052,
       "end": 45.172,
@@ -1447,7 +1456,7 @@
       "key_word": "gudlu"
     },
     {
-      "beat": 32,
+      "beat": 33,
       "segment": 15,
       "start": 45.232,
       "end": 47.293,
@@ -1460,7 +1469,7 @@
       "key_word": "automaticgaa"
     },
     {
-      "beat": 33,
+      "beat": 34,
       "segment": 16,
       "start": 47.893,
       "end": 48.693,
@@ -1472,7 +1481,7 @@
       "key_word": "edu"
     },
     {
-      "beat": 34,
+      "beat": 35,
       "segment": 16,
       "start": 48.773,
       "end": 50.354,
@@ -1485,7 +1494,7 @@
       "key_word": "lekkapettaali."
     },
     {
-      "beat": 35,
+      "beat": 36,
       "segment": 17,
       "start": 50.914,
       "end": 51.674,
@@ -1497,7 +1506,7 @@
       "key_word": "rendu"
     },
     {
-      "beat": 36,
+      "beat": 37,
       "segment": 17,
       "start": 51.714,
       "end": 53.014,
@@ -1509,7 +1518,7 @@
       "key_word": "gurthupadathaam."
     },
     {
-      "beat": 37,
+      "beat": 38,
       "segment": 18,
       "start": 53.614,
       "end": 54.255,
@@ -1521,7 +1530,7 @@
       "key_word": "aaru"
     },
     {
-      "beat": 38,
+      "beat": 39,
       "segment": 18,
       "start": 54.315,
       "end": 55.375,
@@ -1533,7 +1542,7 @@
       "key_word": "vethukkovali."
     },
     {
-      "beat": 39,
+      "beat": 40,
       "segment": 19,
       "start": 55.895,
       "end": 56.755,
@@ -1545,7 +1554,7 @@
       "key_word": "Thakkuva"
     },
     {
-      "beat": 40,
+      "beat": 41,
       "segment": 19,
       "start": 57.075,
       "end": 58.356,
@@ -1557,7 +1566,7 @@
       "key_word": "parallel"
     },
     {
-      "beat": 41,
+      "beat": 42,
       "segment": 20,
       "start": 59.016,
       "end": 59.676,
@@ -1568,7 +1577,7 @@
       "key_word": "Ekkuva"
     },
     {
-      "beat": 42,
+      "beat": 43,
       "segment": 20,
       "start": 59.796,
       "end": 60.796,
@@ -1580,7 +1589,7 @@
       "key_word": "serial"
     },
     {
-      "beat": 43,
+      "beat": 44,
       "segment": 21,
       "start": 61.657,
       "end": 62.837,
@@ -1592,7 +1601,7 @@
       "key_word": "screen"
     },
     {
-      "beat": 44,
+      "beat": 45,
       "segment": 21,
       "start": 62.897,
       "end": 64.377,
@@ -1604,7 +1613,7 @@
       "key_word": "enni"
     },
     {
-      "beat": 45,
+      "beat": 46,
       "segment": 22,
       "start": 64.977,
       "end": 65.958,
@@ -1616,7 +1625,7 @@
       "key_word": "kshanamlo"
     },
     {
-      "beat": 46,
+      "beat": 47,
       "segment": 22,
       "start": 65.978,
       "end": 67.298,
@@ -1628,7 +1637,7 @@
       "key_word": "gurthinchaaro"
     },
     {
-      "beat": 47,
+      "beat": 48,
       "segment": 23,
       "start": 67.838,
       "end": 68.698,
@@ -1639,7 +1648,7 @@
       "key_word": "Comment"
     },
     {
-      "beat": 48,
+      "beat": 49,
       "segment": 23,
       "start": 68.738,
       "end": 69.839,
@@ -1651,7 +1660,7 @@
       "key_word": "samaadhaanam"
     },
     {
-      "beat": 49,
+      "beat": 50,
       "segment": 24,
       "start": 70.379,
       "end": 71.519,
@@ -1663,7 +1672,7 @@
       "key_word": "interesting"
     },
     {
-      "beat": 50,
+      "beat": 51,
       "segment": 24,
       "start": 71.619,
       "end": 72.94,
@@ -1675,7 +1684,7 @@
       "key_word": "Burra"
     },
     {
-      "beat": 51,
+      "beat": 52,
       "segment": 24,
       "start": 72.98,
       "end": 73.84,

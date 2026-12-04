@@ -211,6 +211,15 @@
       "source_url": "https://polyhaven.com/a/dark_wood",
       "license": "CC0-1.0 (Poly Haven)",
       "file_size_bytes": 1673507
+    },
+    {
+      "name": "barn_owl.glb",
+      "category": "model_glb",
+      "local_path": "project/assets/models/barn_owl.glb",
+      "source_url": "https://mint.gg/free-3d-models/barn-owl",
+      "license": "CC0-1.0 (mint.gg/free-3d-models)",
+      "file_size_bytes": 1857216,
+      "sha256": "d8cb600b65b0be40eb93d50de0fe4c3f68ba2460c5008db63b8e831a12863aa2"
     }
   ]
 }

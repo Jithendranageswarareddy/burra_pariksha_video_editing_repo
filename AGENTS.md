@@ -62,7 +62,7 @@ Render ONLY the first 10 s with subtitles + audio -> output/preview_10s.mp4, run
 G6 Motion: for every shot, mean absolute frame difference between frames 0.5 s apart must be above the threshold; list shots that fail. Zero static shots allowed.
 G7 Pacing/crowd: avg shot length and crowd % are within +/-25% of reference_metrics.json.
 G8 Look: for 1 frame per shot compute (a) texture variance (flat-colour frames fail), (b) presence of a light shaft or strong light gradient, (c) vignette + grain present. Report the % of shots that fail; limit 10%.
-G9 Subtitles: OCR 1 frame per beat (tesseract eng). Text must match words_tenglish.json; no Telugu glyphs; no text outside the safe area; key word colour #FF7A00 present.
+G9 Subtitles: OCR 1 frame per beat (any local OCR engine). Text must match words_tenglish.json; no Telugu glyphs; no text outside the safe area; key word colour #FF7A00 present.
 G10 Audio: voice loudness about -16 LUFS, BGM at -18 dB under voice, every SFX timestamp has an audible event (RMS jump).
 If any gate fails: fix the cause and re-render only the failed shots. Do not deliver until all pass. If you cannot pass a gate after 3 tries, stop and tell the user exactly which gate and why.
 

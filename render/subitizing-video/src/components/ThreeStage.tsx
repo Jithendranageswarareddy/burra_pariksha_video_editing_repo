@@ -82,20 +82,24 @@ const CameraDirector: React.FC<{shots: CameraShot[]}> = ({shots}) => {
   return null;
 };
 
-let cachedBeamAlphaTex: THREE.DataTexture | null = null;
-function getSoftBeamAlphaTexture(): THREE.DataTexture {
-  if (cachedBeamAlphaTex) return cachedBeamAlphaTex;
-  const w = 16;
+let cachedBeamTex: THREE.DataTexture | null = null;
+function getSoftGaussianBeamTexture(): THREE.DataTexture {
+  if (cachedBeamTex) return cachedBeamTex;
+  const w = 64;
   const h = 64;
   const data = new Uint8Array(w * h * 4);
   for (let y = 0; y < h; y++) {
-    // y=0 is bottom in DataTexture, y=h-1 is top
-    const v = y / (h - 1);
-    const bottomFade = Math.min(1, v / 0.28);
-    const topFade = Math.min(1, (1 - v) / 0.14);
-    const alpha = Math.pow(bottomFade * topFade, 1.35);
-    const val = Math.round(alpha * 255);
+    const v = y / (h - 1); // 0=bottom, 1=top
+    const bottomFade = Math.min(1, v / 0.34);
+    const topFade = Math.min(1, (1 - v) / 0.16);
+    const vAlpha = Math.pow(bottomFade * topFade, 1.35);
+    // Slight widening flare toward bottom
+    const halfWidth = 0.22 + (1 - v) * 0.28;
     for (let x = 0; x < w; x++) {
+      const u = x / (w - 1);
+      const dist = Math.abs(u - 0.5) / halfWidth;
+      const rAlpha = Math.exp(-dist * dist * 3.4);
+      const val = Math.round(Math.min(1, vAlpha * rAlpha) * 255);
       const idx = (y * w + x) * 4;
       data[idx] = val;
       data[idx + 1] = val;
@@ -105,7 +109,7 @@ function getSoftBeamAlphaTexture(): THREE.DataTexture {
   }
   const tex = new THREE.DataTexture(data, w, h, THREE.RGBAFormat);
   tex.needsUpdate = true;
-  cachedBeamAlphaTex = tex;
+  cachedBeamTex = tex;
   return tex;
 }
 
@@ -120,39 +124,29 @@ export const VolumetricBeam: React.FC<{
 }> = ({
   position,
   rotation = [0, 0, 0],
-  radiusTop = 0.25,
   radiusBottom = 2.4,
   height = 8,
   color = '#FFAA44',
-  opacity = 0.14,
+  opacity = 0.16,
 }) => {
-  const alphaTex = useMemo(() => getSoftBeamAlphaTexture(), []);
+  const beamTex = useMemo(() => getSoftGaussianBeamTexture(), []);
+  const planeW = radiusBottom * 2.2;
   return (
     <group position={position} rotation={rotation}>
-      <mesh position={[0, -height / 2, 0]}>
-        <cylinderGeometry args={[radiusTop, radiusBottom, height, 24, 1, true]} />
-        <meshBasicMaterial
-          color={color}
-          alphaMap={alphaTex}
-          transparent
-          opacity={opacity}
-          depthWrite={false}
-          side={THREE.FrontSide}
-          blending={THREE.AdditiveBlending}
-        />
-      </mesh>
-      <mesh position={[0, -height / 2, 0]}>
-        <cylinderGeometry args={[radiusTop * 0.45, radiusBottom * 0.55, height, 20, 1, true]} />
-        <meshBasicMaterial
-          color="#FFF7E6"
-          alphaMap={alphaTex}
-          transparent
-          opacity={opacity * 0.7}
-          depthWrite={false}
-          side={THREE.FrontSide}
-          blending={THREE.AdditiveBlending}
-        />
-      </mesh>
+      {[0, Math.PI / 3, (2 * Math.PI) / 3].map((ry, idx) => (
+        <mesh key={idx} position={[0, -height / 2, 0]} rotation={[0, ry, 0]}>
+          <planeGeometry args={[planeW, height]} />
+          <meshBasicMaterial
+            color={color}
+            alphaMap={beamTex}
+            transparent
+            opacity={opacity * 0.65}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+            blending={THREE.AdditiveBlending}
+          />
+        </mesh>
+      ))}
     </group>
   );
 };
@@ -233,6 +227,7 @@ export const ThreeStage: React.FC<{
         width={width}
         height={height}
         shadows
+        gl={{localClippingEnabled: true}}
         camera={{fov: shots[0]?.fov ?? 42, near: 0.1, far: 120, position: shots[0]?.fromPos ?? [0, 3, 10]}}
       >
         <fog attach="fog" args={[mood.fogColor, mood.fogNear, mood.fogFar]} />

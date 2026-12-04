@@ -57,7 +57,7 @@ export const SubitizingVideo: React.FC = () => {
           <Audio
             src={staticFile(evt.path)}
             volume={evt.volume}
-            startFrom={evt.path.includes('impact.ogg') ? 36 : 0}
+            startFrom={evt.path.includes('impact.ogg') ? 36 : evt.path.includes('whoosh.ogg') ? 24 : 0}
           />
         </Sequence>
       ))}
